@@ -350,7 +350,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
   // the row only where it fits; otherwise (and always on phones) the hamburger
   function fit(){n.classList.remove('kompakt');
-    if(mq.matches||n.scrollWidth>n.clientWidth+1)n.classList.add('kompakt');
+    if(mq.matches||n.scrollWidth>n.clientWidth)n.classList.add('kompakt');
     if(!n.classList.contains('kompakt'))zar();}
   function zar(){n.classList.remove('nyitva');if(h)h.setAttribute('aria-expanded','false');}
   if(h)h.addEventListener('click',function(e){e.stopPropagation();var o=n.classList.toggle('nyitva');h.setAttribute('aria-expanded',o?'true':'false');});
