@@ -156,6 +156,13 @@
   }
   @media(max-width:520px){ header .nav.fej2 .fbtn{display:none} }
   @media (max-width:480px) and (orientation:portrait){ header .nav.fej2 .brand span{font-size:21px} }
+  header .nav.fej2 .tbtn{display:none;flex-shrink:0;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2.kompakt .tbtn{display:inline-block}
+  header .nav.fej2 .tbtn:hover{filter:brightness(1.1)}
+  @media(max-width:920px){
+    header .nav.fej2{flex-wrap:wrap;height:auto;min-height:70px;padding-top:9px;padding-bottom:10px;row-gap:8px}
+    header .nav.fej2 .tbtn{display:block;order:9;flex:1 0 100%;text-align:center}
+  }
 </style>
 <link rel="alternate" hreflang="hu" href="https://prepperpapa.hu/kalkulator/viztisztitas.html">
 <link rel="alternate" hreflang="en" href="https://prepperpapa.hu/en/calculators/water-purification.html">
@@ -277,6 +284,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <a class="brand" href="/de/"><img src="/assets/applogo-96.png" width="52" height="52" alt=""><span>PrepperPapa</span></a>
   <div class="linkek"><a class="link" href="/de/">Startseite</a><a class="link" href="/book/de/" data-ekonyv="menu">E-Book</a> <a class="link" href="/de/#videos">Videos</a> <a class="link" href="/de/artikel.html">Wissensbasis</a> <a class="link" href="/de/rechner/" aria-current="page">Rechner</a> <a class="link" href="/de/apps/">App</a> <a class="link" href="/de/gerah/">Gerah</a> <a class="link" href="https://forum.prepperpapa.hu" target="_blank" rel="noopener">Forum</a> <a class="link" href="/de/#kontakt">Kontakt</a></div>
   <a class="fbtn" href="https://www.youtube.com/@PrepperPapa" target="_blank" rel="noopener">Abonnieren</a>
+  <a class="tbtn" href="/de/apps/">App installieren</a>
   <details class="nyelvv"><summary aria-label="Sprache"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span>DE</span></summary><ul><li><a href="/kalkulator/viztisztitas.html" hreflang="hu" lang="hu" data-nyelv="hu">Magyar</a></li><li><a href="/en/calculators/water-purification.html" hreflang="en" lang="en" data-nyelv="en">English</a></li><li><a href="/de/rechner/wasseraufbereitung.html" hreflang="de" lang="de" data-nyelv="de" aria-current="true">Deutsch</a></li><li><a href="/es/calculadoras/potabilizacion-del-agua.html" hreflang="es" lang="es" data-nyelv="es">Español</a></li><li><a href="/pl/kalkulatory/uzdatnianie-wody.html" hreflang="pl" lang="pl" data-nyelv="pl">Polski</a></li><li><a href="/ro/calculatoare/purificarea-apei.html" hreflang="ro" lang="ro" data-nyelv="ro">Română</a></li><li><a href="/ru/kalkulyatory/ochistka-vody.html" hreflang="ru" lang="ru" data-nyelv="ru">Русский</a></li><li><a href="/uk/kalkuliatory/ochyshchennia-vody.html" hreflang="uk" lang="uk" data-nyelv="uk">Українська</a></li></ul></details>
   <button class="hamb" type="button" aria-label="Menü" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 6.5 H20"/><path d="M4 12 H20"/><path d="M4 17.5 H20"/></svg></button>
 </nav></header>
@@ -411,6 +419,10 @@ $('vizSzamol').onclick = ()=>{
 <footer><div class="lab"><div class="fnav"><a href="/de/">Startseite</a><a href="/de/artikel.html">Artikel</a><a href="/de/rechner/">Rechner</a><a href="/de/app/">App</a><a href="https://forum.prepperpapa.hu">Forum</a><a href="/de/datenschutz.html">Datenschutz</a><a href="/en/terms.html">AGB (EN)</a><a href="/en/legal-notice.html">Impressum (EN)</a><a href="/de/partnerprogramm/">Partnerprogramm</a><a href="/de/gerah/">Gerah</a></div><span>PrepperPapa &middot; Bereite dich vor, hab keine Angst!</span></div></footer>
 <script id="fej2js">
 (function(){var n=document.querySelector('header .nav.fej2');if(!n)return;
+  var t=n.querySelector('.tbtn'),u=navigator.userAgent||'';
+  if(t){if(/Android/i.test(u))t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android';
+    else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://prepperpapa.hu/de/app/#letoltes';}
+  // iPhone -> download section while the PP App Store page 404s; switch to https://apps.apple.com/app/id6829021462 when Balint reports PP live
   var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
   // the row only where it fits; otherwise (and always on phones) the hamburger
   function fit(){n.classList.remove('kompakt');

@@ -156,6 +156,13 @@
   }
   @media(max-width:520px){ header .nav.fej2 .fbtn{display:none} }
   @media (max-width:480px) and (orientation:portrait){ header .nav.fej2 .brand span{font-size:21px} }
+  header .nav.fej2 .tbtn{display:none;flex-shrink:0;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2.kompakt .tbtn{display:inline-block}
+  header .nav.fej2 .tbtn:hover{filter:brightness(1.1)}
+  @media(max-width:920px){
+    header .nav.fej2{flex-wrap:wrap;height:auto;min-height:70px;padding-top:9px;padding-bottom:10px;row-gap:8px}
+    header .nav.fej2 .tbtn{display:block;order:9;flex:1 0 100%;text-align:center}
+  }
 </style>
 <link rel="alternate" hreflang="hu" href="https://prepperpapa.hu/kalkulator/aram.html">
 <link rel="alternate" hreflang="en" href="https://prepperpapa.hu/en/calculators/power.html">
@@ -277,6 +284,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <a class="brand" href="/uk/"><img src="/assets/applogo-96.png" width="52" height="52" alt=""><span>PrepperPapa</span></a>
   <div class="linkek"><a class="link" href="/uk/">Головна</a><a class="link" href="/book/uk/" data-ekonyv="menu">Книжка</a> <a class="link" href="/uk/#video">Відео</a> <a class="link" href="/uk/statti.html">База знань</a> <a class="link" href="/uk/kalkuliatory/" aria-current="page">Калькулятори</a> <a class="link" href="/uk/zastosunky/">Застосунок</a> <a class="link" href="/uk/gerah/">Gerah</a> <a class="link" href="https://forum.prepperpapa.hu" target="_blank" rel="noopener">Форум</a> <a class="link" href="/uk/#kontakty">Контакти</a></div>
   <a class="fbtn" href="https://www.youtube.com/@PrepperPapa" target="_blank" rel="noopener">Підписатися</a>
+  <a class="tbtn" href="/uk/zastosunky/">Встановити застосунок</a>
   <details class="nyelvv"><summary aria-label="Мова"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span>UK</span></summary><ul><li><a href="/kalkulator/aram.html" hreflang="hu" lang="hu" data-nyelv="hu">Magyar</a></li><li><a href="/en/calculators/power.html" hreflang="en" lang="en" data-nyelv="en">English</a></li><li><a href="/de/rechner/strom.html" hreflang="de" lang="de" data-nyelv="de">Deutsch</a></li><li><a href="/es/calculadoras/electricidad.html" hreflang="es" lang="es" data-nyelv="es">Español</a></li><li><a href="/pl/kalkulatory/prad.html" hreflang="pl" lang="pl" data-nyelv="pl">Polski</a></li><li><a href="/ro/calculatoare/curent.html" hreflang="ro" lang="ro" data-nyelv="ro">Română</a></li><li><a href="/ru/kalkulyatory/elektrichestvo.html" hreflang="ru" lang="ru" data-nyelv="ru">Русский</a></li><li><a href="/uk/kalkuliatory/elektroenerhiia.html" hreflang="uk" lang="uk" data-nyelv="uk" aria-current="true">Українська</a></li></ul></details>
   <button class="hamb" type="button" aria-label="Меню" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 6.5 H20"/><path d="M4 12 H20"/><path d="M4 17.5 H20"/></svg></button>
 </nav></header>
@@ -724,6 +732,10 @@ if($('araPlusz')) $('araPlusz').onclick = ()=>araEgyeniSor('');
 <footer><div class="lab"><div class="fnav"><a href="/uk/">Головна</a><a href="/uk/statti.html">Статті</a><a href="/uk/kalkuliatory/">Калькулятори</a><a href="/uk/app/">Застосунок</a><a href="https://forum.prepperpapa.hu">Спільнота</a><a href="/uk/konfidentsiinist.html">Конфіденційність</a><a href="/en/terms.html">Умови купівлі (EN)</a><a href="/en/legal-notice.html">Правова інформація (EN)</a><a href="/uk/partnery/">Партнерська програма</a><a href="/uk/gerah/">Gerah</a></div><span>PrepperPapa &middot; Готуйся, не бійся!</span></div></footer>
 <script id="fej2js">
 (function(){var n=document.querySelector('header .nav.fej2');if(!n)return;
+  var t=n.querySelector('.tbtn'),u=navigator.userAgent||'';
+  if(t){if(/Android/i.test(u))t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android';
+    else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://prepperpapa.hu/uk/app/#letoltes';}
+  // iPhone -> download section while the PP App Store page 404s; switch to https://apps.apple.com/app/id6829021462 when Balint reports PP live
   var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
   // the row only where it fits; otherwise (and always on phones) the hamburger
   function fit(){n.classList.remove('kompakt');

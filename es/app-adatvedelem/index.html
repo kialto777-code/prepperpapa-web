@@ -109,6 +109,13 @@
   }
   @media(max-width:520px){ header .nav.fej2 .fbtn{display:none} }
   @media (max-width:480px) and (orientation:portrait){ header .nav.fej2 .brand span{font-size:21px} }
+  header .nav.fej2 .tbtn{display:none;flex-shrink:0;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2.kompakt .tbtn{display:inline-block}
+  header .nav.fej2 .tbtn:hover{filter:brightness(1.1)}
+  @media(max-width:920px){
+    header .nav.fej2{flex-wrap:wrap;height:auto;min-height:70px;padding-top:9px;padding-bottom:10px;row-gap:8px}
+    header .nav.fej2 .tbtn{display:block;order:9;flex:1 0 100%;text-align:center}
+  }
 </style>
 <!-- goaffpro:general -->
 <style id="pp-suti-css">
@@ -202,6 +209,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <a class="brand" href="/es/"><img src="/assets/applogo-96.png" width="52" height="52" alt=""><span>PrepperPapa</span></a>
   <div class="linkek"><a class="link" href="/es/">Inicio</a><a class="link" href="/book/es/" data-ekonyv="menu">E-book</a> <a class="link" href="/es/#videos">Vídeos</a> <a class="link" href="/es/articulos.html">Base de conocimientos</a> <a class="link" href="/es/calculadoras/">Calculadoras</a> <a class="link" href="/es/aplicaciones/">App</a> <a class="link" href="/es/gerah/">Gerah</a> <a class="link" href="https://forum.prepperpapa.hu" target="_blank" rel="noopener">Foro</a> <a class="link" href="/es/#contacto">Contacto</a></div>
   <a class="fbtn" href="https://www.youtube.com/@PrepperPapa" target="_blank" rel="noopener">Suscribirme</a>
+  <a class="tbtn" href="/es/aplicaciones/">Instalar la app</a>
   <button class="hamb" type="button" aria-label="Menú" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 6.5 H20"/><path d="M4 12 H20"/><path d="M4 17.5 H20"/></svg></button>
 </nav></header>
 <main>
@@ -452,6 +460,10 @@ El servidor lo opera un proveedor de alojamiento (véase el apartado 6); el resp
 <footer><div>PrepperPapa &middot; ¡Prepárate, no temas! &middot; <a href="/es/programa-de-socios/">Programa de socios</a> &middot; <a href="/es/gerah/">Gerah</a></div></footer>
 <script id="fej2js">
 (function(){var n=document.querySelector('header .nav.fej2');if(!n)return;
+  var t=n.querySelector('.tbtn'),u=navigator.userAgent||'';
+  if(t){if(/Android/i.test(u))t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android';
+    else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://prepperpapa.hu/es/app/#letoltes';}
+  // iPhone -> download section while the PP App Store page 404s; switch to https://apps.apple.com/app/id6829021462 when Balint reports PP live
   var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
   // the row only where it fits; otherwise (and always on phones) the hamburger
   function fit(){n.classList.remove('kompakt');

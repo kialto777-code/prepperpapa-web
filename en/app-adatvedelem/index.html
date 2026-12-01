@@ -109,6 +109,13 @@
   }
   @media(max-width:520px){ header .nav.fej2 .fbtn{display:none} }
   @media (max-width:480px) and (orientation:portrait){ header .nav.fej2 .brand span{font-size:21px} }
+  header .nav.fej2 .tbtn{display:none;flex-shrink:0;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2.kompakt .tbtn{display:inline-block}
+  header .nav.fej2 .tbtn:hover{filter:brightness(1.1)}
+  @media(max-width:920px){
+    header .nav.fej2{flex-wrap:wrap;height:auto;min-height:70px;padding-top:9px;padding-bottom:10px;row-gap:8px}
+    header .nav.fej2 .tbtn{display:block;order:9;flex:1 0 100%;text-align:center}
+  }
 </style>
 <!-- goaffpro:general -->
 <style id="pp-suti-css">
@@ -202,6 +209,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <a class="brand" href="/en/"><img src="/assets/applogo-96.png" width="52" height="52" alt=""><span>PrepperPapa</span></a>
   <div class="linkek"><a class="link" href="/en/">Home</a><a class="link" href="/book/en/" data-ekonyv="menu">E-book</a> <a class="link" href="/en/#videos">Videos</a> <a class="link" href="/en/articles.html">Knowledge base</a> <a class="link" href="/en/calculators/">Calculators</a> <a class="link" href="/en/apps/">App</a> <a class="link" href="/en/gerah/">Gerah</a> <a class="link" href="https://forum.prepperpapa.hu" target="_blank" rel="noopener">Forum</a> <a class="link" href="/en/#contact">Contact</a></div>
   <a class="fbtn" href="https://www.youtube.com/@PrepperPapa" target="_blank" rel="noopener">Subscribe</a>
+  <a class="tbtn" href="/en/apps/">Install the app</a>
   <button class="hamb" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 6.5 H20"/><path d="M4 12 H20"/><path d="M4 17.5 H20"/></svg></button>
 </nav></header>
 <main>
@@ -452,6 +460,10 @@ The server is run by a hosting provider (see section 6); we are the controller.<
 <footer><div>PrepperPapa &middot; Prepare, don't fear! &middot; <a href="/en/terms.html">Terms</a> &middot; <a href="/en/legal-notice.html">Legal notice</a> &middot; <a href="/en/partners/">Partner program</a> &middot; <a href="/en/gerah/">Gerah</a></div></footer>
 <script id="fej2js">
 (function(){var n=document.querySelector('header .nav.fej2');if(!n)return;
+  var t=n.querySelector('.tbtn'),u=navigator.userAgent||'';
+  if(t){if(/Android/i.test(u))t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android';
+    else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://prepperpapa.hu/en/app/#letoltes';}
+  // iPhone -> download section while the PP App Store page 404s; switch to https://apps.apple.com/app/id6829021462 when Balint reports PP live
   var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
   // the row only where it fits; otherwise (and always on phones) the hamburger
   function fit(){n.classList.remove('kompakt');
