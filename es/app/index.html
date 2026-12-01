@@ -115,6 +115,10 @@
   .hamar{display:inline-block;background:var(--borostyan);color:#1b1407;margin:0 0 12px;
         font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:20px}
   .badge[aria-disabled="true"]{cursor:default}
+  .statusok{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+  .statusok .hamar{margin:0}
+  .allapot-most{display:inline-block;background:var(--zold);color:#0b140a;font-size:12px;font-weight:800;letter-spacing:.1em;
+     text-transform:uppercase;padding:4px 12px;border-radius:20px}
   /* phone mockup */
   /* realistic upright phone frames around the real app screenshots (Boss 22:54 via Marveen 23822):
      Android with a punch-hole camera at the top of the page, iPhone with the Dynamic Island further down.
@@ -199,6 +203,7 @@
   #pp-ertesito-uzenet.hiba{color:#ff8a65}
   .letolt{display:block;min-height:auto;text-align:center}
   .letolt .badges{justify-content:center;margin:22px 0 8px}
+  .letolt .statusok{justify-content:center}
   .gyik{display:block;min-height:auto}
   .gyik .in{max-width:760px}
   /* premium tiles + comparison table */
@@ -270,7 +275,7 @@
     .hero .telhely .tel{width:min(190px,50vw)}
     .hero .telhely .herotel{width:min(232px,60vw);margin:0 auto -14px}
     .hero .in{padding-top:18px;gap:14px}
-    .hero .cta,.hero .badges{justify-content:center}
+    .hero .cta,.hero .badges,.hero .statusok{justify-content:center}
     .hero .cta .btn{min-width:240px;text-align:center}
     .hero .hamar{display:table;margin:0 auto 12px}
     .dia{text-align:center}.dia p{margin:0 auto}
@@ -484,7 +489,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <h1 class="nagy">La preparación en tu bolsillo. <em>También sin internet.</em></h1>
 <p class="lead">Lo que necesitas en un apagón, junto a un coche averiado o en una excursión por el bosque, está en un solo sitio. La versión completa, mapa incluido, sigue funcionando cuando ya no hay internet ni cobertura.</p>
 <div class="cta"><a class="btn amber" href="#comprar">Avísame del lanzamiento</a><a class="btn ghost" href="#recorrido">Mira lo que hace</a></div>
-<div class="hamar">Próximamente</div>
+<div class="statusok"><span class="allapot-most">Android: ya disponible</span><span class="hamar">iPhone: próximamente</span></div>
 <div class="badges">
 <a class="badge play" id="pp-badge-play" href="https://play.google.com/store/apps/details?id=hu.prepperpapa.android&amp;hl=es" target="_blank" rel="noopener" title="Disponible en Google Play"><img src="/app/kepek/google-play-es.png" alt="Disponible en Google Play" width="646" height="250"></a>
 <a class="badge appstore" id="pp-badge-appstore" aria-disabled="true" title="Próximamente en la App Store"><img src="/app/kepek/app-store-es.svg" alt="Descárgala en la App Store (próximamente)" width="151" height="40"></a>
@@ -641,7 +646,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <div class="kicsi">Descarga</div>
 <h2 class="nagy" style="font-size:clamp(30px,6vw,48px)">Para Android y iPhone.</h2>
 <p class="lead" style="margin:0 auto"><b>Android:</b> ya disponible en Google Play. La versión premium también se puede comprar dentro de Google Play.<br><b>iPhone:</b> próximamente en la App Store.</p>
-<div class="hamar">Próximamente</div>
+<div class="statusok"><span class="allapot-most">Android: ya disponible</span><span class="hamar">iPhone: próximamente</span></div>
 <div class="badges">
 <a class="badge play" id="letolt-pp-badge-play" href="https://play.google.com/store/apps/details?id=hu.prepperpapa.android&amp;hl=es" target="_blank" rel="noopener" title="Disponible en Google Play"><img src="/app/kepek/google-play-es.png" alt="Disponible en Google Play" width="646" height="250"></a>
 <a class="badge appstore" id="letolt-pp-badge-appstore" aria-disabled="true" title="Próximamente en la App Store"><img src="/app/kepek/app-store-es.svg" alt="Descárgala en la App Store (próximamente)" width="151" height="40"></a>
