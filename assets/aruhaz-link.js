@@ -47,7 +47,11 @@
     var orig = a.getAttribute('href');
     var cel = ujCel(orig);
     if (!cel) return;
+    // store links carry target="_blank" since 2026-12-01 (Boss TG 47430: desktop opens the store in a new tab); the app
+    // hand-off on a phone stays in the same tab for this one click, as before (no empty tab left behind)
+    var tg = a.getAttribute('target');
+    if (tg !== null) a.removeAttribute('target');
     a.setAttribute('href', cel);
-    setTimeout(function () { a.setAttribute('href', orig); }, 0);
+    setTimeout(function () { a.setAttribute('href', orig); if (tg !== null) a.setAttribute('target', tg); }, 0);
   }, true);
 })();

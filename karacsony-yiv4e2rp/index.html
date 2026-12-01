@@ -538,7 +538,7 @@
 <script id="fej2js">
 (function(){var n=document.querySelector('header .nav.fej2');if(!n)return;
   var t=n.querySelector('.tbtn'),u=navigator.userAgent||'';
-  if(t){if(/Android/i.test(u))t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android';
+  if(t){if(/Android/i.test(u)){t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android&hl=hu';t.target='_blank';t.rel='noopener';}
     else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://prepperpapa.hu/app/#letoltes';}
   // iPhone -> download section while the PP App Store page 404s; switch to https://apps.apple.com/app/id6829021462 when Balint reports PP live
   var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
