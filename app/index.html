@@ -506,7 +506,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <div class="kicsi">PrepperPapa alkalmazás</div>
 <h1 class="nagy">Felkészülés a zsebedben. <em>Internet nélkül is.</em></h1>
 <p class="lead">Ami egy áramszünetben, egy elakadt autó mellett vagy egy erdei túrán kell, egy helyen van. A teljes változat a térképpel együtt akkor is működik, amikor a net és a térerő már nem.</p>
-<div class="cta"><a class="btn amber" href="#vasarlas">Szólj, ha indul</a><a class="btn ghost" href="#bemutato">Nézd meg, mit tud</a></div>
+<div class="cta"><a class="btn amber" href="#vasarlas">Megveszem</a><a class="btn ghost" href="#bemutato">Nézd meg, mit tud</a></div>
 <div class="statusok"><span class="allapot-most">Android: már letölthető</span><span class="hamar">iPhone: hamarosan</span></div>
 <div class="badges">
 <a class="badge appstore" id="pp-badge-appstore" aria-disabled="true" title="Hamarosan az App Store-ban"><img src="/app/kepek/app-store-hu.svg" alt="Letöltés az App Store-ból (hamarosan)" width="151" height="40"></a>
@@ -585,17 +585,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <p class="ar">15 999 Ft</p>
 <p class="halk">Bevezető ár, 2027. január 6-ig érvényes. Ha egy partnerünk kuponkódjával érkezel, további 5% kedvezményt kapsz.</p>
 <p class="vesz"><a class="btn amber" href="/app/penztar/">Megveszem</a></p>
-<!-- CHECKOUT HOOK (Marveen): a vásárlási űrlap/gomb ennek az elemnek a HELYÉRE kerül, amikor a pp-vasarlas élesbe áll.
-     Addig az indulási értesítő űrlap látszik. Element id: pp-checkout -->
-<div id="pp-checkout">
-<p><b>Hamarosan megvásárolható.</b> Add meg az e-mail-címedet, és szólunk, amikor indul.</p>
-<form id="pp-ertesito" novalidate>
-<input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="E-mail-címed" aria-label="E-mail-cím">
-<label><input type="checkbox" name="hozzajarul" required><span>Hozzájárulok, hogy a PrepperPapa e-mailben értesítsen az indulásról. <a href="/adatkezeles.html#ertesito">Adatkezelés</a></span></label>
-<button class="btn amber" type="submit">Értesítést kérek</button>
-<p id="pp-ertesito-uzenet" role="status" aria-live="polite"></p>
-</form>
-</div>
 </div>
 </div></section>
 
