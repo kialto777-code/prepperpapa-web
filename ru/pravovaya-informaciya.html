@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Выходные данные - PrepperPapa</title>
+<meta name="description" content="Выходные данные">
+<link rel="icon" href="/assets/favicon-64.png?v=20261030">
+<meta property="og:title" content="Выходные данные">
+<meta property="og:description" content="Подготовка со здравым смыслом, для реальной жизни.">
+<meta property="og:image" content="https://prepperpapa.hu/assets/hero.jpg">
+<link rel="canonical" href="https://prepperpapa.hu/ru/pravovaya-informaciya.html">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261030">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prepperpapa.hu/ru/pravovaya-informaciya.html">
+<meta property="og:site_name" content="PrepperPapa">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/pacifico.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:'PP Felirat';src:url('/assets/anton-felirat.woff') format('woff');font-display:swap;font-weight:400;font-style:normal}
+  @font-face{font-family:Pacifico;src:url('/assets/pacifico.woff2') format('woff2');
+             font-display:swap;font-weight:400;font-style:normal}
+  :root{
+    --bg:#0B110E; --panel:#121B16; --panel2:#16211B; --line:#22302A;
+    --ink:#EDEBE1; --muted:#98A69D;
+    --zold:#7CB342; --borostyan:#FFB340;
+    --max:1180px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);
+       font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       -webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 26px}
+  .disp{font-family:"Helvetica Neue Condensed","Arial Narrow",Impact,"Haettenschweiler",sans-serif;font-weight:600;letter-spacing:.005em;text-transform:uppercase}
+
+  header{position:sticky;top:0;z-index:30;background:rgba(11,17,14,.86);
+         backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:22px;height:74px}
+  .brand{display:flex;align-items:center;gap:12px;margin-right:auto}
+  .brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;
+             box-shadow:0 0 0 1px rgba(255,179,64,.35),0 0 18px rgba(255,179,64,.16)}
+  .brand span{font-family:'PP Felirat',Impact,'Arial Narrow Bold',sans-serif;font-size:27px;font-weight:400;letter-spacing:.4px;color:#7CB342;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+  .brand img{border-radius:0;box-shadow:none;object-fit:contain}
+  /* Boss 2026-10-19 22:25: logo 30% larger, wordmark smaller on phones in portrait */
+  .brand img{width:52px;height:52px}
+  @media (max-width:480px) and (orientation:portrait){.brand span{font-size:21px}}
+  /* Boss 2026-10-20: the wordmark ran under the first nav link (921-1150px, browser zoom, longer
+     translated labels). The brand never shrinks; when the links do not fit, JS adds .kompakt
+     and the header falls back to the menu button, in every language. */
+  .brand,.brand img,.brand span{flex-shrink:0}
+  .nav a.link{color:var(--muted);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+  .nav a.link:hover{color:var(--ink)}
+  .nav a.link[aria-current]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--zold);padding-bottom:3px}
+  .btn{display:inline-block;background:var(--zold);color:#0B110E;font-weight:700;
+       padding:12px 22px;border-radius:6px;font-size:15px;transition:.15s}
+  .btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid #33453B}
+  .btn.ghost:hover{border-color:var(--zold)}
+  .btn.amber{background:var(--borostyan)}
+
+  /* mobile menu (phones: the .nav links are hidden) */
+  .mmenu{display:none;position:relative}
+  .mmenu summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;
+                 justify-content:center;border:1px solid #33453B;border-radius:6px;color:var(--ink)}
+  .mmenu summary::-webkit-details-marker{display:none}
+  .mmenu summary svg{width:22px;height:22px}
+  .mmenu[open] summary{border-color:var(--zold)}
+  .mmenu nav{position:absolute;right:0;top:54px;min-width:230px;background:var(--panel);
+             border:1px solid var(--line);border-radius:8px;padding:8px 0;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+  .mmenu nav a{display:block;padding:13px 20px;font-size:15px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
+  .mmenu nav a:hover{background:var(--panel2)}
+  .mmenu nav a.mm-yt{display:none;color:var(--zold);font-weight:700;border-top:1px solid var(--line);margin-top:6px}
+  .mmenu nav a.mm-app{color:var(--borostyan);font-weight:700}
+
+  /* HERO */
+  .hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;
+        border-bottom:1px solid var(--line)}
+  .hero .bg{position:absolute;inset:0;background:url('/assets/hero.jpg') center right/cover no-repeat}
+  .hero .veil{position:absolute;inset:0;
+    background:linear-gradient(100deg,#0B110E 8%,rgba(11,17,14,.93) 34%,rgba(11,17,14,.42) 62%,rgba(11,17,14,.15) 100%)}
+  .hero .wrap{position:relative;z-index:2;width:100%;padding-top:96px;padding-bottom:78px}
+  .eyebrow{color:var(--borostyan);font-size:12.5px;letter-spacing:.26em;margin-bottom:22px}
+  h1.disp{font-size:clamp(38px,5.4vw,64px);line-height:1.03;max-width:15ch}
+  h1 .em{color:var(--borostyan)}
+  .lead{color:#C3CCC5;font-size:19.5px;margin-top:24px;max-width:46ch}
+  .cta{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+
+  .tenyek{position:relative;z-index:2;border-top:1px solid var(--line);background:rgba(11,17,14,.72)}
+  .tenyek .wrap{display:flex;gap:52px;flex-wrap:wrap;padding-top:20px;padding-bottom:20px}
+  .teny b{display:block;font-family:"Helvetica Neue Condensed","Arial Narrow",Impact,sans-serif;font-weight:600;font-size:27px;line-height:1.1}
+  .teny span{color:var(--muted);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+
+  section.blk{padding:86px 0;border-bottom:1px solid var(--line)}
+  .head{max-width:58ch;margin-bottom:42px}
+  .szam{color:var(--zold);font-family:"Helvetica Neue Condensed","Arial Narrow",Impact,sans-serif;font-size:13px;letter-spacing:.2em;
+        display:block;margin-bottom:12px}
+  h2.disp{font-size:clamp(27px,3.4vw,40px);line-height:1.1}
+  .head p{color:var(--muted);margin-top:14px;font-size:17.5px}
+
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+           border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .card{background:var(--panel);padding:32px 30px}
+  .card:hover{background:var(--panel2)}
+  .card .ikon{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:10px;background:var(--panel2);margin-bottom:14px}
+  .ikon svg{width:24px;height:24px;color:var(--zold)}
+  .card h3{font-size:20px;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:15.5px}
+
+  .kiemelt{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;margin-bottom:24px}
+  .fo{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .fo img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .fo .ra{position:absolute;left:0;right:0;bottom:0;padding:30px 28px 26px;
+          background:linear-gradient(to top,rgba(11,17,14,.96),rgba(11,17,14,.75) 45%,transparent)}
+  .fo .cim{font-size:23px;font-weight:700;line-height:1.25;margin-top:8px}
+  .badge{display:inline-block;background:var(--borostyan);color:#0B110E;font-size:11.5px;
+         font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 11px;border-radius:4px}
+  .oldal{display:flex;flex-direction:column;gap:24px}
+  .mini{display:flex;gap:15px;align-items:center}
+  .mini img{width:132px;aspect-ratio:16/9;object-fit:cover;border-radius:9px;flex:0 0 auto;
+            border:1px solid var(--line)}
+  .mini .t{font-size:15.5px;font-weight:600;line-height:1.32}
+  .mini:hover .t{color:var(--borostyan)}
+  .tobb{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .vid{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+  .vid img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .vid .t{padding:17px 19px 21px;font-weight:600;font-size:16px;line-height:1.34}
+  .vid:hover{border-color:var(--zold)}
+
+  .ketto{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .nagy{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:38px 34px;
+        position:relative;overflow:hidden}
+  .nagy::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;
+                background:linear-gradient(90deg,var(--zold),transparent 70%)}
+  .nagy.b::before{background:linear-gradient(90deg,var(--borostyan),transparent 70%)}
+  .nagy h3{font-size:25px;margin-bottom:13px}
+  .nagy p{color:var(--muted);margin-bottom:18px}
+  .lista{list-style:none;margin:18px 0 24px}
+  .lista li{padding-left:26px;position:relative;margin-bottom:9px;color:#B9C3BB;font-size:15.5px}
+  .lista li::before{content:"";position:absolute;left:0;top:11px;width:12px;height:2px;background:var(--zold)}
+  .nagy.b .lista li::before{background:var(--borostyan)}
+  .cimke{display:inline-block;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+         font-weight:700;color:var(--borostyan);margin-bottom:14px}
+
+  .zaro{text-align:center;max-width:660px;margin:0 auto}
+  .zaro h2{margin-bottom:16px}
+  .zaro p{color:var(--muted);font-size:17.5px;margin-bottom:28px}
+
+  footer{padding:52px 0 60px;color:var(--muted);font-size:14.5px}
+  .fnav{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:24px}
+  .fnav a:hover{color:var(--ink)}
+  .fbrand{display:flex;align-items:center;gap:11px;margin-bottom:20px}
+  .fbrand img{width:32px;height:32px;border-radius:0}
+  .fbrand span{font-family:'PP Felirat',Impact,'Arial Narrow Bold',sans-serif;font-size:22px;letter-spacing:.4px;color:#7CB342}
+
+  /* ===== 2026-10-19: arculat igazitasa az /app/ oldalhoz (Fonok 21:29) ===== */
+  h1.disp,h2.disp{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+                  font-weight:800;text-transform:none;letter-spacing:-.01em}
+  h1.disp{font-size:clamp(40px,8.6vw,76px);line-height:1.04;max-width:14ch}
+  h2.disp{font-size:clamp(30px,5.4vw,48px);line-height:1.08}
+  .eyebrow,.szam{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+                 font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+  .szam{color:var(--borostyan)}
+  .hero{min-height:100svh}
+  .lefele{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:3;color:var(--muted);font-size:13px;
+          letter-spacing:.15em;text-transform:uppercase;animation:lebeg 2.2s ease-in-out infinite}
+  @keyframes lebeg{50%{transform:translate(-50%,6px)}}
+  .btn{border-radius:10px;padding:13px 24px;letter-spacing:.02em}
+  .teny b{font-family:inherit;font-weight:800;font-size:30px}
+  section.blk{padding:110px 0}
+  .head{margin-bottom:48px}
+  .pillars{gap:16px;background:none;border:0;border-radius:0;overflow:visible}
+  .card{background:linear-gradient(160deg,#1c2a21,#121B16);border:1px solid #2c3d33;border-radius:18px}
+  .card:hover{background:linear-gradient(160deg,#21322a,#141f19)}
+  /* tile pictogram (Boss 2026-10-21 13:21): large and BEHIND the text on narrow tiles (watermark),
+     to the RIGHT of the text on wide tiles. Decided by the tile's own width (container query),
+     so a phone in landscape (single wide column) gets the side layout, desktop 3-column the watermark. */
+  .card{position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;min-height:200px}
+  .card .ikon{position:absolute;z-index:-1;right:-6%;bottom:-10%;width:auto;height:78%;max-height:200px;aspect-ratio:1;
+              margin:0;border:0;border-radius:0;background:none;opacity:.14;pointer-events:none;
+              transition:opacity .3s ease,transform .4s ease}
+  .card .ikon svg{width:100%;height:100%}
+  .card:hover .ikon{opacity:.2;transform:scale(1.03)}
+  .card h3,.card p{position:relative}
+  @container (min-width:520px){
+    .card .ikon{right:4%;bottom:auto;top:50%;height:76%;max-height:170px;transform:translateY(-50%);opacity:.85}
+    .card:hover .ikon{opacity:1;transform:translateY(-50%) scale(1.03)}
+    .card h3,.card p{max-width:calc(100% - min(190px,38%))}
+  }
+  /* desktop browser only (Boss 2026-10-21 13:38): fainter, on the LEFT of the text. Phones (portrait and
+     landscape) keep the released look: hover:hover + pointer:fine + wide viewport never matches a phone. */
+  @media (min-width:921px) and (hover:hover) and (pointer:fine){
+    .card{padding-left:clamp(110px,30%,150px)}
+    .card .ikon{left:22px;right:auto;bottom:auto;top:50%;height:52%;max-height:104px;transform:translateY(-50%);opacity:.28}
+    .card:hover .ikon{opacity:.38;transform:translateY(-50%) scale(1.03)}
+    .card h3,.card p{max-width:none}
+  }
+  .fo,.vid{border-radius:18px}
+  .mini img{border-radius:12px}
+  .nagy{border-radius:18px;background:linear-gradient(160deg,#1c2a21,#121B16);border-color:#2c3d33}
+  /* app showcase */
+
+  /* app + gíra cards (Boss 2026-10-31 TG 31995): same block as on the app pages, epit-app.py TRIO_KARTYAK */
+  .triosav .tk{display:grid;gap:18px;margin-top:30px}
+  @media (min-width:760px){.triosav .tk{grid-template-columns:repeat(3,1fr)}}
+  .triosav a.tkk{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;
+        padding:0 20px 18px;text-decoration:none;color:var(--ink);overflow:hidden;transition:border-color .2s,transform .2s}
+  .triosav a.tkk:hover{transform:translateY(-2px);border-color:var(--zold)}
+  .triosav a.tkk img{display:block;max-width:none;width:calc(100% + 40px);height:auto;aspect-ratio:5/3;object-fit:cover;margin:0 -20px 16px;border-bottom:1px solid var(--line)}
+  .triosav a.tkk h3{margin:0 0 4px;font-size:clamp(21px,2.4vw,26px)}
+  .triosav a.tkk .al{color:var(--borostyan);font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin:0 0 10px}
+  .triosav a.tkk p{flex:1;margin:0 0 12px;color:#C3CCC5}
+  .triosav a.tkk .tovabb{flex:0;color:var(--zold);font-weight:700;margin:0}
+  .triosav a.tkk p.megj{flex:0;font-size:13px;line-height:1.45;color:#9AA59D;margin:0 0 12px}
+  .appsav{background:radial-gradient(120% 80% at 80% 30%,#1d2c22 0%,#0B110E 60%);overflow:hidden}
+  .appsav .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+  .appsav p.lead{margin-top:16px}
+  .appsav .lista{margin:22px 0 28px}
+  .appsav .lista li::before{background:var(--borostyan)}
+  /* realistic upright phone frames around the real app screenshots (Boss 22:54 via Marveen 23822):
+     Android with a punch-hole camera at the top of the page, iPhone with the Dynamic Island further down.
+     A status bar sits above the screenshot so the camera never covers the app header. */
+  .tel{display:block;position:relative;width:min(270px,62vw);margin:0 auto;padding:7px;border-radius:36px;
+       background:linear-gradient(160deg,#34383b,#121415 48%,#26292c);
+       box-shadow:0 0 0 1px #50565a,0 0 0 2px #0a0b0c,0 26px 60px rgba(0,0,0,.6)}
+  .tel::before{content:"";position:absolute;right:-3px;top:21%;width:3px;height:11%;border-radius:0 3px 3px 0;background:#3c4144}
+  .tel .kij{display:block;position:relative;overflow:hidden;border-radius:29px;background:#0B110E}
+  .tel .sb{display:flex;justify-content:space-between;align-items:center;height:26px;padding:0 16px 0 20px;
+       background:#0B110E;color:#e8efe9;font:600 11px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .tel .sb::before{content:"12:45"}
+  .tel .sb svg{height:9px;width:auto;fill:#e8efe9;display:block}
+  .tel .sb::after{content:"";position:absolute;left:50%;top:8px;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;
+       background:#000;box-shadow:0 0 0 1.5px #1d2022}
+  .tel img{display:block;width:100%;height:auto}
+  .tel .kij{padding-bottom:9px}
+  .tel .kij::after{content:"";position:absolute;left:50%;bottom:3px;width:30%;height:3px;margin-left:-15%;border-radius:2px;background:#cfd8d2;opacity:.75}
+  .tel.iphone{padding:9px;border-radius:46px;background:linear-gradient(160deg,#6b6862,#2c2b29 42%,#57544f);
+       box-shadow:0 0 0 1px #8a867f,0 0 0 2.5px #111,0 26px 60px rgba(0,0,0,.6)}
+  .tel.iphone::before{right:-3.5px;top:24%;height:13%;background:#77736c}
+  .tel.iphone::after{content:"";position:absolute;left:-3.5px;top:18%;width:3px;height:7%;border-radius:3px 0 0 3px;background:#77736c;
+       box-shadow:0 calc(min(270px,62vw)*.2) 0 #77736c}
+  .tel.iphone .kij{border-radius:37px;padding-bottom:18px}
+  .tel.iphone .kij::after{bottom:6px;height:4px;width:34%;margin-left:-17%}
+  .tel.iphone .sb{height:34px;padding:0 22px 0 28px}
+  .tel.iphone .sb::before{content:"9:41"}
+  .tel.iphone .sb::after{top:8px;width:26%;height:20px;margin-left:-13%;border-radius:12px;box-shadow:none}
+  .ketto.egyedul{grid-template-columns:1fr}
+  /* app motifs (Fonok 21:35): topo background and compass, only in a few places */
+  .topo{background-image:linear-gradient(rgba(11,17,14,.62),rgba(11,17,14,.76)),url('/assets/hatter-topo.jpg');
+        background-size:cover;background-position:center}
+  .telhely{position:relative;display:flex;justify-content:center;align-items:center;padding:30px 0}
+  .telhely::before{content:"";position:absolute;left:50%;top:50%;width:min(470px,108vw);aspect-ratio:1;
+        transform:translate(-50%,-50%);background:url('/assets/iranytu.png') center/contain no-repeat;opacity:.30;pointer-events:none}
+  .telhely .tel{position:relative}
+  /* reveal */
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+  .rv.lat{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.lefele{animation:none}}
+  @media(max-width:920px){
+    .appsav .wrap{grid-template-columns:1fr}
+    .hero .cta{justify-content:center}
+    .hero .cta .btn,.appsav .btn{min-width:240px;text-align:center}
+    .appsav .rv > .btn{display:table;margin:0 auto}
+    .tel{width:min(230px,60vw)}
+    section.blk{padding:72px 0}
+  }
+
+  @media(max-width:920px){
+    .hero{min-height:100svh}
+    .hero .veil{background:linear-gradient(180deg,rgba(11,17,14,.86),rgba(11,17,14,.94))}
+    .hero .wrap{padding-top:64px;padding-bottom:52px}
+    .tenyek .wrap{gap:26px}
+    .pillars,.tobb,.ketto,.kiemelt{grid-template-columns:1fr}
+    .nav .btn{padding:10px 14px;font-size:14px}
+    section.blk{padding:60px 0}
+  }
+  @media(max-width:520px){
+    .nav > .btn{display:none}
+  }
+  /* MOBILE HERO: image above the headline, fully visible; buttons stay as before (Boss TG 7508) (Boss 2026-11-02, TG 7501/7503) */
+  @media(max-width:920px){
+    .hero{flex-direction:column;align-items:stretch;min-height:0}
+    .hero .bg{position:relative;inset:auto;width:100%;aspect-ratio:16/10;background-position:96% 70%;background-size:185% auto}
+    .hero .veil{inset:auto;top:0;left:0;right:0;width:100%;aspect-ratio:16/10;background:linear-gradient(180deg,rgba(11,17,14,0) 55%,rgba(11,17,14,1) 100%)}
+    .hero .wrap{padding-top:18px;padding-bottom:64px}
+  }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "PrepperPapa", "url": "https://prepperpapa.hu/", "logo": "https://prepperpapa.hu/assets/applogo-192.png", "description": "Тесты снаряжения в реальных условиях, практические руководства и база знаний. Отключение электричества, вода, тепло, связь. Готовься, но не бойся.", "sameAs": ["https://www.youtube.com/@PrepperPapa", "https://www.tiktok.com/@prepperpapa", "https://www.facebook.com/prepperpapa", "https://www.instagram.com/prepperpapa"], "email": "prepperpapa@gmail.com"}</script>
+<style id="fej2">
+  header .nav.fej2{max-width:1320px;margin:0 auto;padding:0 26px;display:flex;align-items:center;gap:18px;height:74px;flex-wrap:nowrap;position:relative}
+  header .nav.fej2 .brand{width:auto;margin-right:auto;flex-shrink:0}
+  header .nav.fej2 .brand img{width:52px;height:52px}
+  header .nav.fej2 .linkek{display:flex;align-items:center;gap:18px;flex-shrink:0;order:0;position:static;flex:0 0 auto;overflow:visible;padding:0;
+     background:none;border:0;box-shadow:none;-webkit-mask-image:none;mask-image:none}
+  header .nav.fej2 a.link{display:inline;flex-shrink:0;white-space:nowrap;color:var(--muted);font-size:13.5px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}
+  header .nav.fej2 a.link:hover{color:var(--ink)}
+  header .nav.fej2 a.link[aria-current]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--zold);padding-bottom:3px}
+  header .nav.fej2 .fbtn{flex-shrink:0;display:inline-block;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2 .fbtn:hover{filter:brightness(1.1)}
+  header .nav.fej2 .nyelvv,header .nav.fej2 .nyelvv.sarok{position:relative;right:auto;top:auto;margin-left:0;flex-shrink:0}
+  header .nav.fej2 .hamb{display:none;flex-shrink:0;width:44px;height:44px;align-items:center;justify-content:center;background:none;
+     border:1px solid #33453B;border-radius:8px;color:var(--ink);cursor:pointer;padding:0}
+  header .nav.fej2 .hamb svg{width:22px;height:22px}
+  header .nav.fej2.nyitva .hamb{border-color:var(--zold)}
+  /* the hamburger mode: phones by CSS, and any width where the row does not fit (JS adds .kompakt) */
+  header .nav.fej2.kompakt .hamb{display:flex}
+  header .nav.fej2.kompakt .linkek{display:none;position:absolute;right:16px;top:calc(100% - 6px);z-index:60;flex-direction:column;
+     align-items:stretch;gap:0;min-width:240px;padding:8px 0;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+     box-shadow:0 14px 40px rgba(0,0,0,.5)}
+  header .nav.fej2.kompakt.nyitva .linkek{display:flex}
+  header .nav.fej2.kompakt a.link{display:block;padding:13px 20px;font-size:15px;color:var(--ink);box-shadow:none}
+  header .nav.fej2.kompakt a.link[aria-current]{color:var(--zold);box-shadow:inset 3px 0 0 var(--zold)}
+  @media(max-width:920px){
+    header .nav.fej2{padding:0 16px;gap:12px;height:70px}
+    header .nav.fej2 .hamb{display:flex}
+    header .nav.fej2 .linkek{display:none;position:absolute;right:16px;top:calc(100% - 6px);z-index:60;flex-direction:column;
+       align-items:stretch;gap:0;min-width:240px;padding:8px 0;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+       box-shadow:0 14px 40px rgba(0,0,0,.5)}
+    header .nav.fej2.nyitva .linkek{display:flex}
+    header .nav.fej2 a.link{display:block;padding:13px 20px;font-size:15px;color:var(--ink);box-shadow:none}
+    header .nav.fej2 a.link[aria-current]{color:var(--zold);box-shadow:inset 3px 0 0 var(--zold)}
+  }
+  @media(max-width:520px){ header .nav.fej2 .fbtn{display:none} }
+  @media (max-width:480px) and (orientation:portrait){ header .nav.fej2 .brand span{font-size:21px} }
+  header .nav.fej2 .tbtn{display:none;flex-shrink:0;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2.kompakt .tbtn{display:inline-block}
+  header .nav.fej2 .tbtn:hover{filter:brightness(1.1)}
+  @media(max-width:920px){
+    header .nav.fej2{flex-wrap:wrap;height:auto;min-height:70px;padding-top:9px;padding-bottom:10px;row-gap:8px}
+    header .nav.fej2 .tbtn{display:block;order:9;flex:1 0 100%;text-align:center}
+  }
+</style>
+<style>
+  .nyelvv{position:relative;margin-left:4px}
+  .nyelvv summary{list-style:none;cursor:pointer;height:40px;min-width:46px;padding:0 10px;display:flex;align-items:center;
+     justify-content:center;gap:6px;border:1px solid #33453B;border-radius:8px;color:#EDEBE1;font-size:13px;font-weight:700;
+     letter-spacing:.06em;text-transform:uppercase}
+  .nyelvv summary::-webkit-details-marker{display:none}
+  .nyelvv summary svg{width:16px;height:16px}
+  .nyelvv[open] summary{border-color:#7CB342}
+  .nyelvv ul{position:absolute;right:0;top:48px;list-style:none;margin:0;padding:6px 0;min-width:170px;z-index:60;
+     background:#121B16;border:1px solid #22302A;border-radius:8px;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+  .nyelvv li{margin:0}
+  .nyelvv a{display:block;padding:10px 16px;color:#EDEBE1;text-decoration:none;font-size:15px}
+  .nyelvv a:hover{background:#16211B}
+  .nyelvv a[aria-current]{color:#FFB340;font-weight:700}
+  /* /app/ and /utmutato/: on phones the brand takes the whole first row and the links wrap below it;
+     the picker sits in the first row's corner, so long link words (ru, uk) cannot push it to a third row */
+  /* the FAQ's generic details{border-bottom;padding} drew a stray line under the picker (2026-10-26) */
+  .nyelvv{border-bottom:0;padding:0}
+  @media (max-width:920px){ .nav{position:relative} .nyelvv.sarok{position:absolute;right:16px;top:10px;margin:0} }
+</style>
+<!-- goaffpro:general -->
+<style id="pp-suti-css">
+#pp-suti{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;max-height:calc(100vh - 24px);
+  overflow:auto;background:#121B16;color:#EDEBE1;border:1px solid #33453B;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.6);
+  padding:16px 18px;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:left}
+#pp-suti[hidden],#pp-suti .ppr[hidden]{display:none}
+#pp-suti h2{font-size:17px;margin:0 0 6px;color:#EDEBE1;font-weight:700;line-height:1.3}
+#pp-suti p{margin:0 0 12px;font-size:14px;color:#C9CFC6}
+#pp-suti a{color:#7CB342}
+#pp-suti .ppr{border-top:1px solid #22302A;margin:0 0 12px}
+#pp-suti .ppk{border-bottom:1px solid #22302A;padding:10px 0;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#pp-suti .ppk>div:first-child{flex:1 1 300px}
+#pp-suti .ppk b{display:block;font-size:15px;color:#EDEBE1}
+#pp-suti .ppk p{margin:2px 0 0;font-size:13px}
+#pp-suti .ppseg{display:flex;gap:6px;flex:0 0 auto}
+#pp-suti button{font:inherit;font-size:14px;font-weight:700;cursor:pointer;border-radius:6px;padding:9px 14px;
+  background:transparent;color:#EDEBE1;border:1px solid #7CB342;min-height:40px}
+#pp-suti button:hover{background:#1A2820}
+#pp-suti button:focus-visible{outline:2px solid #FFB340;outline-offset:2px}
+#pp-suti .ppseg button[aria-pressed="true"]{background:#7CB342;color:#0B110E}
+#pp-suti .ppm{display:block;width:100%;margin:12px 0 0}
+#pp-suti .ppgomb{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+#pp-suti .ppgomb .ppfo,#pp-suti .ppgomb .ppel{flex:1 1 150px;min-height:48px;font-size:16px}
+#pp-suti .ppgomb .ppfo{background:#7CB342;color:#0B110E;border:2px solid #7CB342;font-weight:800}
+#pp-suti .ppgomb .ppfo:hover{background:#8FCB52;border-color:#8FCB52}
+#pp-suti .ppgomb .ppel{border:2px solid #C9CFC6;color:#EDEBE1}
+#pp-suti .ppgomb .ppbe{flex:0 0 auto;align-self:center;border:0;min-height:40px;padding:8px 6px;color:#C9CFC6;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#pp-suti .ppgomb .ppbe:hover{background:transparent;color:#EDEBE1}
+@media(max-width:520px){#pp-suti{left:8px;right:8px;bottom:8px;padding:14px}#pp-suti .ppseg{width:100%}#pp-suti .ppseg button{flex:1}
+  #pp-suti .ppgomb .ppfo,#pp-suti .ppgomb .ppel{padding:9px 8px;font-size:15px}#pp-suti .ppgomb .ppbe{flex:1 1 100%}}
+</style>
+<script>window.PP_SUTI_CFG={"v": 1, "nap": 365, "shop": "zktbdakdtn", "ga": "G-K4K2L8JMN5", "gaExp": 36720000, "adatv": "/ru/konfidentsialnost.html", "pc": ["pp_ref", "ref", "source", "dcode", "discount_code", "sitestripe", "noref"], "pe": ["gfp_"], "sc": ["_ga", "_gid", "_gat"], "se": ["_ga_", "_gat_"], "t": {"cim": "Файлы cookie и согласие", "rovid": "Мы используем файлы cookie только с твоего согласия: для отслеживания партнёров и анонимной статистики посещений. Если откажешься, всё равно всё работает, а решение можно в любой момент изменить в пункте «Настройки cookie» внизу страницы.", "p_cim": "Отслеживание партнёров", "p_le": "Если ты пришёл по ссылке одного из наших партнёров, мы запоминаем в файлах cookie код партнёра и время перехода (pp_ref и файлы cookie GoAffPro, на 90 дней), чтобы определить, какому партнёру положена комиссия, если ты совершишь покупку. Купон партнёра засчитывается ему и без файлов cookie.", "s_cim": "Статистика посещений", "s_le": "Анонимная статистика посещений с Google Analytics 4 (файлы cookie _ga). Мы не используем её для рекламы и профилирования; без твоего согласия она даже не загружается.", "igen": "Принимаю", "nem": "Отклоняю", "mind_igen": "Принять все", "beall": "Настройки", "ment": "Сохранить выбранное", "adatv": "Политика конфиденциальности", "link": "Настройки cookie"}};
+(function(){var C=window.PP_SUTI_CFG,K='pp-suti',mem=null,kesz={p:0,s:0},doboz=null,valasz={};
+function olvas(){var s=mem;try{var r=localStorage.getItem(K);if(r)s=JSON.parse(r);}catch(e){}
+ if(!s||s.v!==C.v||!(Date.now()-s.t<C.nap*864e5))return null;return s;}
+function ment(p,st){var s={v:C.v,p:p?1:0,s:st?1:0,t:Date.now()};mem=s;try{localStorage.setItem(K,JSON.stringify(s));}catch(e){}return s;}
+function partner(){if(kesz.p)return;kesz.p=1;(function(){try{var m=/[?&]ref=([^&#]*)/.exec(location.search);if(!m)return;var r=decodeURIComponent(m[1]).trim();if(!/^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$/.test(r))return;var d=/(^|\.)prepperpapa\.hu$/.test(location.hostname)?'; domain=.prepperpapa.hu':'';document.cookie='pp_ref='+encodeURIComponent(r+'~'+Date.now())+'; max-age=7776000; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'')+d;}catch(e){}})();
+ var e=document.createElement('script');e.async=true;e.src='https://api.goaffpro.com/loader.js?shop='+C.shop;document.head.appendChild(e);}
+function stat(){if(kesz.s||!C.ga)return;kesz.s=1;window.dataLayer=window.dataLayer||[];
+ window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};
+ gtag('js',new Date());gtag('config',C.ga,{cookie_expires:C.gaExp,allow_google_signals:false,allow_ad_personalization_signals:false});
+ var e=document.createElement('script');e.async=true;e.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(C.ga);document.head.appendChild(e);}
+function torol(nevek,elotag){var h=location.hostname,p=h.split('.'),dl=['','; domain='+h];
+ for(var i=0;i<p.length-1;i++)dl.push('; domain=.'+p.slice(i).join('.'));
+ document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(!n)return;
+  if(nevek.indexOf(n)<0&&!elotag.some(function(x){return n.indexOf(x)===0;}))return;
+  dl.forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; path=/'+d;});});
+ try{for(var j=localStorage.length-1;j>=0;j--){var k=localStorage.key(j);
+  if(nevek.indexOf(k)>=0||elotag.some(function(x){return k.indexOf(x)===0;}))localStorage.removeItem(k);}}catch(e){}}
+function alkalmaz(s){if(s.p)partner();if(s.s)stat();}
+function tilt(s){if(!s.s&&C.ga)window['ga-disable-'+C.ga]=true;if(!s.p)torol(C.pc,C.pe);if(!s.s)torol(C.sc,C.se);}
+function dont(p,st){var s=ment(p,st);tilt(s);bezar();
+ if((!p&&kesz.p)||(!st&&kesz.s)){location.reload();return;}alkalmaz(s);}
+function el(t,a,x){var e=document.createElement(t);if(a)for(var k in a)e.setAttribute(k,a[k]);if(x)e.textContent=x;return e;}
+function jelol(){doboz.querySelectorAll('.ppseg button').forEach(function(b){
+ b.setAttribute('aria-pressed',String(valasz[b.getAttribute('data-k')]===+b.getAttribute('data-v')));});}
+function kat(k,cim,le){var d=el('div',{'class':'ppk'}),t=el('div');t.appendChild(el('b',{id:'pp-suti-'+k},cim));t.appendChild(el('p',null,le));
+ var g=el('div',{'class':'ppseg',role:'group','aria-labelledby':'pp-suti-'+k});
+ [[1,C.t.igen],[0,C.t.nem]].forEach(function(x){var b=el('button',{type:'button','data-k':k,'data-v':x[0],'aria-pressed':'false'},x[1]);
+  b.addEventListener('click',function(){valasz[k]=x[0];jelol();});g.appendChild(b);});
+ d.appendChild(t);d.appendChild(g);return d;}
+function epit(){doboz=el('div',{id:'pp-suti',role:'dialog','aria-labelledby':'pp-suti-c','aria-describedby':'pp-suti-d'});
+ doboz.appendChild(el('h2',{id:'pp-suti-c'},C.t.cim));var p=el('p',{id:'pp-suti-d'},C.t.rovid);
+ if(C.adatv){p.appendChild(document.createTextNode(' '));p.appendChild(el('a',{href:C.adatv},C.t.adatv));}
+ doboz.appendChild(p);var r=el('div',{'class':'ppr',id:'pp-suti-r'});r.hidden=true;
+ r.appendChild(kat('p',C.t.p_cim,C.t.p_le));r.appendChild(kat('s',C.t.s_cim,C.t.s_le));
+ var m=el('button',{type:'button','class':'ppm','data-pp':'ment'},C.t.ment);
+ m.addEventListener('click',function(){dont(valasz.p===1,valasz.s===1);});r.appendChild(m);doboz.appendChild(r);
+ var g=el('div',{'class':'ppgomb'});
+ [['mind_igen','ppfo',C.t.mind_igen,function(){dont(1,1);}],['mind_nem','ppel',C.t.nem,function(){dont(0,0);}],
+  ['beall','ppbe',C.t.beall,function(){reszlet(r.hidden,true);}]]
+ .forEach(function(x){var b=el('button',{type:'button','data-pp':x[0],'class':x[1]},x[2]);b.addEventListener('click',x[3]);g.appendChild(b);});
+ g.lastChild.setAttribute('aria-controls','pp-suti-r');g.lastChild.setAttribute('aria-expanded','false');
+ doboz.appendChild(g);document.body.appendChild(doboz);}
+function reszlet(be,fokusz){var r=doboz.querySelector('.ppr');r.hidden=!be;
+ doboz.querySelector('[data-pp="beall"]').setAttribute('aria-expanded',String(be));
+ if(be&&fokusz){var f=r.querySelector('button');if(f)f.focus();}}
+function nyit(){var s=olvas();valasz=s?{p:s.p,s:s.s}:{};if(!doboz)epit();reszlet(!!s,false);doboz.hidden=false;jelol();
+ var f=doboz.querySelector(s?'.ppr button':'.ppgomb button');if(f&&s)f.focus();}
+function bezar(){if(doboz)doboz.hidden=true;}
+window.ppSutiBeallitas=nyit;
+function lablec(){var f=document.querySelector('footer');if(!f||f.querySelector('.pp-suti-link'))return;
+ var a=el('a',{href:'#','class':'pp-suti-link',role:'button'},C.t.link);
+ var n=f.querySelector('.fnav');if(n){n.appendChild(a);return;}
+ var d=f.querySelector('div')||f;d.appendChild(document.createTextNode(' · '));d.appendChild(a);}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.pp-suti-link,[data-pp-suti]');
+ if(a){e.preventDefault();nyit();}});
+var s0=olvas();if(s0){tilt(s0);alkalmaz(s0);}
+function indul(){lablec();if(!olvas())nyit();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',indul);else indul();})();</script>
+<!-- /goaffpro:general -->
+<script type="application/ld+json" id="pp-ld">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "PrepperPapa", "url": "https://prepperpapa.hu/ru/", "inLanguage": "ru"}]}</script>
+<style id="tenyracs">/* Boss TG 48170: phones get a clean 2x2 grid, two equal columns, left-aligned cells */@media(max-width:600px){.tenyek .wrap{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;row-gap:18px}.tenyek .teny{min-width:0}.tenyek .teny b{font-size:clamp(19px,5.8vw,30px);white-space:nowrap}.tenyek .teny span{display:block;font-size:11.5px;letter-spacing:.08em;overflow-wrap:anywhere}}</style>
+<style>main.jogi{max-width:var(--max,820px);margin:0 auto;padding:44px 22px 80px}main.jogi h1{font-size:34px;line-height:1.22;margin:0 0 14px}main.jogi h2{font-size:24px;margin:38px 0 12px}main.jogi p,main.jogi li{margin:0 0 12px;line-height:1.6}main.jogi ul{padding-left:22px}main.jogi a{color:inherit;text-decoration:underline}</style>
+</head>
+<body>
+<svg class="pp-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+<defs>
+<symbol id="pp-fenyszoro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 8.5 H10 V15.5 H3 Z"/><path d="M10 9.8 L15 7.5 V16.5 L10 14.2 Z"/><path d="M18 9 H21.5"/><path d="M18 12 H22.5"/><path d="M18 15 H21.5"/></g></symbol>
+<symbol id="pp-terkep" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M9 3.5 L3 6 V20.5 L9 18 L15 20.5 L21 18 V3.5 L15 6 Z"/><path d="M9 3.5 V18"/><path d="M15 6 V20.5"/></g></symbol>
+<symbol id="pp-kommunikacio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 21 V13"/><path d="M8 21 H16"/><circle cx="12" cy="10.5" r="1.7"/><path d="M8.6 8.6 A4.8 4.8 0 0 1 15.4 8.6"/><path d="M5.6 5.6 A9 9 0 0 1 18.4 5.6"/></g></symbol>
+<symbol id="pp-tudastar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 6.6 L3.5 4.4 V18.6 L12 20.8"/><path d="M12 6.6 L20.5 4.4 V18.6 L12 20.8"/><path d="M12 6.6 V20.8"/><path d="M6 9 H9.5"/><path d="M6 12.2 H9.5"/><path d="M14.5 9 H18"/><path d="M14.5 12.2 H18"/></g></symbol>
+<symbol id="pp-keszlet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><rect x="2.5" y="13" width="8.5" height="7.5"/><rect x="13" y="13" width="8.5" height="7.5"/><rect x="7.75" y="4" width="8.5" height="7.5"/><path d="M6.75 13 V20.5"/><path d="M17.25 13 V20.5"/><path d="M12 4 V11.5"/></g></symbol>
+<symbol id="pp-vissza" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M20 12 H4.5"/><path d="M10.5 5.5 L4 12 L10.5 18.5"/></g></symbol>
+<symbol id="pp-tobb" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></g></symbol>
+</defs>
+</svg>
+
+<header><nav class="nav fej2">
+  <a class="brand" href="/ru/"><img src="/assets/applogo-96.png" width="52" height="52" alt=""><span>PrepperPapa</span></a>
+  <div class="linkek"><a class="link" href="/ru/" aria-current="page">Главная</a><a class="link" href="/book/ru/" data-ekonyv="menu">Книга</a> <a class="link" href="#video">Видео</a> <a class="link" href="#znaniya">База знаний</a> <a class="link" href="/ru/kalkulyatory/">Калькуляторы</a> <a class="link" href="/ru/prilozheniya/">Приложение</a> <a class="link" href="/ru/gerah/">Gerah</a> <a class="link" href="https://forum.prepperpapa.hu" target="_blank" rel="noopener">Форум</a> <a class="link" href="#kontakty">Контакты</a></div>
+  <a class="fbtn" href="https://www.youtube.com/@PrepperPapa" target="_blank" rel="noopener">Подписаться</a>
+  <a class="tbtn" href="/ru/prilozheniya/">Установить приложение</a>
+  <details class="nyelvv"><summary aria-label="Язык"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span>RU</span></summary><ul><li><a href="/" hreflang="hu" lang="hu" data-nyelv="hu">Magyar</a></li><li><a href="/en/" hreflang="en" lang="en" data-nyelv="en">English</a></li><li><a href="/de/" hreflang="de" lang="de" data-nyelv="de">Deutsch</a></li><li><a href="/es/" hreflang="es" lang="es" data-nyelv="es">Español</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-nyelv="pl">Polski</a></li><li><a href="/ro/" hreflang="ro" lang="ro" data-nyelv="ro">Română</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-nyelv="ru" aria-current="true">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-nyelv="uk">Українська</a></li></ul></details>
+  <button class="hamb" type="button" aria-label="Меню" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 6.5 H20"/><path d="M4 12 H20"/><path d="M4 17.5 H20"/></svg></button>
+</nav></header>
+<main class="jogi">
+<h1>Выходные данные</h1>
+<p>Оператор: Nagy János László, индивидуальный предприниматель</p>
+<p>Место нахождения: 3128 Vizslás, József Attila út 15, Венгрия</p>
+<p>Регистрационный номер: 63017434</p>
+<p>Регистрирующий орган: Национальная налоговая и таможенная служба Венгрии (Nemzeti Adó- és Vámhivatal)</p>
+<p>Налоговый номер: 92514027-1-32</p>
+<p>E-mail: <a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a></p>
+<p>Телефон: +36 30 508 0088</p>
+<p>Хостинг-провайдер: Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen, Германия, <a href="mailto:info@hetzner.com">info@hetzner.com</a></p>
+<p><a href="/impresszum.html" hreflang="hu">Magyar változat</a></p>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fbrand"><img src="/assets/applogo-96.png" width="32" height="32" alt=""><span>PrepperPapa</span></div>
+    <div class="fnav"><a href="https://www.youtube.com/@PrepperPapa" target="_blank" rel="noopener">YouTube</a> <a href="https://www.tiktok.com/@prepperpapa" target="_blank" rel="noopener">TikTok</a> <a href="https://www.facebook.com/prepperpapa" target="_blank" rel="noopener">Facebook</a> <a href="https://www.instagram.com/prepperpapa" target="_blank" rel="noopener">Instagram</a> <a href="https://forum.prepperpapa.hu" target="_blank" rel="noopener">Сообщество</a> <a href="/ru/stati.html">Статьи</a> <a href="/ru/kalkulyatory/">Калькуляторы</a> <a href="/ru/konfidentsialnost.html">Конфиденциальность</a> <a href="/ru/usloviya.html">Условия покупки (EN)</a> <a href="/ru/pravovaya-informaciya.html">Правовая информация (EN)</a> <a href="/ru/partnyory/">Партнёрская программа</a> <a href="/ru/gerah/">Gerah</a></div>
+    <div>PrepperPapa · Готовься, не бойся!</div>
+  </div>
+</footer>
+
+<script>
+(function(){var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('lat');});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('lat');io.unobserve(e.target);}});},{threshold:.12});
+  els.forEach(function(e){io.observe(e);});})();
+</script>
+<script id="fej2js">
+(function(){var n=document.querySelector('header .nav.fej2');if(!n)return;
+  var t=n.querySelector('.tbtn'),u=navigator.userAgent||'';
+  if(t){if(/Android/i.test(u)){t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android&hl=ru';t.target='_blank';t.rel='noopener';}
+    else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://prepperpapa.hu/ru/app/#letoltes';}
+  // iPhone -> download section while the PP App Store page 404s; switch to https://apps.apple.com/app/id6829021462 when Balint reports PP live
+  var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
+  // the row only where it fits; otherwise (and always on phones) the hamburger
+  function fit(){n.classList.remove('kompakt');
+    if(mq.matches||n.scrollWidth>n.clientWidth)n.classList.add('kompakt');
+    if(!n.classList.contains('kompakt'))zar();}
+  function zar(){n.classList.remove('nyitva');if(h)h.setAttribute('aria-expanded','false');}
+  if(h)h.addEventListener('click',function(e){e.stopPropagation();var o=n.classList.toggle('nyitva');h.setAttribute('aria-expanded',o?'true':'false');});
+  document.addEventListener('click',function(e){if(!n.contains(e.target))zar();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')zar();});
+  n.querySelectorAll('.linkek a').forEach(function(a){a.addEventListener('click',zar);});
+  fit();window.addEventListener('resize',fit);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+<script>(function(){var m={"videok": "video", "tudastar": "znaniya", "kapcsolat": "kontakty", "bemutato": "obzor", "vasarlas": "pokupka", "ertesito": "uvedomleniya", "osszevetes": "sravnenie", "partnerprogram": "partnyory"};function f(){var h=decodeURIComponent(location.hash.slice(1));if(m[h]){var e=document.getElementById(m[h]);try{history.replaceState(null,'','#'+m[h]);}catch(x){}if(e)e.scrollIntoView();}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();window.addEventListener('hashchange',f);})();</script>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-nyelv]');
+  if(a){try{localStorage.setItem('pp-nyelv',a.getAttribute('data-nyelv'));}catch(x){}}});
+</script>
+<style id="tbtnrejt">@media(max-width:920px){header .nav.fej2 .tbtn{max-height:60px;overflow:hidden;transition:max-height .25s ease,opacity .2s ease,padding .25s ease,margin .25s ease}header .nav.fej2.tbtn-rejt .tbtn{max-height:0;opacity:0;padding-top:0;padding-bottom:0;margin-top:-8px;pointer-events:none}}@media(prefers-reduced-motion:reduce){header .nav.fej2 .tbtn{transition:none}}</style>
+<script id="tbtnrejtjs">
+/* Boss TG 48154/48156: on scroll down the install bar slides away under the header; back on scroll up or at the top */
+(function(){var n=document.querySelector('header .nav.fej2');if(!n||!n.querySelector('.tbtn'))return;var y=window.scrollY,f=false;
+var z=0;function a(r){if(n.classList.contains('tbtn-rejt')!==r){n.classList.toggle('tbtn-rejt',r);z=Date.now()+400}}
+function k(){var u=window.scrollY,d=u-y;f=false;if(Date.now()<z){y=u;return}/* the bar's own height change moves the page: not a user scroll */
+if(u<=40)a(false);else if(d>6)a(true);else if(d<-6)a(false);y=u}
+window.addEventListener('scroll',function(){if(!f){f=true;requestAnimationFrame(k)}},{passive:true})})();
+</script>
+</body>
+</html>
