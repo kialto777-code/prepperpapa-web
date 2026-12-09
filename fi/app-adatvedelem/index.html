@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrepperPapa- ja Wordlight-sovellukset: tietosuojaseloste - PrepperPapa</title>
+<meta name="description" content="PrepperPapa- ja Wordlight-sovellusten tietosuojaseloste.">
+<link rel="canonical" href="https://prepperpapa.hu/fi/app-adatvedelem/">
+<link rel="icon" href="/assets/favicon-64.png?v=20261030">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PrepperPapa- ja Wordlight-sovellukset: tietosuojaseloste">
+<meta property="og:description" content="PrepperPapa- ja Wordlight-sovellusten tietosuojaseloste.">
+<meta property="og:url" content="https://prepperpapa.hu/fi/app-adatvedelem/">
+<meta property="og:site_name" content="PrepperPapa">
+<meta property="og:locale" content="hu_HU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prepperpapa.hu/assets/hero.jpg">
+<meta property="og:image" content="https://prepperpapa.hu/assets/hero.jpg">
+<link rel="preload" href="/assets/pacifico.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:'PP Felirat';src:url('/assets/anton-felirat.woff') format('woff');font-display:swap;font-weight:400;font-style:normal}
+  @font-face{font-family:Pacifico;src:url('/assets/pacifico.woff2') format('woff2');
+             font-display:swap;font-weight:400;font-style:normal}
+  :root{--bg:#0B110E;--panel:#121B16;--line:#22302A;--ink:#EDEBE1;--muted:#98A69D;
+         --zold:#7CB342;--borostyan:#FFB340;--max:760px}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);
+       font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       -webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block;border-radius:8px;margin:26px auto}
+  a{color:var(--zold)}
+  header{border-bottom:1px solid var(--line);background:rgba(11,17,14,.92)}
+  .nav{max-width:var(--max);margin:0 auto;padding:0 22px;display:flex;align-items:center;
+        gap:18px;height:70px}
+  .brand{display:flex;align-items:center;gap:11px;margin-right:auto;text-decoration:none;color:var(--ink)}
+  .brand img{width:38px;height:38px;border-radius:50%;margin:0}
+  .brand span{font-family:'PP Felirat',Impact,'Arial Narrow Bold',sans-serif;font-size:26px;font-weight:400;letter-spacing:.4px;color:#7CB342;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+  .brand img{border-radius:0}
+  /* Boss 2026-10-19 22:25: logo 30% larger, wordmark smaller on phones in portrait */
+  .brand img{width:50px;height:50px}
+  @media (max-width:480px) and (orientation:portrait){.brand span{font-size:20px}}
+  .nav a.link{color:var(--muted);font-size:14px;letter-spacing:.05em;text-transform:uppercase;
+               text-decoration:none}
+  .nav a.link:hover{color:var(--ink)}
+  /* phones: the language picker needs the room (2026-10-19); the page ends with a link back home */
+  @media(max-width:520px){.nav{gap:12px;padding:0 16px}.nav a.link{display:none}}
+  main{max-width:var(--max);margin:0 auto;padding:44px 22px 80px}
+  h1{font-size:34px;line-height:1.22;margin-bottom:14px}
+  h2{font-size:24px;margin:38px 0 12px}
+  h3{font-size:19px;margin:28px 0 10px}
+  h4{font-size:17px;margin:22px 0 8px}
+  p{margin:0 0 17px}
+  ul,ol{margin:0 0 17px 22px}
+  li{margin-bottom:7px}
+  hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+  .meta{color:var(--muted);font-size:14px;margin-bottom:30px}
+  .cimkek{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 0}
+  .cimke{background:var(--panel);border:1px solid var(--line);border-radius:999px;
+          padding:5px 13px;font-size:13px;color:var(--muted)}
+  .video{position:relative;padding-bottom:56.25%;height:0;margin:26px 0;border-radius:8px;
+          overflow:hidden}
+  .video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+  .vissza{display:inline-block;margin-top:44px;color:var(--muted);text-decoration:none;font-size:15px}
+  .vissza:hover{color:var(--ink)}
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  footer div{max-width:var(--max);margin:0 auto;padding:26px 22px}
+</style>
+<style id="appadat">
+  .nyelvek{font-size:14px;color:var(--muted);margin:0 0 18px}.nyelvek a{margin-right:10px}
+  .nyelvek b{margin-right:10px;color:var(--ink)}
+  table.adat{border-collapse:collapse;width:100%;margin:0 0 18px;font-size:15px}
+  table.adat th,table.adat td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  table.adat th{color:var(--ink);background:rgba(255,255,255,.03)}
+  .tabla{overflow-x:auto;-webkit-overflow-scrolling:touch}
+</style>
+<style id="fej2">
+  header .nav.fej2{max-width:1320px;margin:0 auto;padding:0 26px;display:flex;align-items:center;gap:18px;height:74px;flex-wrap:nowrap;position:relative}
+  header .nav.fej2 .brand{width:auto;margin-right:auto;flex-shrink:0}
+  header .nav.fej2 .brand img{width:52px;height:52px}
+  header .nav.fej2 .linkek{display:flex;align-items:center;gap:18px;flex-shrink:0;order:0;position:static;flex:0 0 auto;overflow:visible;padding:0;
+     background:none;border:0;box-shadow:none;-webkit-mask-image:none;mask-image:none}
+  header .nav.fej2 a.link{display:inline;flex-shrink:0;white-space:nowrap;color:var(--muted);font-size:13.5px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}
+  header .nav.fej2 a.link:hover{color:var(--ink)}
+  header .nav.fej2 a.link[aria-current]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--zold);padding-bottom:3px}
+  header .nav.fej2 .fbtn{flex-shrink:0;display:inline-block;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2 .fbtn:hover{filter:brightness(1.1)}
+  header .nav.fej2 .nyelvv,header .nav.fej2 .nyelvv.sarok{position:relative;right:auto;top:auto;margin-left:0;flex-shrink:0}
+  header .nav.fej2 .hamb{display:none;flex-shrink:0;width:44px;height:44px;align-items:center;justify-content:center;background:none;
+     border:1px solid #33453B;border-radius:8px;color:var(--ink);cursor:pointer;padding:0}
+  header .nav.fej2 .hamb svg{width:22px;height:22px}
+  header .nav.fej2.nyitva .hamb{border-color:var(--zold)}
+  /* the hamburger mode: phones by CSS, and any width where the row does not fit (JS adds .kompakt) */
+  header .nav.fej2.kompakt .hamb{display:flex}
+  header .nav.fej2.kompakt .linkek{display:none;position:absolute;right:16px;top:calc(100% - 6px);z-index:60;flex-direction:column;
+     align-items:stretch;gap:0;min-width:240px;padding:8px 0;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+     box-shadow:0 14px 40px rgba(0,0,0,.5)}
+  header .nav.fej2.kompakt.nyitva .linkek{display:flex}
+  header .nav.fej2.kompakt a.link{display:block;padding:13px 20px;font-size:15px;color:var(--ink);box-shadow:none}
+  header .nav.fej2.kompakt a.link[aria-current]{color:var(--zold);box-shadow:inset 3px 0 0 var(--zold)}
+  @media(max-width:920px){
+    header .nav.fej2{padding:0 16px;gap:12px;height:70px}
+    header .nav.fej2 .hamb{display:flex}
+    header .nav.fej2 .linkek{display:none;position:absolute;right:16px;top:calc(100% - 6px);z-index:60;flex-direction:column;
+       align-items:stretch;gap:0;min-width:240px;padding:8px 0;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+       box-shadow:0 14px 40px rgba(0,0,0,.5)}
+    header .nav.fej2.nyitva .linkek{display:flex}
+    header .nav.fej2 a.link{display:block;padding:13px 20px;font-size:15px;color:var(--ink);box-shadow:none}
+    header .nav.fej2 a.link[aria-current]{color:var(--zold);box-shadow:inset 3px 0 0 var(--zold)}
+  }
+  @media(max-width:520px){ header .nav.fej2 .fbtn{display:none} }
+  @media (max-width:480px) and (orientation:portrait){ header .nav.fej2 .brand span{font-size:21px} }
+  header .nav.fej2 .tbtn{display:none;flex-shrink:0;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2.kompakt .tbtn{display:inline-block}
+  header .nav.fej2 .tbtn:hover{filter:brightness(1.1)}
+  @media(max-width:920px){
+    header .nav.fej2{flex-wrap:wrap;height:auto;min-height:70px;padding-top:9px;padding-bottom:10px;row-gap:8px}
+    header .nav.fej2 .tbtn{display:block;order:9;flex:1 0 100%;text-align:center}
+  }
+</style>
+<!-- goaffpro:general -->
+<style id="pp-suti-css">
+#pp-suti{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;max-height:calc(100vh - 24px);
+  overflow:auto;background:#121B16;color:#EDEBE1;border:1px solid #33453B;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.6);
+  padding:16px 18px;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:left}
+#pp-suti[hidden],#pp-suti .ppr[hidden]{display:none}
+#pp-suti h2{font-size:17px;margin:0 0 6px;color:#EDEBE1;font-weight:700;line-height:1.3}
+#pp-suti p{margin:0 0 12px;font-size:14px;color:#C9CFC6}
+#pp-suti a{color:#7CB342}
+#pp-suti .ppr{border-top:1px solid #22302A;margin:0 0 12px}
+#pp-suti .ppk{border-bottom:1px solid #22302A;padding:10px 0;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#pp-suti .ppk>div:first-child{flex:1 1 300px}
+#pp-suti .ppk b{display:block;font-size:15px;color:#EDEBE1}
+#pp-suti .ppk p{margin:2px 0 0;font-size:13px}
+#pp-suti .ppseg{display:flex;gap:6px;flex:0 0 auto}
+#pp-suti button{font:inherit;font-size:14px;font-weight:700;cursor:pointer;border-radius:6px;padding:9px 14px;
+  background:transparent;color:#EDEBE1;border:1px solid #7CB342;min-height:40px}
+#pp-suti button:hover{background:#1A2820}
+#pp-suti button:focus-visible{outline:2px solid #FFB340;outline-offset:2px}
+#pp-suti .ppseg button[aria-pressed="true"]{background:#7CB342;color:#0B110E}
+#pp-suti .ppm{display:block;width:100%;margin:12px 0 0}
+#pp-suti .ppgomb{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+#pp-suti .ppgomb .ppfo,#pp-suti .ppgomb .ppel{flex:1 1 150px;min-height:48px;font-size:16px}
+#pp-suti .ppgomb .ppfo{background:#7CB342;color:#0B110E;border:2px solid #7CB342;font-weight:800}
+#pp-suti .ppgomb .ppfo:hover{background:#8FCB52;border-color:#8FCB52}
+#pp-suti .ppgomb .ppel{border:2px solid #C9CFC6;color:#EDEBE1}
+#pp-suti .ppgomb .ppbe{flex:0 0 auto;align-self:center;border:0;min-height:40px;padding:8px 6px;color:#C9CFC6;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#pp-suti .ppgomb .ppbe:hover{background:transparent;color:#EDEBE1}
+@media(max-width:520px){#pp-suti{left:8px;right:8px;bottom:8px;padding:14px}#pp-suti .ppseg{width:100%}#pp-suti .ppseg button{flex:1}
+  #pp-suti .ppgomb .ppfo,#pp-suti .ppgomb .ppel{padding:9px 8px;font-size:15px}#pp-suti .ppgomb .ppbe{flex:1 1 100%}}
+</style>
+<script>window.PP_SUTI_CFG={"v": 1, "nap": 365, "shop": "zktbdakdtn", "ga": "G-K4K2L8JMN5", "gaExp": 36720000, "adatv": "/en/privacy.html", "pc": ["pp_ref", "ref", "source", "dcode", "discount_code", "sitestripe", "noref"], "pe": ["gfp_"], "sc": ["_ga", "_gid", "_gat"], "se": ["_ga_", "_gat_"], "t": {"cim": "Evästeet ja suostumus", "rovid": "Käytämme evästeitä vain suostumuksellasi: kumppaniseurantaan ja anonyymeihin kävijätilastoihin. Jos kieltäydyt, kaikki toimii silti, ja voit muuttaa valintaasi milloin tahansa sivun alareunan kohdassa ”Evästeasetukset”.", "p_cim": "Kumppaniseuranta", "p_le": "Jos tulet jonkun kumppanimme linkin kautta, muistamme kumppanin koodin ja napsautuksen ajankohdan evästeissä (pp_ref- ja GoAffPro-evästeet, 90 päivän ajan), jotta voimme määrittää, kenelle kumppanille kuuluu provisio, jos ostat. Kumppanin alennuskoodi hyvitetään kumppanille ilman evästeitäkin.", "s_cim": "Kävijätilastot", "s_le": "Anonyymit kävijätilastot Google Analytics 4:llä (_ga-evästeet). Emme käytä sitä mainontaan emmekä profilointiin; ilman suostumustasi sitä ei edes ladata.", "igen": "Hyväksy", "nem": "Hylkää", "mind_igen": "Hyväksy kaikki", "beall": "Asetukset", "ment": "Tallenna valinta", "adatv": "Tietosuojaseloste", "link": "Evästeasetukset"}};
+(function(){var C=window.PP_SUTI_CFG,K='pp-suti',mem=null,kesz={p:0,s:0},doboz=null,valasz={};
+function olvas(){var s=mem;try{var r=localStorage.getItem(K);if(r)s=JSON.parse(r);}catch(e){}
+ if(!s||s.v!==C.v||!(Date.now()-s.t<C.nap*864e5))return null;return s;}
+function ment(p,st){var s={v:C.v,p:p?1:0,s:st?1:0,t:Date.now()};mem=s;try{localStorage.setItem(K,JSON.stringify(s));}catch(e){}return s;}
+function partner(){if(kesz.p)return;kesz.p=1;(function(){try{var m=/[?&]ref=([^&#]*)/.exec(location.search);if(!m)return;var r=decodeURIComponent(m[1]).trim();if(!/^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$/.test(r))return;var d=/(^|\.)prepperpapa\.hu$/.test(location.hostname)?'; domain=.prepperpapa.hu':'';document.cookie='pp_ref='+encodeURIComponent(r+'~'+Date.now())+'; max-age=7776000; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'')+d;}catch(e){}})();
+ var e=document.createElement('script');e.async=true;e.src='https://api.goaffpro.com/loader.js?shop='+C.shop;document.head.appendChild(e);}
+function stat(){if(kesz.s||!C.ga)return;kesz.s=1;window.dataLayer=window.dataLayer||[];
+ window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};
+ gtag('js',new Date());gtag('config',C.ga,{cookie_expires:C.gaExp,allow_google_signals:false,allow_ad_personalization_signals:false});
+ var e=document.createElement('script');e.async=true;e.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(C.ga);document.head.appendChild(e);}
+function torol(nevek,elotag){var h=location.hostname,p=h.split('.'),dl=['','; domain='+h];
+ for(var i=0;i<p.length-1;i++)dl.push('; domain=.'+p.slice(i).join('.'));
+ document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(!n)return;
+  if(nevek.indexOf(n)<0&&!elotag.some(function(x){return n.indexOf(x)===0;}))return;
+  dl.forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; path=/'+d;});});
+ try{for(var j=localStorage.length-1;j>=0;j--){var k=localStorage.key(j);
+  if(nevek.indexOf(k)>=0||elotag.some(function(x){return k.indexOf(x)===0;}))localStorage.removeItem(k);}}catch(e){}}
+function alkalmaz(s){if(s.p)partner();if(s.s)stat();}
+function tilt(s){if(!s.s&&C.ga)window['ga-disable-'+C.ga]=true;if(!s.p)torol(C.pc,C.pe);if(!s.s)torol(C.sc,C.se);}
+function dont(p,st){var s=ment(p,st);tilt(s);bezar();
+ if((!p&&kesz.p)||(!st&&kesz.s)){location.reload();return;}alkalmaz(s);}
+function el(t,a,x){var e=document.createElement(t);if(a)for(var k in a)e.setAttribute(k,a[k]);if(x)e.textContent=x;return e;}
+function jelol(){doboz.querySelectorAll('.ppseg button').forEach(function(b){
+ b.setAttribute('aria-pressed',String(valasz[b.getAttribute('data-k')]===+b.getAttribute('data-v')));});}
+function kat(k,cim,le){var d=el('div',{'class':'ppk'}),t=el('div');t.appendChild(el('b',{id:'pp-suti-'+k},cim));t.appendChild(el('p',null,le));
+ var g=el('div',{'class':'ppseg',role:'group','aria-labelledby':'pp-suti-'+k});
+ [[1,C.t.igen],[0,C.t.nem]].forEach(function(x){var b=el('button',{type:'button','data-k':k,'data-v':x[0],'aria-pressed':'false'},x[1]);
+  b.addEventListener('click',function(){valasz[k]=x[0];jelol();});g.appendChild(b);});
+ d.appendChild(t);d.appendChild(g);return d;}
+function epit(){doboz=el('div',{id:'pp-suti',role:'dialog','aria-labelledby':'pp-suti-c','aria-describedby':'pp-suti-d'});
+ doboz.appendChild(el('h2',{id:'pp-suti-c'},C.t.cim));var p=el('p',{id:'pp-suti-d'},C.t.rovid);
+ if(C.adatv){p.appendChild(document.createTextNode(' '));p.appendChild(el('a',{href:C.adatv},C.t.adatv));}
+ doboz.appendChild(p);var r=el('div',{'class':'ppr',id:'pp-suti-r'});r.hidden=true;
+ r.appendChild(kat('p',C.t.p_cim,C.t.p_le));r.appendChild(kat('s',C.t.s_cim,C.t.s_le));
+ var m=el('button',{type:'button','class':'ppm','data-pp':'ment'},C.t.ment);
+ m.addEventListener('click',function(){dont(valasz.p===1,valasz.s===1);});r.appendChild(m);doboz.appendChild(r);
+ var g=el('div',{'class':'ppgomb'});
+ [['mind_igen','ppfo',C.t.mind_igen,function(){dont(1,1);}],['mind_nem','ppel',C.t.nem,function(){dont(0,0);}],
+  ['beall','ppbe',C.t.beall,function(){reszlet(r.hidden,true);}]]
+ .forEach(function(x){var b=el('button',{type:'button','data-pp':x[0],'class':x[1]},x[2]);b.addEventListener('click',x[3]);g.appendChild(b);});
+ g.lastChild.setAttribute('aria-controls','pp-suti-r');g.lastChild.setAttribute('aria-expanded','false');
+ doboz.appendChild(g);document.body.appendChild(doboz);}
+function reszlet(be,fokusz){var r=doboz.querySelector('.ppr');r.hidden=!be;
+ doboz.querySelector('[data-pp="beall"]').setAttribute('aria-expanded',String(be));
+ if(be&&fokusz){var f=r.querySelector('button');if(f)f.focus();}}
+function nyit(){var s=olvas();valasz=s?{p:s.p,s:s.s}:{};if(!doboz)epit();reszlet(!!s,false);doboz.hidden=false;jelol();
+ var f=doboz.querySelector(s?'.ppr button':'.ppgomb button');if(f&&s)f.focus();}
+function bezar(){if(doboz)doboz.hidden=true;}
+window.ppSutiBeallitas=nyit;
+function lablec(){var f=document.querySelector('footer');if(!f||f.querySelector('.pp-suti-link'))return;
+ var a=el('a',{href:'#','class':'pp-suti-link',role:'button'},C.t.link);
+ var n=f.querySelector('.fnav');if(n){n.appendChild(a);return;}
+ var d=f.querySelector('div')||f;d.appendChild(document.createTextNode(' · '));d.appendChild(a);}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.pp-suti-link,[data-pp-suti]');
+ if(a){e.preventDefault();nyit();}});
+var s0=olvas();if(s0){tilt(s0);alkalmaz(s0);}
+function indul(){lablec();if(!olvas())nyit();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',indul);else indul();})();</script>
+<!-- /goaffpro:general -->
+</head>
+<body>
+<svg class="pp-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+<defs>
+<symbol id="pp-fenyszoro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 8.5 H10 V15.5 H3 Z"/><path d="M10 9.8 L15 7.5 V16.5 L10 14.2 Z"/><path d="M18 9 H21.5"/><path d="M18 12 H22.5"/><path d="M18 15 H21.5"/></g></symbol>
+<symbol id="pp-terkep" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M9 3.5 L3 6 V20.5 L9 18 L15 20.5 L21 18 V3.5 L15 6 Z"/><path d="M9 3.5 V18"/><path d="M15 6 V20.5"/></g></symbol>
+<symbol id="pp-kommunikacio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 21 V13"/><path d="M8 21 H16"/><circle cx="12" cy="10.5" r="1.7"/><path d="M8.6 8.6 A4.8 4.8 0 0 1 15.4 8.6"/><path d="M5.6 5.6 A9 9 0 0 1 18.4 5.6"/></g></symbol>
+<symbol id="pp-tudastar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 6.6 L3.5 4.4 V18.6 L12 20.8"/><path d="M12 6.6 L20.5 4.4 V18.6 L12 20.8"/><path d="M12 6.6 V20.8"/><path d="M6 9 H9.5"/><path d="M6 12.2 H9.5"/><path d="M14.5 9 H18"/><path d="M14.5 12.2 H18"/></g></symbol>
+<symbol id="pp-keszlet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><rect x="2.5" y="13" width="8.5" height="7.5"/><rect x="13" y="13" width="8.5" height="7.5"/><rect x="7.75" y="4" width="8.5" height="7.5"/><path d="M6.75 13 V20.5"/><path d="M17.25 13 V20.5"/><path d="M12 4 V11.5"/></g></symbol>
+<symbol id="pp-vissza" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M20 12 H4.5"/><path d="M10.5 5.5 L4 12 L10.5 18.5"/></g></symbol>
+<symbol id="pp-tobb" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></g></symbol>
+</defs>
+</svg>
+<header><nav class="nav fej2">
+  <a class="brand" href="/en/"><img src="/assets/applogo-96.png" width="52" height="52" alt=""><span>PrepperPapa</span></a>
+  <div class="linkek"><a class="link" href="/en/">Etusivu</a><a class="link" href="/book/en/" data-ekonyv="menu">E-kirja</a> <a class="link" href="/en/#videos">Videot</a> <a class="link" href="/en/articles.html">Tietopankki</a> <a class="link" href="/en/calculators/">Laskurit</a> <a class="link" href="/en/apps/">Sovellus</a> <a class="link" href="/en/gerah/">Gerah</a> <a class="link" href="https://forum.prepperpapa.hu" target="_blank" rel="noopener">Foorumi</a> <a class="link" href="/en/#contact">Yhteystiedot</a></div>
+  <a class="fbtn" href="https://www.youtube.com/@PrepperPapa" target="_blank" rel="noopener">Tilaa</a>
+  <a class="tbtn" href="/en/apps/">Asenna sovellus</a>
+  <button class="hamb" type="button" aria-label="Valikko" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 6.5 H20"/><path d="M4 12 H20"/><path d="M4 17.5 H20"/></svg></button>
+</nav></header>
+<main>
+<p class="nyelvek"><a href="/app-adatvedelem/" hreflang="hu">Magyar</a> <a href="/en/app-adatvedelem/" hreflang="en">English</a> <a href="/de/app-adatvedelem/" hreflang="de">Deutsch</a> <a href="/es/app-adatvedelem/" hreflang="es">Español</a> <a href="/pl/app-adatvedelem/" hreflang="pl">Polski</a> <a href="/ro/app-adatvedelem/" hreflang="ro">Română</a> <a href="/ru/app-adatvedelem/" hreflang="ru">Русский</a> <a href="/uk/app-adatvedelem/" hreflang="uk">Українська</a> <a href="/sv/app-adatvedelem/" hreflang="sv">Svenska</a> <b>Suomi</b> <a href="/fr/app-adatvedelem/" hreflang="fr">Français</a></p>
+<h1>PrepperPapa- ja Wordlight-sovellukset: tietosuojaseloste</h1>
+<p>Tämä seloste koskee <strong>PrepperPapa</strong>-sovellusta ja <strong>Wordlight</strong>-sovellusta (PrepperPapan raamatunlukusovellus, erillinen sovellus). Siellä, missä kaksi sovellusta eroavat toisistaan, kerromme siitä erikseen. Prepperpapa.hu-verkkosivuston tietosuojaseloste on erillinen asiakirja.</p>
+<p><strong>Voimassa: 1. joulukuuta 2026 (julkaisupäivä).</strong></p>
+<h2>1. Lyhyesti</h2>
+<ul>
+<li>PrepperPapa-sovellus on rakennettu toimimaan ilman verkkoyhteyttä: varastosi, muistiinpanosi, karttapisteesi, hätäkorttisi, lompakkosi ja keskustelusi Noahin kanssa pysyvät puhelimessasi. Wordlight on raamatunlukusovellus: teksti on puhelimessasi, eikä lukemiseen tarvita tiliä.</li>
+<li>Tietoja siirtyy palvelimellemme, kun <strong>luot tilin tai kirjaudut sisään</strong>, <strong>käytät huoneita</strong>, <strong>lähetät SOS-hälytyksen tai sijaintisi huoneisiisi</strong>, <strong>lähetät palautetta tai ilmoituksen</strong>, <strong>lunastat premiumin</strong>, <strong>käytät suosittelijaohjelmaa</strong>, <strong>saat Gerahia päivittäisestä lukemisesta tai lukuohjelmasta</strong>, <strong>jätät rukousaiheen</strong>, <strong>lataat raamatunkäännöksen tai äänitteen</strong>, <strong>otat käyttöön lukuajan synkronoinnin, raamattutietojen synkronoinnin tai varmuuskopioinnin tiliisi</strong>, tai <strong>tilaat uutiskirjeen</strong>, tai <strong>otat käyttöön anonyymit päivätilastot</strong>. Wordlightissa sisäänkirjautuminen ei ole pakollista; sitä tarvitaan vain premiumin lunastamiseen, rukousaiheen jättämiseen, uutiskirjeeseen, lukuajan synkronointiin, raamattutietojen synkronointiin ja varmuuskopiointiin tiliisi. Wordlightissa saavutetusta päivätavoitteesta Gerah siirtyy PrepperPapa-lompakkoon, jos PrepperPapa on asennettuna samaan puhelimeen. Tämän lisäksi Wordlightin lukutiedot päätyvät palvelimelle vain, jos otat käyttöön lukuajan synkronoinnin (3.13), anonyymit päivätilastot (3.17) tai raamattutietojen synkronoinnin (3.18).</li>
+<li>Huoneviestien teksti salataan puhelimessasi ennen lähettämistä. Palvelin ei voi lukea tekstiä. Palvelin kyllä näkee, kuka on minkäkin huoneen jäsen, millä nimellä, milloin joku kirjoitti ja onko SOS-signaali lähetetty.</li>
+<li>Sovelluksessa ei ole mainostunnusta, ei seurantaohjelmia, ei käyttäytymisanalytiikkaa, ei Google Analyticsia eikä kaatumisraportointipalvelua. Emme myy tietoja emmekä profiloi sinua. Ainoa seuranta on uutiskirjeen avaamisen ja linkkien napsauttamisen seuranta, ja vain jos tilaat uutiskirjeen erikseen (3.11).</li>
+<li>Voit poistaa tilisi ja siihen sidotut tiedot: katso kohta 9.</li>
+</ul>
+<h2>2. Kuka käsittelee tietojasi</h2>
+<p>Rekisterinpitäjä: <strong>Nagy János László, yksityinen elinkeinonharjoittaja</strong> (kotipaikka: 3128 Vizslás, József Attila út 15., Unkari; rekisterinumero: 63017434; veronumero: 92514027-1-32; toiminnan alkamispäivä: 2026-10-28).<br>
+Yhteystiedot tietosuoja-asioissa: <strong><a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a></strong>.<br>
+Palvelinta ylläpitää palvelinhotellipalvelun tarjoaja (katso kohta 6); rekisterinpitäjä olemme me.</p>
+<h2>3. Mitä käsittelemme, miksi, millä oikeusperusteella ja kuinka kauan</h2>
+<p>Oikeusperusteet viittaavat GDPR:n 6 artiklan 1 kohtaan (Euroopan parlamentin ja neuvoston asetus (EU) 2016/679). ”Sopimuksen täytäntöönpano” tarkoittaa tässä sitä, että ilman tietoja emme voi tarjota sinun pyytämääsi toimintoa.</p>
+<h3>3.1. Tili ja sisäänkirjautuminen</h3>
+<ul>
+<li><strong>Tiedot:</strong> sähköpostiosoite; jos olet aiemmin asettanut tilillesi salasanan, salasanan yksisuuntainen (scrypt) tiiviste, ei koskaan itse salasanaa; jos kirjaudut sisään Google- tai Apple-tilillä, jäljempänä olevassa kohdassa ”Sisäänkirjautuminen Google- tai Apple-tilillä” luetellut tiedot; tilin luomisen ja viimeisimmän sisäänkirjautumisen ajankohta; tilin tila (aktiivinen, odottava, peruutettu); sähköpostitse saatu vahvistuskoodi (lyhyen aikaa, palvelimen muistissa tai tiivisteenä).</li>
+<li><strong>Testiversio:</strong> käynnistyessään testiversio lähettää palvelimelle sähköpostiosoitteesi ja laitetunnuksesi, ja palvelin palauttaa allekirjoitetun, vanhenevan käyttöluvan; palvelin ei tallenna sitä.</li>
+<li><strong>Tarkoitus:</strong> sisäänkirjautuminen, huoneiden, premiumin, suosittelijaohjelman, päivittäisestä lukemisesta saatavan Gerahin, lukuajan synkronoinnin, varmuuskopioinnin tiliisi ja uutiskirjeen sitominen tiliisi, väärinkäytösten estäminen. PrepperPapa pyytää tiliä näitä toimintoja varten; Wordlightissa sisäänkirjautuminen ei ole pakollista. Samaa tiliä käytetään molemmissa sovelluksissa. Voit kirjautua sisään sähköpostiosoitteella ja kuusinumeroisella koodilla (ilman salasanaa) tai halutessasi Androidilla Google-tilillä ja selaimessa Google- tai Apple-tilillä; jos olet aiemmin asettanut salasanan, voit kirjautua myös salasanallasi.</li>
+<li><strong>Oikeusperuste:</strong> sopimuksen täytäntöönpano (6 artiklan 1 kohdan b alakohta); sisäänkirjautumisyritysten rajoittaminen on oikeutettu etu (6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Säilytysaika:</strong> kunnes poistat tilin. Poistamisen jälkeen tiedot säilyvät varmuuskopioissa enintään noin 12 viikkoa (palvelin säilyttää 14 päivittäistä ja 8 viikoittaista varmuuskopiota, ja toinen Unkarissa sijaitseva kone säilyttää 30 päivittäistä ja 12 viikoittaista kopiota; foorumin varmuuskopio on 7 päivittäistä, samalla palvelimella).</li>
+<li><strong>Laitteesi:</strong> tiliisi liitettyjen laitteiden luettelo. Jokaisesta laitteesta tallennamme sovelluksen laitetunnuksen, sovelluksen nimeämän laitemallin (esimerkiksi SM-S938B) sekä ensimmäisen ja viimeisen käyttökerran ajankohdan. Jokaisesta tilistä tallennamme lisäksi viimeisimmän yhteyden katkaisun ajankohdan ja sen, mitkä laitteet katkaistiin. Androidilla laitetunnus on tunniste, jonka järjestelmä antaa tälle sovellukselle (ANDROID_ID): se pysyy samana uudelleenasennuksen jälkeen, mikään toisen kehittäjän sovellus ei saa samaa tunnusta, ja se vaihtuu, kun puhelin palautetaan tehdasasetuksiin. iPhonessa se on satunnainen tunniste, jonka sovellus tallentaa puhelimen Keychainiin, joten se säilyy myös uudelleenasennuksessa. Emme lue mainostunnusta emmekä käytä laitetunnusta seurantaan. <strong>Tarkoitus:</strong> tunnistaa uudelleenasennettu puhelin samaksi laitteeksi, jotta se ei vie uutta paikkaa tilisi laiterajasta; antaa sinun nähdä ja katkaista laitteesi luettelosta; ja estää laiterajan kiertäminen. <strong>Oikeusperuste:</strong> sopimuksen täytäntöönpano (6 artiklan 1 kohdan b alakohta); rajan kiertämisen estäminen on oikeutettu etu (6 artiklan 1 kohdan f alakohta). <strong>Säilytysaika:</strong> niin kauan kuin laite kuuluu tiliisi. Yhteyden katkaisun merkinnät ja ajankohta säilyvät, kunnes tili poistetaan, koska 30 päivän katkaisusääntö ja sääntö, jonka mukaan katkaistu laite ei palaa itsestään, riippuvat niistä. Ne poistetaan, kun poistat tilin, lukuun ottamatta ostokirjanpidon tietoja, kuten kohdassa 3.7.</li>
+<li><strong>Sisäänkirjautuminen Google- tai Apple-tilillä (vain jos valitset tämän):</strong> Tällöin kirjaudut sisään Googlen tai Applen luona (jos salasanaa kysytään, annat sen heille, et meille), emmekä välitä heille mitään tietoja sinusta. Heiltä käytämme vain tämän: heidän luonaan olevan tilisi pysyvän tunnisteen (kirjain- ja numerojono) ja heidän vahvistamansa sähköpostiosoitteen; emme pyydä nimeäsi. Applen luona voit piilottaa sähköpostiosoitteesi: tällöin saamme välitysosoitteen, joka päättyy @privaterelay.appleid.com ja joka välittää sähköpostimme todelliseen osoitteeseesi, emmekä näe todellista osoitettasi. Emme saa salasanaasi emmekä yhteystietojasi, emmekä tallenna nimeäsi tai profiilikuvaasi (Androidilla Google saattaa lähettää nekin kirjautumistietojen mukana; hylkäämme ne). Tilillesi tallennamme tunnisteen (palveluntarjoajakohtaisesti), sähköpostiosoitteen (tai välitysosoitteen), sisäänkirjautumistavan ja yhdistämisen ajankohdan. Apple-kirjautumisen yhteydessä tallennamme myös Applelta saadun käyttötunnuksen salattuna, yksinomaan sitä varten, että tilin poistamisen yhteydessä voimme päättää myös sovelluksemme käyttöoikeuden Applen luona. Jos vahvistettu sähköpostiosoite vastaa olemassa olevan tilisi osoitetta, kirjaudut samalle tilille; välitysosoitteella luodaan erillinen tili. Myöhemmissä kirjautumisissa tunnistamme sinut tunnisteen perusteella, joten kirjaudut samalle tilille, vaikka sähköpostiosoitteesi olisi Googlen tai Applen luona välillä muuttunut. Jos toinen Google- tai Apple-tili on jo sidottu meillä sähköpostiosoitteeseen, emme salli kirjautumista tällä tavalla; tällöin voit kirjautua sähköpostikoodilla. Kirjautumisesta Google tai Apple näkee, että kirjauduit sovellukseemme, ja milloin; se suorittaa kirjautumisen itsenäisenä rekisterinpitäjänä oman tietosuojaselosteensa mukaisesti (Google: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a> ; Apple: <a href="https://www.apple.com/legal/privacy/" rel="noopener">https://www.apple.com/legal/privacy/</a>). Jos et halua tätä, valitse sisäänkirjautuminen sähköpostikoodilla (lähetämme koodin sisältävän sähköpostin Gmailista, katso alla oleva huomautus); voit käyttää Wordlightia myös kirjautumatta sisään. <strong>Tarkoitus:</strong> sisäänkirjautuminen ja sen liittäminen tiliisi. <strong>Oikeusperuste:</strong> sopimuksen täytäntöönpano (6 artiklan 1 kohdan b alakohta). <strong>Säilytysaika:</strong> kunnes tili poistetaan, ja varmuuskopioissa enintään noin 12 viikkoa; Apple-yhteyden tiedot poistetaan myös aiemmin, jos päätät yhteyden Applen luona (katso jäljempänä). <strong>Yhteyden purkaminen:</strong> Google- tai Apple-tilisi asetuksissa (Google: kolmannen osapuolen sovellusten ja palvelujen kohdassa; Apple: kohdassa ”Kirjaudu Applella”) voit milloin tahansa lopettaa sen käytön meille kirjautumiseen. Jos päätät yhteyden Applen luona, Apple ilmoittaa siitä meille, ja poistamme myös Apple-tunnisteesi ja käyttötunnuksen. Googlen luona päätetystä yhteydestä emme saa ilmoitusta: tunniste jää meille, kunnes tilisi poistetaan, ja jos kirjaudut Googlella uudelleen, päädyt samalle tilille. Tiliäsi ei kummassakaan tapauksessa poisteta, ja voit edelleen kirjautua sähköpostikoodilla (välitysosoitteella tämän osoitteen kautta, kunhan välitys on Applen luona päällä). Tilin poistaminen on kuvattu kohdassa 9; silloin poistetaan myös Google- ja Apple-kirjautumisen tiedot, ja päätämme myös sovelluksemme käyttöoikeuden Applen luona (jos Apple ei ole sillä hetkellä tavoitettavissa, yritämme myöhemmin uudelleen).</li>
+<li><strong>Huomautus:</strong> lähetämme vahvistuskoodin Gmail-tililtä (Google sähköpostipalvelun tarjoajana).</li>
+</ul>
+<h3>3.2. Huoneet (ryhmäviestintä)</h3>
+<ul>
+<li><strong>Tiedot, jotka palvelin näkee selkokielisinä:</strong> huoneen nimi ja kieli; jäsenten tunnukset ja näyttönimet; profiilikuva; kuka pyysi liittymistä ja milloin, pyynnön mukana kirjoitettu esittely sekä se, että hyväksyit säännöt ja ilmoitit olevasi vähintään 16-vuotias (yksi arvo, pyynnön ajankohdan kanssa); kutsut (vanhenemisaikoineen); viestien lähettäjä, aika, kiireellisyysmerkintä sekä muokkaus- ja poistoajat; reaktiot, tallennetut kohteet, lukumerkinnät; jäsenen tiliin sidottu tunnus; poistettujen jäsenten luettelo (sähköpostiosoite, nimi, aika). Nämä tiedot <strong>eivät ole salattuja</strong>.</li>
+<li><strong>Tiedot, jotka palvelin saa normaalisti vain salattuina:</strong> viestien teksti (AES-GCM 256, huoneen avaimella; avainta käsittelevät jäsenten puhelimet; jos otat käyttöön varmuuskopioinnin tiliisi (3.14), huoneidesi avaimet ovat myös salatussa varmuuskopiossasi, emmekä voi lukea sitäkään) sekä jäsenten väliset yksityisviestit. Joidenkin vanhempien tai järjestelmän lähettämien viestien teksti on tallennettu palvelimelle salaamattomana. Viesteihin liitetyt kuvat (enintään 500 kt) sovellus salaa normaalisti puhelimessa, mutta palvelin hyväksyy myös salaamattoman kuvan, joten salaus on sovelluksen toimintatapa, ei palvelimen takuu. <strong>Huoneen kuva ja jäsenten profiilikuvat tallennetaan salaamattomina</strong> tietokantaan.</li>
+<li><strong>Tarkoitus:</strong> huoneen ylläpito.</li>
+<li><strong>Oikeusperuste:</strong> sopimuksen täytäntöönpano. Liittymispyynnön osalta, kun olet hyväksynyt säännöt, huoneen ylläpitäjä ja jäsenet näkevät antamasi tiedot.</li>
+<li><strong>Säilytysaika:</strong> niin kauan kuin huone tai tilisi on olemassa; kun huone poistetaan, myös huoneeseen kuuluvat tiedot poistetaan. Huoneen tapahtumaloki säilytetään 90 päivää. Varmuuskopioissa noin 12 viikkoa.</li>
+<li><strong>Tärkeää:</strong> sen, minkä kirjoitat huoneeseen, näkevät huoneen jäsenet, ja he voivat myös tallentaa tai välittää sen edelleen. Vastuumme ei ulotu heihin. Salaus suojaa viestin palvelimelta, ei jäseniltä. Huoneen luonut ylläpitäjä vastaa huoneessa jaetusta sisällöstä: ylläpitäjä päättää hyväksymisestä, vain ylläpitäjä voi poistaa jäsenen ja vain ylläpitäjä voi poistaa toisen henkilön viestin; ylläpitäjä voi poistaa huoneen milloin tahansa, jolloin kaikkien jäsenten viestit poistuvat peruuttamattomasti. Jos poistut tai sinut poistetaan, palvelin ei enää toimita sinulle viestejä, mutta laitteellasi jo olevat viestit pysyvät luettavissa. Huoneessa jaettu sijainti- tai varastotieto on arkaluonteista; olet itse vastuussa omasta turvallisuudestasi. Emme tarkista huoneiden sisältöä etukäteen; toimimme ilmoituksen jälkeen (katso yhteisösäännöt ja käyttöehdot).</li>
+</ul>
+<h3>3.3. SOS, kaatumisen tunnistus, ”Lähetä sijaintini”, hätäkortti</h3>
+<ul>
+<li><strong>Tiedot:</strong> kun lähetät SOS-hälytyksen (käsin tai kaatumisen tunnistuksen jälkeen, jos se on päällä), tarkka sijaintisi lähtee huoneisiisi puhelimesi salaamassa viestissä. Jos rastitat sen erikseen, mukana lähtee myös hätäkorttisi (veriryhmä, allergia, lääkitys, sairaus, yhteyshenkilö). ”Lähetä sijaintini” -painike toimii samoin, mutta lähettää vain sijainnin.</li>
+<li><strong>Mikä näkyy ilman salausta:</strong> se, että SOS-signaali lähetettiin, lähettäjän nimi, huoneen nimi ja aika. Tämä näkyy myös ilmoituksessa (katso 3.4).</li>
+<li><strong>Terveystiedot:</strong> hätäkortti on terveystieto (GDPR 9 artikla). Oletuksena se on <strong>pois päältä</strong>, se lähtee vain nimenomaisella rastituksellasi, ja voit päättää uudelleen ennen jokaista SOS-hälytystä. Oikeusperuste on suostumuksesi (9 artiklan 2 kohdan a alakohta); voit peruuttaa sen kytkemällä sen pois.</li>
+<li><strong>Oikeusperuste (sijainti):</strong> suostumuksesi (6 artiklan 1 kohdan a alakohta), jonka annat sallimalla sijaintitiedon käytön ja lähettämällä SOS-hälytyksen.</li>
+<li><strong>Säilytysaika:</strong> se pysyy huoneen viestien joukossa, kunnes sinä tai huoneen ylläpitäjä poistatte viestin tai huone tai tili lakkaa olemasta. Varmuuskopioissa noin 12 viikkoa.</li>
+<li><strong>Mitä sinun tulee tietää:</strong> SOS ei ole <strong>hätäpuhelu</strong>. Se ei kutsu ambulanssia, poliisia tai palokuntaa, ja siitä ilmoitetaan vain huoneidesi jäsenille. Hengenvaarallisessa tilanteessa soita numeroon 112. Emme seuraa sijaintiasi jatkuvasti taustalla; sovellus lukee sijaintisi vain, kun pyydät sitä tai kun SOS käynnistyy. Jos aloitat vaelluksen, vaelluksen seuranta jatkuu näytön ollessa lukittuna niin kauan kuin vaellus kestää; tämä sijaintitieto pysyy puhelimessasi eikä lähde palvelimellemme.</li>
+</ul>
+<h3>3.4. Ilmoitukset (push)</h3>
+<ul>
+<li><strong>Tiedot:</strong> laitteesi ilmoitustunnus (Firebase Cloud Messaging -tunnus tai selaimessa web push -päätepiste ja avaimet), laitteen kieli ja paikallinen hätänumero (jotta SOS-ilmoitus käyttää oikeaa kieltä ja numeroa), huone, johon se kuuluu; mykistys.</li>
+<li><strong>Ilmoituksen sisältö:</strong> lähettäjän nimi, huoneen nimi, aika ja lyhyt sisällötön teksti (”X kirjoitti”; SOS-hälytyksen tapauksessa SOS-teksti). Viestin teksti ei kulje tätä kautta. Sovellukselle lähetettävä ilmoitus kulkee Googlen palvelinten (Firebase Cloud Messaging) kautta. Jos pyydät ilmoituksia selaimessa, ne kulkevat selaimen valmistajan push-palvelun kautta (esimerkiksi Google, Mozilla sekä Apple iPhonessa ja Safarissa); kyseinen palveluntarjoaja saa ilmoituksen päätepisteen ja salatun ilmoituksen.</li>
+<li><strong>Oikeusperuste:</strong> sopimuksen täytäntöönpano; annat ilmoitusluvan puhelimesi asetuksissa ja voit peruuttaa sen siellä.</li>
+<li><strong>Säilytysaika:</strong> tunnus poistetaan, jos poistut, poistut huoneesta, poistat tilin tai palveluntarjoaja merkitsee sen virheelliseksi.</li>
+</ul>
+<h3>3.5. Palaute ja Noahin vastauksesta ilmoittaminen</h3>
+<ul>
+<li><strong>Tiedot:</strong> kirjoittamasi teksti; kuva, jos liität sellaisen: tämä voi olla galleriastasi valittu kuva (pienennämme sen 1280 pikseliin ja poistamme sen metatiedot, esimerkiksi missä ja milloin se on otettu) tai kuvakaappaus näytöstä, josta avasit palautteen (vain jos painat sen painiketta). Jos kuvassa näkyy toisen henkilön tietoja (esimerkiksi viesti tai rukousaihe), älä liitä sitä tai rajaa se ensin. Tyyppi ja moduuli; sovelluksen nimi (PrepperPapa tai Wordlight), sen painos (testi, Google Play tai App Store) ja tarkka versionumero, toimiiko se sovelluksena vai selaimessa, alusta, laite, selaimen nimi ja versio sekä UA, näytön ja ikkunan koko ja suunta, kieli, nykyinen näkymä, lähetysaika, oliko verkkoyhteyttä, sovelluksen lokin enintään 20 viimeistä virhe- ja varoitusriviä (aika, laji, enintään 200 merkin teksti, tiedosto ja rivi; nämä ovat sovelluksen omia viestejä, mutta harvoin ne voivat sisältää myös jotain, mitä sovellus käsitteli sillä hetkellä), mikrofonin ja värinämoottorin tekniset asetukset, Morse-näytöltä lähetettäessä signaalin vastaanoton koostetut mittaustiedot (ei äänitallennetta), testaajien osalta päivittäisen testitehtävän tunnus ja otsikko; sovelluksen oma laitetunnus; sisäänkirjautumisen sähköpostiosoitteesi (palvelin lisää tämän). Kohdassa ”Omat ilmoitukseni” näet ilmoituksesi tilan ja vastauksemme; jos vahvistat, toimiiko korjaus, tallennamme senkin. Kun ilmoitat Noahin vastauksesta, lähetetään kysymyksesi, Noahin vastaus, ilmoituksen syy ja vastanneen mallin nimi sekä edellä mainitut tekniset tiedot. Emme lähetä mitään muuta.</li>
+<li><strong>Tarkoitus:</strong> virheiden korjaaminen, ilmoitetun sisällön oikaiseminen.</li>
+<li><strong>Oikeusperuste:</strong> pyyntösi (sopimuksen täytäntöönpano) ja oikeutettu etu tuotteen parantamiseen (6 artiklan 1 kohdan f alakohta).</li>
+<li><strong>Säilytysaika:</strong> 12 kuukautta sulkemisen jälkeen tai, jos emme sulje palautetta, 12 kuukautta sen vastaanottamisesta. Kun poistat tilisi, myös tiliisi liitetty palaute ja siihen liitetyt kuvat poistetaan. Jos lähetit sen kirjautumatta sisään, palaute on sidottu vain laitetunnukseen: tilin poistaminen ei ulotu siihen, joten se poistetaan, kun 12 kuukautta on kulunut.</li>
+<li>Noahin keskustelut muutoin tapahtuvat puhelimessasi eivätkä päädy palvelimellemme.</li>
+</ul>
+<h3>3.6. Käyttöloki (anonyymi)</h3>
+<ul>
+<li><strong>Tiedot:</strong> mikä näkymä, mikä painike, mikä virhe, mikä versio ja onko kyseessä natiivisovellus vai selain. Sovelluksen käynnistyessä luodulla satunnaisella istuntotunnuksella, joka on olemassa vain muistissa.</li>
+<li><strong>Ei sisällä:</strong> sähköpostiosoitetta, laitetunnusta, IP-osoitetta, nimeä. Sitä ei voi yhdistää henkilöön.</li>
+<li><strong>Oikeusperuste:</strong> oikeutettu etu (6 artiklan 1 kohdan f alakohta): käytön ymmärtäminen. Koska se ei ole sidottu henkilöön, tallennettu tietojoukko ei ole henkilötietoja. Sovelluksen osoitteissa verkkopalvelin pitää lokia vain raamattu- ja äänipakettien sekä sovelluksen asennustiedoston (APK) latauksista, lyhennetyllä IP-osoitteella; emme yhdistä tätä käyttölokiin, eikä se lyhennetyllä IP-osoitteella edes olisi mahdollista (katso 3.9).</li>
+<li><strong>Säilytysaika:</strong> 90 päivää.</li>
+<li><strong>Julkaiseminen:</strong> näytämme lokista muodostetun yhteenvedon (esimerkiksi kuinka monta tuntia ihmiset lukevat Raamattua sovelluksissa) julkisesti osoitteessa wordlight.bible; siitä ei näy yksittäistä merkintää, istuntoa tai henkilöä.</li>
+</ul>
+<h3>3.7. Premium ja ostokset</h3>
+<ul>
+<li><strong>Google Play -osto:</strong> Google Playn antama ostosignaali (tunnus), tuote, tilaustunnus, laitetunnus, sisäänkirjautumisen sähköpostiosoite, avatut moduulit. Palvelimemme säilyttää vain tunnuksen tiivisteen. Google käsittelee maksun; emme näe pankkikorttitietoja.</li>
+<li><strong>Tuki:</strong> jos ostat tukea sovelluksen Tuki-näkymässä, käsittelemme samoja tietoja kuin premiumin kauppaostossa (kaupan antaman ostosignaalin tiiviste, tuote, tilaustunnus) sekä sisäänkirjautumisen sähköpostiosoitteesi, jos olet kirjautunut sisään. Tuki ei avaa mitään. Tarkoitus ja oikeusperuste: oston toteuttaminen ja kirjanpitoaineiston säilyttäminen, kuten edellä. iPhonessa maksun käsittelee Apple.</li>
+<li><strong>Premium-koodi (ostettu verkkosivustolta):</strong> koodi, sähköpostiosoite ja laitetunnus; yksi koodi voidaan lunastaa enintään 2 laitteella (tai tuotteesta riippuen sillä määrällä laitteita).</li>
+<li><strong>Tarkoitus:</strong> premiumin avaaminen ja väärinkäytösten (koodin jakamisen) estäminen.</li>
+<li><strong>Oikeusperuste:</strong> sopimuksen täytäntöönpano; kirjanpitoaineiston osalta sovellettavasta vero- ja kirjanpitolainsäädännöstä johtuva säilytysvelvoite (lakisääteisen velvoitteen noudattaminen, 6 artiklan 1 kohdan c alakohta).</li>
+<li><strong>Säilytysaika:</strong> niin kauan kuin premium on voimassa, ja sen jälkeen kirjanpitotiedot lakisääteisen säilytysajan; jos poistat tilisi, premium toimii edelleen jo avaamillasi laitteilla, mutta sitä ei voi sitoa uuteen laitteeseen; poistamisen jälkeen oston kirjanpitotiedot (tilaustunnus, avattujen laitteiden luettelo) säilytetään ilman nimeä ja sähköpostiosoitetta satunnaisen tunnisteen alla.</li>
+<li>Verkkosivustolta tehdyn oston tiedot (nimi, osoite, maa, peruuttamisilmoitus, lasku) ovat verkkosivuston tietosuojaselosteen kohdassa 6: <a href="https://prepperpapa.hu/en/privacy.html#vasarlas" rel="noopener">https://prepperpapa.hu/en/privacy.html#vasarlas</a></li>
+</ul>
+<h3>3.8. Suosittelijaohjelma ja Gerah</h3>
+<ul>
+<li><strong>Tiedot:</strong> kutsun tunnus (suosituskoodi); tieto siitä, että suosituskoodi on lunastettu, ja lunastuspäivä; sähköpostiosoitteen tiiviste (ei itse osoite); laitetunnus; Gerah-lompakkosi tunnus; saatu palkkio (ja premium-bonus 14 päivän odotusajan jälkeen). Kun asennat suosituslinkin kautta, Google Play antaa suosituskoodin sovellukselle asennuksen yhteydessä (install referrer). Gerah-tapahtumat ovat allekirjoitettuja tietueita, jotka kulkevat huoneiden viestien joukossa. <strong>Päivittäisen lukemisen palkkio:</strong> kun saavutat päivittäisen lukutavoitteesi, sovellus lähettää palvelimelle hyvitystä varten päivän, sinä päivänä lukemiseen tai kuuntelemiseen käytetyt sekunnit ja päivätavoitteesi, Gerah-tunnuksesi (julkisen avaimen sormenjälki), laitetunnuksen ja sisäänkirjautumisen sähköpostiosoitteesi. Wordlightissa saavutetun päivätavoitteen ottaa puhelimessa haltuunsa PrepperPapa-sovellus, joka lähettää sen samalla tavalla. Palvelin laskee enintään yhden päivän kalenteripäivää, tiliä, laitetta ja Gerah-tunnusta kohti ja palauttaa allekirjoitetun hyvityksen. Palvelin säilyttää myös lasketut päivät sidottuina tiliisi (viikoittainen escrow): päivän, päivän Gerah-määrän, päivätavoitteen, lukusekunnit sekä sen, mikä laite ja mikä sovellus lähetti ilmoituksen; se säilyttää ne enintään 45 päivää. Sovellus pitää myös allekirjoitetut päivähyvitykset escrow-tilassa puhelimessasi ja siirtää ne lompakkoosi, kun viikkotavoite saavutetaan.</li>
+<li><strong>Lukuohjelman palkkio (vain PrepperPapa):</strong> kun olet lukenut tai kuunnellut lukuohjelman yhden päivän, sovellus lähettää palvelimelle hyvitystä varten ohjelman tunnuksen ja aloituspäivän, ohjelmapäivän numeron, lukupäivän, päivän raamatunluvut ja luvuittain lukemiseen tai kuunteluun käytetyn ajan, luvun jae- ja sanamäärän, kuunneltujen jakeiden määrän ja sen, pääsitkö luvun loppuun; sekä Gerah-tunnuksesi, laitetunnuksen ja sisäänkirjautumisen sähköpostiosoitteesi. Tiliisi sidottuna palvelin tallentaa, minkä ohjelman mitkä päivät se on laskenut; viimeisten 10 kalenteripäivän osalta, minkä raamatunluvun se laski minäkin päivänä, ja päivää kohti hyvitetyn määrän; viimeisimmät allekirjoitetut hyvitykset, enintään 30; ja väärinkäytösten estämiseksi, mille laitteelle ja mille Gerah-lompakolle ohjelma kuuluu. <strong>Nämä tiedot voivat paljastaa uskonnollisen vakaumuksesi (GDPR 9 artikla).</strong> Niitä syntyy vain, jos seuraat lukuohjelmaa ja sinulla on Gerah-lompakko; sovellus pyytää tällöin hyvityksen itse. Oikeusperuste: nimenomainen suostumuksesi (GDPR 9 artiklan 2 kohdan a alakohta), jonka annat erillisellä valintaruudulla ennen kuin sovellus pyytää hyvitystä ensimmäisen kerran; ilman sitä ohjelma toimii samoin, mutta Gerahia ei hyvitetä, ja voit peruuttaa suostumuksen milloin tahansa Asetuksissa. Kuinka kauan: niin kauan kuin tilisi on olemassa; se poistetaan, kun tili poistetaan (varmuuskopioissa enintään noin 12 viikkoa).</li>
+<li><strong>Mitä suosittelija näkee:</strong> suosittelija ei näe kutsutun henkilön nimeä, sähköpostiosoitetta tai tunnuksia, vain hyvityksen tapahtuneen ja sen päivän.</li>
+<li><strong>Tarkoitus:</strong> palkkion hyvittäminen, väärinkäytösten (itsesuosittelu, moninkertaiset vaatimukset) poissulkeminen; tilin poistamisen jälkeen säilytetty sormenjälki palvelee sitä, että jos rekisteröidyt uudelleen samalla sähköpostiosoitteella, saat kerran takaisin entisen tilisi suosittelupalkkiot, ja sitä, ettei suosittelupalkkiota ja aloitussaldoa myönnetä toista kertaa.</li>
+<li><strong>Oikeusperuste:</strong> sopimuksen täytäntöönpano (liittymällä ohjelmaan); oikeutettu etu väärinkäytösten estämiseksi.</li>
+<li><strong>Säilytysaika:</strong> ohjelman keston ajan, sen jälkeen vain lain vaatiman ajan; tilin poistamisen jälkeen sähköpostiosoitteen avaimellinen sormenjälki, lunastuspäivä ja aloitussaldon hyvityspäivä enintään 24 kuukautta (laitetunnusta ja lompakon tunnusta ei säilytetä); poistetun tilin lunastama suosituskoodi ja sen palkkiomerkinnät jäävät suosittelijasi tietoihin ilman nimeä, koska suosittelijan määrärajoitus ja palkkiot perustuvat niihin; palkkioiden allekirjoitetut tietueet jäävät huoneiden viestien joukkoon, kunnes viesti tai huone poistetaan.</li>
+<li><strong>Päivähyvityksen tiedot:</strong> tiliin sidottuna viimeksi laskettu päivä ja laskettujen päivien määrä, laitetunnus ja Gerah-tunnus sekä allekirjoitettu hyvitys säilyvät palvelimella niin kauan kuin tilisi on olemassa; kun tili poistetaan, ne poistetaan (varmuuskopioissa enintään noin 12 viikkoa). Gerahia säilyttää vain PrepperPapa-sovelluksen lompakko; Wordlightissa saavutetusta päivätavoitteesta Gerah siirtyy PrepperPapa-lompakkoon, jos PrepperPapa on asennettuna samaan puhelimeen. Tämän lisäksi Wordlightin lukutiedot päätyvät palvelimelle vain, jos otat käyttöön lukuajan synkronoinnin (3.13), anonyymit päivätilastot (3.17) tai raamattutietojen synkronoinnin (3.18).</li>
+<li>Gerah ei ole rahaa, eikä sitä voi vaihtaa forinteiksi. Nimitys ”Gerah-louhinta” on vain leikkisä nimi: saat Gerahin lukemisesta, emme tuota sitä tietokonetyöllä.</li>
+</ul>
+<h3>3.9. Palvelinloki</h3>
+<ul>
+<li>Sovelluksen osoitteissa (app.prepperpapa.hu ja app.wordlight.hu) verkkopalvelin pitää pääsylokia vain raamattu- ja äänipakettien sekä sovelluksen asennustiedoston (APK) latauksista, lyhennetyllä IP-osoitteella (katso tämän kohdan loppu); ei muista pyynnöistä. Palvelun ajonaikainen loki (tapahtumat, virheet, ilmoitusten toimitus) menee palvelimen järjestelmälokiin turvallisuus- ja vianetsintätarkoituksia varten; mittauksen mukaan siinä olevat palvelut (huone, osto, suosittelu, sisäänkirjautuminen) eivät kirjaa asiakkaiden IP-osoitteita. Oikeusperuste: oikeutettu etu (6 artiklan 1 kohdan f alakohta). Säilytysaika: säilytämme sen enintään 30 päivää. Kun sisäänkirjautumiskoodi lähetetään, sisäänkirjautumisportti kirjaa myös sähköpostiosoitteen; säilytämme tämänkin enintään 30 päivää. <strong>Poikkeus:</strong> kun joku kirjautuu sisään App Storen tarkistustilillä, portti kirjaa sähköpostiosoitteen, IP-osoitteen ja selaimen tunnisteen (User-Agent) ja lähettää siitä ilmoituksen ylläpitäjälle.</li>
+<li><strong>Päivitystarkistus sekä lukitus- ja asennusloki (testi-APK:ssa, PrepperPapassa ja Wordlightissa samoin; kauppaversiossa ei ole itsepäivitystä):</strong> päivitystarkistuksen aikana sovellus kysyy palvelimeltamme. Jos testiversio on lukittu tai asennus epäonnistuu, sovellus lähettää anonyymin, enintään 160 merkin lokimerkinnän: sovelluksen oman ja vaaditun version, Android- ja WebView-versiot, laitteen valmistajan ja mallin, asennusvirheen tapauksessa järjestelmän tilakoodit, sen jälkeen kuluneen ajan ja järjestelmän virheilmoituksen. Se ei sisällä sähköpostiosoitetta, nimeä eikä laitetunnusta; emme tallenna IP-osoitetta (vain muistiin, pyyntöjen rajoittamista varten). Oikeusperuste: oikeutettu etu (6 artiklan 1 kohdan f alakohta), vianetsintä. Säilytysaika: 90 päivää.</li>
+<li><strong>Raamattu- ja äänipakettien sekä sovelluksen latausten laskeminen:</strong> kun sovellus tai selain lataa palvelimeltamme raamatunkäännöksen, äänitteen tai äänipakettiluettelon tai sovelluksen asennustiedoston (APK), verkkopalvelin pitää siitä lyhyttä lokia: ajan, osoitteen, josta latasit (PrepperPapa tai Wordlight), ladatun paketin, vastauksen tilan ja koon, alustan (Android, iPhone, iPad, Windows, Mac tai muu: tämä on kaikki, mitä selaimen tunnisteesta säilytetään) sekä lyhennetyn IP-osoitteesi (IPv4:stä vain kaksi ensimmäistä lukua, IPv6:sta ensimmäiset 32 bittiä). Lyhentäminen tapahtuu kirjoitushetkellä; täyttä IP-osoitetta ei tallenneta. Emme kirjaa tiliä, sähköpostiosoitetta, laitetunnusta tai muita pyynnön tietoja. Tarkoitus: nähdä, mitä käännöksiä ja äänitteitä ladataan ja kuinka monta kertaa sovellus ladataan (lataustilastot). Lokista muodostetaan päivittäin vain yhteenlasketut luvut (päivä, sovellus, alusta, paketti, latausten määrä ja koko, arvioitu laitteiden määrä); ne ovat anonyymejä. Oikeusperuste: oikeutettu etu (6 artiklan 1 kohdan f alakohta). Säilytysaika: lokia säilytetään enintään 7 päivää; yhteenlasketut luvut säilytetään.</li>
+</ul>
+<h3>3.10. Mikä pysyy puhelimessasi</h3>
+<p>Varasto, muistiinpanot, karttapisteet ja offline-kartta, asetukset, hätäkortti, Token-lompakko ja asiakirjalompakko (salattu PIN-koodista johdetulla avaimella), Noahin keskustelut ja ladattu tekoälymalli ovat puhelimessasi. Palvelimemme eivät pääse niihin käsiksi, ellet lähetä niitä. Jos menetät puhelimesi, emme voi palauttaa PIN-koodia tai palautuskoodia.</p>
+<h3>3.11. Uutiskirje (vain jos pyydät sitä)</h3>
+<ul>
+<li><strong>Tiedot:</strong> sisäänkirjautuneen tilisi sähköpostiosoite; suostumusteksti sellaisena kuin näit sen sovelluksessa (kielineen); mistä sovelluksesta pyyntö tuli (PrepperPapa tai Wordlight); tilausaika ja IP-osoitteesi lyhyt sormenjälki tuolloin (SHA-256, 16 heksadesimaalimerkkiä, suostumuksen todistamiseksi; ei itse IP-osoite, mutta koska emme käytä suolaa, pidämme sitä henkilötietona); vahvistuksen tosiasia ja aika sekä samanlainen IP-sormenjälki. Vahvistamaton tilauspyyntö poistetaan 7 päivän kuluttua. Uutiskirjeen lähetykseen käytetty postitusjärjestelmä kirjaa, avasitko sähköpostin ja mitä sen linkkejä napsautit (aika, IP-osoite).</li>
+<li><strong>Tarkoitus:</strong> jos tilaat PrepperPapassa, PrepperPapaa koskevien uutisten, vinkkien ja tarjousten lähettäminen enintään muutaman kerran kuukaudessa; jos tilaat Wordlightissa, kuukausittaisen Wordlight-uutiskirjeen lähettäminen: yhteenveto kuukauden vastatuiksi merkityistä rukousaiheista (ilman nimiä, sanatarkkaa tekstiä tai lähettäjän tunnistavia tietoja) ja kuukausitilastot (lähetetyt pyynnöt, rukoukset, maat ja kielet), kerran kuussa. Nämä kaksi uutiskirjettä ovat erillisiä, omalla palvelimellamme ylläpidettäviä listoja (Brevo vain toimittaa sähköpostit), kumpikin vaatii oman suostumuksensa, ja toisen tilauksen peruuttaminen ei vaikuta toiseen. Avaamisen ja napsautusten seuranta (jäljempänä) koskee molempia uutiskirjeitä.</li>
+<li><strong>Oikeusperuste:</strong> suostumuksesi (GDPR 6 artiklan 1 kohdan a alakohta). Ruutu <strong>ei ole koskaan valmiiksi rastitettu</strong>; tilaus tulee voimaan kaksinkertaisella vahvistuksella (lähetämme vahvistussähköpostin, ja tilaus alkaa vasta sähköpostin painikkeen jälkeen). Vahvistussähköpostissa on sama avaamisen ja napsautusten seuranta. Tilin sähköpostiosoite ei sellaisenaan ole suostumus.</li>
+<li><strong>Avaamisen ja napsautusten seuranta:</strong> uutiskirje sisältää näkymättömiä kuvia; kun ne latautuvat, lähetyspalvelu kirjaa avaamisen (aika, IP-osoite). Sähköpostin linkit kulkevat lähetyspalvelun uudelleenohjauksen kautta, joka kirjaa, mitä napsautit (aika, IP-osoite). Tätä ei voi kytkeä pois sähköpostin sisällä; jos et halua sitä, älä tilaa tai peruuta tilaus.</li>
+<li><strong>Peruuttaminen:</strong> milloin tahansa, kytkemällä ruudun pois sovelluksessa, jokaisen sähköpostin alareunan tilauksen peruutuslinkillä tai osoitteessa <a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a>. Tämän jälkeen poistamme osoitteesi kyseisen uutiskirjeen listalta.</li>
+<li><strong>Säilytysaika:</strong> peruuttamiseen asti. Tilin poistaminen peruuttaa myös molempien uutiskirjeiden tilauksen: sekä vahvistettu että odottava tilaus poistetaan, ilman vahvistussähköpostia.</li>
+<li><strong>Henkilötietojen käsittelijä:</strong> Brevo (Brevo, société par actions simplifiée, Pariisin yritysrekisterin numero: 498 019 298, kotipaikka: 9-17, rue Salneuve, 75017 Paris, Ranska). Se voi siirtää tiedot myös ETA:n ulkopuolelle; suojatoimet on esitetty Brevon tietojenkäsittelysopimuksessa.</li>
+</ul>
+<h3>3.12. Wordlight: mikä on toisin</h3>
+<ul>
+<li>Wordlight on PrepperPapan raamatunlukusovellus, erillinen sovellus. Raamatun teksti on puhelimessasi; lukemiseen ei tarvita tiliä, eikä lukemasi teksti päädy palvelimelle.</li>
+<li>Palvelimelle päätyvät tiedot ovat samat kuin PrepperPapassa, mutta vain jos käytät toimintoa: sisäänkirjautuminen (3.1), raamatun premium-koodin lunastaminen (3.7), uutiskirje (3.11), palaute (3.5), lukuajan synkronointi (3.13), varmuuskopiointi tiliisi (3.14), rukousaihe (3.15), rukoileminen (3.16), anonyymit päivätilastot (3.17), raamattutietojen synkronointi (3.18), raamatunkäännöksen tai äänitteen lataaminen (3.9), yhteinen paasto (3.19) ja yhteinen valvonta (3.20). Anonyymi käyttöloki (3.6) toimii myös Wordlightissa.</li>
+<li>Testiversion päivityslokia kuvataan kohdassa 3.9; se koskee myös Wordlightia.</li>
+<li>Wordlightissa ei ole Gerah-lompakkoa: Gerah on PrepperPapa-sovelluksessa (3.8). Wordlightissa saavutetusta päivätavoitteesta Gerah siirtyy PrepperPapa-lompakkoon, jos PrepperPapa on asennettuna samaan puhelimeen. Tämän lisäksi Wordlightin lukutiedot päätyvät palvelimelle vain, jos otat käyttöön lukuajan synkronoinnin (3.13), anonyymit päivätilastot (3.17) tai raamattutietojen synkronoinnin (3.18).</li>
+</ul>
+<h3>3.13. Luku- ja rukousajan synkronointi (vain jos otat sen käyttöön)</h3>
+<ul>
+<li><strong>Tiedot:</strong> kunakin päivänä Raamatun lukemiseen ja rukoilemiseen käytetyt sekunnit (enintään viimeisten 400 päivän ajalta), yksi tunnus sovellusta ja laitetta kohti. Se sidotaan tiliisi sähköpostiosoitteestasi johdetulla tiivisteellä; itse osoitetta ei kirjoiteta tiedostoon. Palvelin tallentaa nämä luvut luettavassa muodossa, ei päästä päähän salattuna. Nämä tiedot voivat viitata uskonnolliseen vakaumukseesi (GDPR 9 artikla).</li>
+<li><strong>Tarkoitus:</strong> jotta PrepperPapassa ja Wordlightissa sekä eri laitteillasi viettämäsi aika summautuu.</li>
+<li><strong>Oikeusperuste:</strong> nimenomainen suostumuksesi (GDPR 9 artiklan 2 kohdan a alakohta). Kytkin on raamatun asetuksissa, se on oletuksena pois päältä, eikä pelkkä sisäänkirjautuminen käynnistä sitä.</li>
+<li><strong>Peruuttaminen:</strong> jos kytket sen pois, synkronointi loppuu ja sovellus tarjoutuu poistamaan tiedot palvelimelta.</li>
+<li><strong>Säilytysaika:</strong> niin kauan kuin synkronointi on päällä ja tilisi on olemassa. Se poistetaan, kun tili poistetaan; varmuuskopioissa se säilyy enintään noin 12 viikkoa.</li>
+</ul>
+<h3>3.14. Varmuuskopiointi tiliisi (vain jos otat sen käyttöön)</h3>
+<ul>
+<li><strong>Tiedot:</strong> sovelluksen täysi varmuuskopio (muistiinpanot, korostukset, asetukset, huoneidesi avaimet ja muut puhelimeesi tallennetut tiedot). Puhelimesi salaa sen omalla varmuuskopioavaimellasi (PBKDF2-SHA256, AES-GCM 256) ennen lähettämistä. Palvelin tallentaa vain salatun tiedoston, sen koon, sovelluksen version ja varmuuskopion ajan, sähköpostiosoitteestasi johdetun tiivisteen alle. Emme tiedä varmuuskopioavaintasi, emme voi lukea varmuuskopiota emmekä ilman avainta myöskään palauttaa sitä. Kustakin sovelluksesta säilytetään uusin ja edellinen varmuuskopio, enintään 5 Mt.</li>
+<li><strong>Tarkoitus:</strong> tietojesi siirtäminen uuteen puhelimeen.</li>
+<li><strong>Oikeusperuste:</strong> nimenomainen suostumuksesi (GDPR 6 artiklan 1 kohdan a alakohta). Koska varmuuskopio voi sisältää myös terveystietoja (hätäkortti) tai uskonnollista vakaumusta osoittavia tietoja, myös GDPR 9 artiklan 2 kohdan a alakohta. Valintaruutu on oletuksena pois päältä.</li>
+<li><strong>Peruuttaminen:</strong> kun kytket sen pois, sovellus tarjoutuu poistamaan varmuuskopion palvelimelta.</li>
+<li><strong>Säilytysaika:</strong> kunnes poistat sen tai kunnes tilisi poistetaan. Varmuuskopioissa se säilyy enintään noin 12 viikkoa.</li>
+<li><strong>Puhelimen oma varmuuskopio:</strong> jos puhelimesi varmuuskopiointi (Google-tili tai iCloud) on päällä tai siirrät tietosi uuteen puhelimeen, puhelin voi siirtää mukana myös puhelimeen tallennetut sovelluksen tiedot, mukaan lukien tiedot, jotka sovelluksen oma varmuuskopio jättää pois (esimerkiksi lompakko ja Kysy-osion ”Minusta” -tiedot). Tämän varmuuskopion tekee puhelin ja varmuuskopiopalvelun tarjoaja, ei me, emmekä pääse käsiksi sen sisältöön. Jos et halua tätä, kytke varmuuskopiointi pois puhelimen asetuksista.</li>
+</ul>
+<h3>3.15. Rukousaiheet (vain jos jätät sellaisen)</h3>
+<ul>
+<li><strong>Mitä pyynnöllesi tapahtuu:</strong> jättämäsi rukousaihe on julkinen. Jokainen PrepperPapan raamattuosion ja Wordlightin käyttäjä voi lukea sen luettelossa, kartalla ja ohjatussa rukouksessa, ja se näkyy myös wordlight.bible-verkkosivustolla. Lukijan puhelin kääntää pyynnön automaattisesti lukijan kielelle; tämä on konekäännös, joka tehdään puhelimessa, se voi olla epätarkka, ja alkuperäinen teksti on yhden napautuksen päässä.</li>
+<li><strong>Tiedot:</strong> pyynnön teksti, kieli ja luokka; nimimerkki, jolla se näkyy (voit vaihtaa sitä pyyntökohtaisesti; jos jätät sen tyhjäksi, ”Anonyymi”; jos sinulla on jo profiilinimi PrepperPapassa, tarjoamme sitä); paikka maan sekä läänin, alueen tai provinssin tasolla (puhelimesi pyöristää sijaintisi vielä laitteella noin 50 km:n alueen keskipisteeseen ja lähettää vain sen; siitä määritämme maan ja alueen; jos et anna sijaintilupaa, valitset ne itse); jättämisen ja uusimisen aika, tila (aktiivinen, vastattu, suljettu, poistettu, moderoitavana), kiitosteksti, jos kirjoitat sellaisen, pyynnöstä saadut ilmoitukset; ja tilisi sisäänkirjautumisen sähköpostiosoitteestasi johdetun avaimellisen tiivisteen muodossa, jotta voit hallita pyyntöä. Sähköpostiosoitettasi ei näytetä. Käytämme IP-osoitettasi vain palvelimen muistissa jättöjen määrän rajoittamiseen; emme tallenna sitä, ja se unohdetaan viimeistään 24 tunnin kuluttua.</li>
+<li><strong>Arkaluonteiset tiedot:</strong> rukousaihe voi paljastaa uskonnollisen vakaumuksesi ja koskee usein terveyttä (GDPR 9 artikla). Siksi pyydämme nimenomaisen suostumuksesi julkaisuun erillisellä valintaruudulla. Älä kirjoita muiden tunnistettavia tietoja (koko nimi, osoite, puhelinnumero, sähköpostiosoite, pankkitilin numero): jos pyyntö koskee toista henkilöä, kirjoita se niin, ettei kukaan voi päätellä, kuka hän on.</li>
+<li><strong>Moderointi:</strong> pyyntö ilmestyy heti. Automaattinen, sääntöihin perustuva suodatin pidättää, kunnes ihminen on tarkastanut sen, pyynnön, joka sisältää loukkaavaa tekstiä, puhelinnumeron, sähköpostiosoitteen, pikaviestimen tunnuksen, verkko-osoitteen, koko nimen, pankkitilin numeron, rahan tai lahjoitusten pyynnön, ohjelmakoodilta näyttävää tekstiä tai itsensä vahingoittamisen riskiin viittaavaa tekstiä, myös silloin, kun se on kirjoitettu peitellysti; pyynnön, joka toistaa lähes sanasta sanaan viimeisten 7 päivän aikana jätetyn pyynnön; jokaisen uuden pyynnön, kun tunnin sisällä saapuu poikkeuksellisen paljon pyyntöjä; sekä pyynnön, josta vähintään kolme ihmistä on tehnyt ilmoituksen. Lopullisen päätöksen tekee ihminen; jos pidätämme pyynnön tai poistamme sen, näet syyn sovelluksessa pyynnöstäsi. Kuka tahansa voi ilmoittaa pyynnöstä ja estää lähettäjän omassa näkymässään.</li>
+<li><strong>Tarkoitus:</strong> rukousaiheen julkaiseminen ja yhteinen rukoileminen. <strong>Oikeusperuste:</strong> nimenomainen suostumuksesi (GDPR 6 artiklan 1 kohdan a alakohta ja 9 artiklan 2 kohdan a alakohta); suodattaminen ja ilmoitusten käsittely on oikeutettu etu (6 artiklan 1 kohdan f alakohta); laittomaan sisältöön puuttuminen on lakisääteinen velvoite (16 artikla, asetus (EU) 2022/2065).</li>
+<li><strong>Säilytysaika:</strong> aktiivinen pyyntö pysyy esillä 30 päivää, ja voit uusia sen. Suljettu tai vanhentunut pyyntö poistetaan 30 päivän kuluttua. Moderoitavaksi pidätetty tai hyväksymättä jätetty pyyntö poistetaan 30 päivää sen jälkeen, kun viimeisin seuraavista on tapahtunut: jättäminen, uusiminen, vastatuksi merkitseminen, sulkeminen tai viimeisin moderointipäätös. Ilmoituksia säilytetään 12 kuukautta moderointipäätöksestä (katso kohta 9); ilmoitus, josta ei ole päätöstä, poistetaan yhdessä pyynnön kanssa. Varmuuskopioissa noin 12 viikkoa.</li>
+<li><strong>Peruuttaminen:</strong> voit poistaa pyyntösi sovelluksessa milloin tahansa; tämä peruuttaa suostumuksesi. Ennen peruuttamista tapahtunut julkaisu pysyy lainmukaisena, emmekä voi ottaa takaisin puhelimista sitä, mitä muut ovat siihen mennessä lukeneet tai lisänneet omaan rukouslistaansa.</li>
+<li><strong>Toisten pyynnöt omalla rukouslistallasi:</strong> jos lisäät pyynnön omalle rukouslistallesi, se tallennetaan puhelimeesi. Se päätyy palvelimelle vain päästä päähän salattuna, jos otat käyttöön oman rukouslistasi synkronoinnin (3.18).</li>
+</ul>
+<h3>3.16. Pyynnön tai ohjatun rukouksen aiheen puolesta rukoileminen</h3>
+<ul>
+<li>Kun rukoilet pyynnön tai ohjatun rukouksen aiheen (esimerkiksi maailmantapahtuman) puolesta, palvelin tallentaa vain tämän: minkä aiheen puolesta, minä päivänä, miltä noin 50 km:n alueelta ja kuinka monta. <strong>Emme tallenna, kuka rukoili:</strong> ei nimeä, ei tiliä, ei sähköpostiosoitetta, ei laitetunnusta. Vain puhelimesi tietää, minkä puolesta rukoilit; tämä myös estää saman rukouksen laskemisen kahdesti ja näyttää sinulle kiitosvastauksen, kun pyyntöön on vastattu.</li>
+<li><strong>Kuka näkee mitä:</strong> kaikki näkevät luvut ja kartan (alueen keskipisteen, ei koskaan tarkkaa paikkaa) luettelossa, tilastoissa ja kartalla; pyynnön jättänyt henkilö näkee ne omalle pyynnölleen. Kukaan ei näe rukoilleiden nimiä, nimimerkkejä tai profiilinimiä. Jos jollakin alueella rukoili vain yksi henkilö, hänet tunteva voi päätellä, kuka se oli.</li>
+<li>Näistä luvuista emme voi tunnistaa ketään, joten emme pyydä erillistä suostumusta, eikä tilisi poistaminen vaikuta niihin. <strong>Oikeusperuste:</strong> oikeutettu etu (GDPR 6 artiklan 1 kohdan f alakohta): yhteisen rukoilemisen tilastot. <strong>Säilytysaika:</strong> osana tilastoja, ilman aikarajaa.</li>
+</ul>
+<h3>3.17. Anonyymit päivittäiset luku- ja rukoustilastot (vain jos otat ne käyttöön)</h3>
+<ul>
+<li><strong>Mitä sovellus lähettää.</strong> Jos kytket päälle ”Anonyymit tilastot” -kytkimen raamatun asetuksissa, päättyneen päivän jälkeen sovellus lähettää yhden lukujoukon: kuinka monta minuuttia luit Raamattua ja kuinka monta minuuttia rukoilit sinä päivänä, alaspäin pyöristettynä luokkaan (0, 1, 2, 5, 10, 15, 20, 30, 45, 60, 90, 120 minuuttia tai enemmän); missä sovelluksessa (PrepperPapa tai Wordlight); sekä vain sitä päivää varten luotu satunnaisluku, jonka avulla palvelin suodattaa pois saman tietueen toistuvan lähettämisen. Jos et lukenut etkä rukoillut sinä päivänä, sovellus ei lähetä mitään. Päiviä ennen kytkimen päälle kytkemistä ei lähetetä.</li>
+<li><strong>Mitä ei sisälly.</strong> Tili, sähköpostiosoite, nimi, laitetunnus, tiliisi yhdistävä eväste. Palvelin ei tallenna IP-osoitettasi: se käyttää sitä vain muistissa liian monen pyynnön suodattamiseen, tunnin välein vaihdettavalla avaimella tehdyn tiivisteen muodossa, eikä kirjoita sitä koskaan mihinkään.</li>
+<li><strong>Mitä palvelin tallentaa.</strong> Se ei säilytä saamaansa lukujoukkoa, vaan lisää sen heti kyseisen päivän summaan (päivää ja sovellusta kohti: kuinka moni luki, kuinka moni rukoili, kuinka monta minuuttia yhteensä). Päivittäisen satunnaisluvun tiiviste (SHA-256) poistetaan 4 päivän kuluttua. Yksittäistä tietuetta ei jää jäljelle, eikä summaa voi yhdistää sinuun tai muihin päiviisi.</li>
+<li><strong>Tarkoitus.</strong> Julkaista Wordlight-verkkosivustolla ja sovelluksissa, kuinka moni luki Raamattua ja kuinka moni rukoili tiettynä päivänä ja kuinka monta minuuttia keskimäärin. Päivä julkaistaan vasta, kun sille ei voi enää saapua tietueita (4 päivää päivän jälkeen). Emme koskaan julkaise lukua alle kymmenen hengen ryhmästä, ja jaottelemme luvut niin, ettei julkaistuista luvuista voi päätellä piilotettua pientä ryhmääkään.</li>
+<li><strong>Oikeusperuste.</strong> Nimenomainen suostumuksesi: GDPR 6 artiklan 1 kohdan a alakohta ja 9 artiklan 2 kohdan a alakohta, koska lähetyshetkellä tiedot voivat viitata uskonnonharjoitukseesi; ja laitteellesi tallennettujen minuuttien lukemisen osalta Unkarin sähköisestä viestinnästä annetun lain 155 §:n 4 momentti (laki C, 2003). Kytkin on oletuksena pois päältä.</li>
+<li><strong>Peruuttaminen.</strong> Kytkemällä kytkin pois samassa paikassa, jossa kytkit sen päälle; tämän jälkeen sovellus ei lähetä enää mitään. Peruuttaminen ei vaikuta aiempien lähetysten lainmukaisuuteen. Jo lähetetyt päivät näkyvät vain anonyymissä kokonaissummassa, josta tietojasi ei voi erottaa, joten emme voi poistaa niitä erikseen (GDPR 11 artikla).</li>
+<li><strong>Kuinka kauan.</strong> Säilytämme päivän kokonaissumman 400 päivää ja päivittäisen satunnaisluvun tiivisteen 4 päivää.</li>
+<li><strong>Luovutus.</strong> Ei kenellekään. Julkaistut luvut ovat kokonaissummia, eivät henkilötietoja.</li>
+</ul>
+<h3>3.18. Raamattutietojen synkronointi laitteidesi välillä (vain jos otat sen käyttöön)</h3>
+<ul>
+<li><strong>Tiedot:</strong> jos otat sen käyttöön, puhelimesi synkronoi henkilökohtaiset raamattutietosi tilisi kautta muiden laitteidesi kanssa, myös PrepperPapan ja Wordlightin välillä. Tämä kattaa muistiinpanot, kirjanmerkit ja korostukset, opitut jakeet ja edistymisesi, jaekortit, lukuohjelmat ja luetuiksi merkityt luvut, pelit, hakuhistorian, raamatunlukuasetukset, rukoustavoitteet ja edistymisesi sekä ohjatun rukouksen tilan. Ennen minkään lähettämistä puhelimesi salaa sen avaimella, jonka se johtaa puhelimessa omasta salalauseestasi (päästä päähän -salaus). Kustakin kohteesta palvelin tallentaa vain salatut tiedot, kohteen tunnuksen salatun tiivisteen ja muutoksen ajan, sähköpostiosoitteestasi johdetun tiivisteen alle. Poistetusta kohteesta se tallentaa poistomerkinnän poistoajankohtineen, jotta muutkin laitteesi poistavat sen. <strong>Uuden laitteen lisääminen QR-koodilla:</strong> voit siirtää avaimen uuteen laitteeseen myös jo yhdistetyltä laitteelta QR-koodilla, kirjoittamatta salalausettasi. Tätä varten yhdistetty laite salaa avaimen kertakäyttöisellä salaisuudella, joka sisältyy vain QR-koodiin, ja lataa sen palvelimelle enintään 10 minuutiksi; poistamme sen, kun uusi laite lataa sen tai kun se on vanhentunut. Näinkään emme tiedä avainta.</li>
+<li><strong>Mitä näemme ja mitä emme:</strong> tietosi tallennetaan salattuina, ja vain sinä voit avata ne salalauseellasi. Emme tiedä salalausettasi emmekä avainta, emmekä voi lukea sisältöä. Näemme, kuinka monta kohdetta sinulla on, kuinka suuria ne ovat ja milloin ne muuttuivat. Jos unohdat salalauseesi, palvelimella olevia tietoja ei voi avata, emmekä voi palauttaa niitä; puhelimissasi oleva kopio säilyy.</li>
+<li><strong>Jos et ota sitä käyttöön:</strong> nämä tiedot ovat olemassa vain laitteella, jolla ne loit, eivätkä ne näy toisessa puhelimessa, vaikka kirjautuisit samalle tilille.</li>
+<li><strong>Mitä ei sisälly:</strong> ladatut käännökset ja äänet, asettelu ja muut asetukset, jotka koskevat vain kyseistä puhelinta. Luku- ja rukousajalla on oma synkronointinsa (3.13).</li>
+<li><strong>Oma rukouslistasi:</strong> oma rukouslistasi, mukaan lukien lisäämäsi toisten pyynnöt, tulee synkronointiin erillisellä kytkimellä. Tämäkin kytkin on oletuksena pois päältä, ja rukouslista lähetetään samalla tavalla salattuna.</li>
+<li><strong>Tarkoitus:</strong> jotta raamattutietosi ovat samat kaikilla laitteillasi ja molemmissa sovelluksissa.</li>
+<li><strong>Oikeusperuste:</strong> nimenomainen suostumuksesi (GDPR 6 artiklan 1 kohdan a alakohta). Koska tiedot voivat viitata uskonnolliseen vakaumukseen, myös GDPR 9 artiklan 2 kohdan a alakohta. Kytkin on raamatun asetuksissa, se on oletuksena pois päältä, eikä pelkkä sisäänkirjautuminen käynnistä sitä.</li>
+<li><strong>Peruuttaminen:</strong> jos kytket sen pois, synkronointi loppuu ja poistamme salatut tietosi palvelimelta. Puhelimissasi olevat tiedot säilyvät.</li>
+<li><strong>Säilytysaika:</strong> niin kauan kuin synkronointi on päällä ja tilisi on olemassa. Säilytämme poistomerkinnät enintään 400 päivää. Kaikki poistetaan, kun tili poistetaan; varmuuskopioissa se säilyy enintään noin 12 viikkoa, sielläkin salattuna.</li>
+</ul>
+<h3>3.19. Paastopäiväkirja ja yhteinen paasto (Wordlight ja PrepperPapan raamattuosio)</h3>
+<ul>
+<li><strong>Päiväkirja:</strong> paastosi, merkintäsi, mielialasi, kehosi signaalit ja kaikki, minkä kirjoitat paastopäiväkirjaan, tallennetaan vain puhelimeesi. Ne eivät päädy palvelimelle, eikä sovellus tallenna niitä myöskään tilillesi. Jos poistat sovelluksen tai sen tiedot, myös päiväkirja poistuu.</li>
+<li>Jos puhelimesi oma varmuuskopiointi (Google-tili tai iCloud) on päällä, päiväkirja menee myös siihen. Tätä varmuuskopiota säilyttää Google- tai Apple-tilisi; emme näe sitä emmekä pääse siihen käsiksi. Voit poistaa sen varmuuskopiosta puhelimen asetuksissa.</li>
+<li><strong>Yhteisen paaston ilmoittaminen (vain jos ilmoitat sellaisen):</strong> ilmoitus on julkinen, aivan kuten rukousaihe (3.15): jokainen Wordlightia tai PrepperPapan raamattuosiota käyttävä voi nähdä sen konekäännettynä. <strong>Tiedot:</strong> paaston laji, alku ja pituus, aikomuksen teksti, nimimerkki (jos jätät sen tyhjäksi, ”Anonyymi”), maa sekä lääni tai provinssi (puhelimesi pyöristää sijaintisi vielä laitteella noin 50 km:n alueen keskipisteeseen), ilmoituksen aika ja tila, siitä saadut ilmoitukset, ja tilisi sisäänkirjautumisen sähköpostiosoitteestasi johdetun avaimellisen tiivisteen muodossa, jotta voit hallita ilmoitusta. Päiväkirjastasi ei sisälly mitään.</li>
+<li><strong>Arkaluonteiset tiedot:</strong> ilmoitus voi viitata uskonnolliseen vakaumukseesi, ja aikomus voi koskea myös terveyttäsi (GDPR 9 artikla). Siksi pyydämme nimenomaisen suostumuksesi erillisellä valintaruudulla. <strong>Moderointi:</strong> sama kuin rukousaiheilla (3.15).</li>
+<li><strong>Suostumuksen todiste:</strong> kun rastitat ruudun, tallennamme, että suostuit: tilisi avaimellisen tiivisteen, suostumustekstin version ja ajan (GDPR 7 artiklan 1 kohta). Poistamme tämän, kun poistat tilisi.</li>
+<li><strong>Mukaan liittyminen:</strong> kun liityt mukaan, palvelin tallentaa vain tämän: mikä paasto, minä päivänä, miltä noin 50 km:n alueelta ja kuinka monta. Emme tallenna, kuka liittyi: ei nimeä, ei tiliä, ei sähköpostiosoitetta, ei laitetunnusta, ei IP-osoitetta. Vain puhelimesi tietää, että liityit mukaan. Kaikki näkevät määrän ja maat; jos jollakin alueella liittyi vain yksi henkilö, hänet tunteva voi päätellä, kuka se saattoi olla.</li>
+<li><strong>Tarkoitus:</strong> yhteisen paaston ilmoittaminen ja yhdessä paastoaminen. <strong>Oikeusperuste:</strong> ilmoituksen osalta nimenomainen suostumuksesi (6 artiklan 1 kohdan a alakohta ja 9 artiklan 2 kohdan a alakohta); suodattaminen ja ilmoitusten käsittely on oikeutettu etu (6 artiklan 1 kohdan f alakohta); mukaan liittymisten luvut ovat oikeutettu etu (6 artiklan 1 kohdan f alakohta), koska emme tunnista niistä ketään.</li>
+<li><strong>Säilytysaika:</strong> poistamme ilmoituksen 30 päivää paaston päättymisen jälkeen, ja myös silloin, kun poistat tilisi. Säilytämme ilmoitukset 12 kuukautta moderointipäätöksestä. Mukaan liittymisten luvut säilyvät osana tilastoja, ilman aikarajaa. Varmuuskopioissa noin 12 viikkoa.</li>
+<li><strong>Peruuttaminen:</strong> voit poistaa ilmoituksen sovelluksessa milloin tahansa; tämä peruuttaa suostumuksesi. Ennen peruuttamista tapahtunut julkaisu pysyy lainmukaisena.</li>
+</ul>
+<h3>3.20. Yhteinen valvonta (Wordlight ja PrepperPapan raamattuosio)</h3>
+<ul>
+<li><strong>Ilmoittaminen (vain jos ilmoitat sellaisen):</strong> yhteinen valvonta on rukousaihe, jolle annat alun ja pituuden; pyyntösi teksti on valvonnan aikomus. Ilmoitus on julkinen, aivan kuten rukousaihe (3.15): jokainen Wordlightia tai PrepperPapan raamattuosiota käyttävä voi nähdä sen konekäännettynä. <strong>Tiedot:</strong> rukousaiheen tiedot (3.15) sekä valvonnan alku ja loppu.</li>
+<li><strong>Arkaluonteiset tiedot ja suostumus:</strong> ilmoitus voi viitata uskonnolliseen vakaumukseesi (GDPR 9 artikla). Julkaisu vaatii nimenomaisen suostumuksesi rukousaiheeseen (3.15), koska valvonta on osa rukousaihettasi: pyynnön lisäksi julkaisemme vain sen ajankohdan. <strong>Moderointi:</strong> sama kuin rukousaiheilla (3.15).</li>
+<li><strong>Tuntien ottaminen (Rukousketju):</strong> kun otat tunnin, palvelin tallentaa vain tämän: missä valvonnassa, mikä tunti ja satunnaisen tunnuksen sormenjälki. Tunnuksen luo puhelimesi tätä yhtä valvontaa varten, ja vain puhelimesi säilyttää sen; emme johda sitä tilistäsi emmekä laitteestasi. Sormenjälkeä tarvitaan, jotta voit luopua omasta tunnistasi ja jotta toistuva napautus ei lasketa kahdesti. Saman valvonnan sisällä se yhdistää ottamasi tunnit toisiinsa, mutta se ei kerro, kuka olet: emme tallenna sen mukana nimeä, tiliä, sähköpostiosoitetta, laitetunnusta, IP-osoitetta emmekä sijaintia. Jos poistat sovelluksen tai sen tiedot, tunnus katoaa: tämän jälkeen et voi enää luopua ottamastasi tunnista, ja se pysyy luvuissa valvonnan loppuun asti.</li>
+<li><strong>Kertaluonteinen valvonta (Liity):</strong> jos liityt kerran ilmoitettuun valvontaan, palvelin tallentaa samoin vain sen, mihin valvontaan liityit, ja puhelimesi luoman satunnaisen tunnuksen sormenjäljen. Kaikki näkevät vain osallistujien määrän; kukaan ei näe, kuka liittyi, ei edes valvonnan ilmoittanut henkilö. Voit perua osallistumisesi milloin tahansa.</li>
+<li><strong>Kuka näkee mitä:</strong> kaikki näkevät kunkin tunnin sitoumusten määrän, kuinka monta tuntia on jo otettu ja kuinka moni on ottanut tunnin. Kukaan ei näe, kuka sen otti, ei edes valvonnan ilmoittanut henkilö.</li>
+<li>Jos olet ottanut tunnin yhteisessä valvonnassa tai ilmoittanut sen, puhelimesi kysyy palvelimelta kerran tunnissa valvonnan päättymiseen asti, ilman mitään tunnistetta, kunkin tunnin osallistujamäärää, jotta se voi kertoa sinulle, jos tuleva tunti on tyhjä.</li>
+<li><strong>Suojaus ylikuormitusta vastaan:</strong> kun otat tunnin tai luovut siitä, laskemme verkko-osoitteesi vain palvelimen muistissa, jottei tunteja voi ottaa joukolla yhdestä osoitteesta. Emme kirjaa sitä muistiin, ja se katoaa, kun palvelin käynnistyy uudelleen.</li>
+<li><strong>Paastopäiväkirjassa:</strong> ilmoittamasi valvonta ja ottamasi tunnit lisätään myös paastopäiväkirjaasi, joka tallennetaan vain puhelimeesi (3.19).</li>
+<li><strong>Tarkoitus:</strong> yhteisen valvonnan ilmoittaminen ja sen tuntien ottaminen. <strong>Oikeusperuste:</strong> ilmoituksen osalta nimenomainen suostumuksesi (6 artiklan 1 kohdan a alakohta ja 9 artiklan 2 kohdan a alakohta), sama kuin rukousaiheessa; suodattaminen ja ilmoitusten käsittely on oikeutettu etu (6 artiklan 1 kohdan f alakohta); sitoumukset ja ylikuormitussuojaus ovat oikeutettu etu (6 artiklan 1 kohdan f alakohta): emme voi tunnistaa ketään sormenjäljestä, joten emme pyydä tähän erillistä suostumusta.</li>
+<li><strong>Säilytysaika:</strong> poistamme ilmoituksen ja kaikki siihen kuuluvat sitoumukset 30 päivää valvonnan päättymisen jälkeen; myös silloin, kun ilmoitus poistetaan ja kun poistat tilisi. Säilytämme ilmoitukset 12 kuukautta moderointipäätöksestä. Varmuuskopioissa noin 12 viikkoa.</li>
+<li><strong>Peruuttaminen:</strong> voit poistaa ilmoituksen sovelluksessa milloin tahansa; tämä peruuttaa suostumuksesi. Ennen peruuttamista tapahtunut julkaisu pysyy lainmukaisena. Voit luopua ottamastasi tunnista, kunnes se on mennyt.</li>
+</ul>
+<p>Jokaisen yhteisen valvonnan ja yhteisen paaston lopussa säilytämme yhden anonyymin yhteenvetorivin: sen lajin, suunnitellun pituuden, katettujen tuntien määrän, pisimmän katkeamattoman jakson, osallistujien määrän sekä alkamisvuoden ja -kuukauden. Emme tallenna siihen nimeä, nimimerkkiä, aikomusta, sijaintia, tunnistetta emmekä verkko-osoitetta.</p>
+<h3>3.21. E-kirjan ”Valmistaudu, älä pelkää!” lataaminen (prepperpapa.hu/book/)</h3>
+<p><strong>Lähetämme kirjan lahjaksi, kun tilaat PrepperPapan kuukausittaisen uutiskirjeen.</strong> Ilman tilausta emme voi lähettää kirjaa.</p>
+<p><strong>a) Kirjan lähettäminen</strong></p>
+<ul>
+<li><strong>Tiedot:</strong> sähköpostiosoitteesi; pyynnön ja vahvistuksen aika; avaimellinen sormenjälki, joka on tehty pyynnön ja vahvistuksen yhteydessä käyttämästäsi IP-osoitteesta (HMAC-SHA-256, avain on vain palvelimella; ei itse IP-osoite, mutta pidämme sitä henkilötietona); latauslinkki ja latausten määrä.</li>
+<li><strong>Tarkoitus:</strong> lähettää sinulle pyytämäsi kirja: lähetämme yhden sähköpostin; sen linkki avaa sivun, jossa ”Lataa kirja” -painike sekä vahvistaa pyynnön että lataa kirjan. Sähköpostin linkki on voimassa 7 päivää; painikkeen painamisen jälkeen latauslinkki pysyy voimassa vielä 7 päivää, enintään 5 latausta varten. Tämä on ainoa tapa ladata.</li>
+<li><strong>Oikeusperuste:</strong> pyyntösi täyttäminen (GDPR 6 artiklan 1 kohdan b alakohta). Jos et anna osoitetta, emme voi lähettää kirjaa.</li>
+<li><strong>Kuinka kauan:</strong> vahvistamaton pyyntö poistetaan <strong>7 päivän</strong> kuluttua (sähköpostin linkki on voimassa siihen asti); tällöin uutiskirjeen tilauskaan ei tule voimaan. Vahvistetun pyynnön tiedot (sormenjälki mukaan lukien) poistetaan <strong>30 päivää</strong> viimeisen vahvistuksen jälkeen; sen jälkeen sähköpostiosoitteesi jää vain uutiskirjeen listalle, kuten kohdassa b) kuvataan. Lataus kirjataan myös verkkopalvelimen tavanomaiseen lokiin (katso 3.9).</li>
+<li><strong>Suojaus väärinkäytöltä:</strong> lähetämme enintään 3 sähköpostia samaan osoitteeseen 24 tunnin aikana (tämä laskuri tallennetaan pyynnön mukana enintään 7 päiväksi), ja hyväksymme enintään 10 pyyntöä tunnissa samasta IP-osoitteesta, jotta kukaan ei voi teettää joukkolähetyksiä toisen henkilön osoitteeseen. IP-osoitekohtaista rajaa varten säilytämme IP-osoitetta vain palvelimen muistissa, emme kirjoita sitä koskaan levylle ja hylkäämme sen tunnin kuluttua (oikeutettu etu, GDPR 6 artiklan 1 kohdan f alakohta: palvelun ja muiden ihmisten postilaatikoiden suojaaminen).</li>
+</ul>
+<p><strong>b) Uutiskirjeen tilaus (latauksen ehto)</strong></p>
+<ul>
+<li><strong>Tilaus on kirjan ehto.</strong> Ruutu ei ole valmiiksi rastitettu; jos et rastita sitä, emme hyväksy pyyntöä emmekä lähetä kirjaa. Muuta haittaa ei ole: verkkosivuston muu osa pysyy samalla tavalla käytettävissä.</li>
+<li><strong>Tiedot:</strong> sähköpostiosoitteesi; suostumusteksti sellaisena kuin näit sen (sen versio ja kieli); tilausaika (suostumuksen todistamiseksi). Emme tallenna tätä varten IP-osoitetta.</li>
+<li><strong>Tarkoitus:</strong> kuukausittaisen PrepperPapa-uutiskirjeen lähettäminen: varautumisvinkit, ”Valmistaudu, älä pelkää!” -sarjan uudet osat, uutiset PrepperPapa- ja Wordlight-sovelluksista.</li>
+<li><strong>Oikeusperuste:</strong> suostumuksesi (GDPR 6 artiklan 1 kohdan a alakohta). Tilaus tulee voimaan vasta, kun painat ”Lataa kirja” -painiketta sivulla, joka avattiin sähköpostin linkillä.</li>
+<li><strong>Peruuttaminen:</strong> milloin tahansa, jokaisen sähköpostin alareunan tilauksen peruutuslinkillä tai osoitteessa <a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a>. Ennen peruuttamista tapahtunut käsittely pysyy lainmukaisena. <strong>Tilauksen peruuttaminen ei vaikuta jo saamaasi kirjaan:</strong> ladattu kirja pysyy sinun, ja latauslinkki toimii tilauksen peruuttamisen jälkeenkin, kunnes se vanhenee (7 päivää, enintään 5 latausta).</li>
+<li><strong>Kuinka kauan:</strong> peruuttamiseen asti. Kun peruutat tilauksen, poistamme osoitteesi postituslistalta, etkä saa enää uutiskirjeitä. Suostumuksen ja sen peruuttamisen todistamiseksi säilytämme merkinnän (osoite, suostumustekstin versio, ajat) 5 vuotta peruuttamisesta, emme lähetä sille sähköpostia, ja sen jälkeen poistamme sen (oikeutettu etu, GDPR 6 artiklan 1 kohdan f alakohta: oikeudellisen vaateen varalta meidän on voitava todistaa suostumus).</li>
+<li><strong>Aiemmat pyynnöt:</strong> se, joka pyysi kirjaa tilaamatta ennen tämän ehdon käyttöönottoa, ei lisätä jälkikäteen uutiskirjeen listalle eikä saa uutiskirjettä.</li>
+</ul>
+<p><strong>c) Avaamisen ja napsautusten seuranta</strong></p>
+<p>Sähköpostit (sekä latauslinkin sisältävä sähköposti että uutiskirje) lähettää Brevo. Brevo lisää jokaiseen sähköpostiin näkymättömän kuvan, lataussähköposti mukaan lukien (se muuttaa myös pelkän tekstin sähköpostin HTML:ksi): kun kuva latautuu, Brevo kirjaa avaamisen (aika, IP-osoite). Brevo voi ohjata sähköpostien linkit oman osoitteensa kautta, ja tällöin se kirjaa, mitä napsautit (aika, IP-osoite). Tätä ei voi kytkeä pois; voit estää kuvien latautumisen sähköpostiohjelmassasi.</p>
+<p><strong>d) Henkilötietojen käsittelijä</strong></p>
+<p>Brevo (Brevo, société par actions simplifiée, Pariisin yritysrekisterin numero: 498 019 298, kotipaikka: 9-17, rue Salneuve, 75017 Paris, Ranska): sähköpostien toimittaminen ja seuranta. Se voi siirtää tiedot myös ETA:n ulkopuolelle; suojatoimet on esitetty Brevon tietojenkäsittelysopimuksessa. Säilytämme osoiteluettelon omalla palvelimellamme; Brevo vain toimittaa sähköpostit.</p>
+<p><strong>e) Rekisterinpitäjä, oikeutesi, valitus</strong></p>
+<p>Rekisterinpitäjä: Nagy János László, yksityinen elinkeinonharjoittaja (kotipaikka: 3128 Vizslás, József Attila út 15., Unkari; rekisterinumero: 63017434; veronumero: 92514027-1-32). Yhteystiedot: <a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a>.</p>
+<p>Oikeutesi (GDPR 15-21 artikla): oikeus saada pääsy tietoihin, oikeus oikaista tietoja, oikeus poistaa tiedot, oikeus rajoittaa käsittelyä, oikeus siirtää tiedot järjestelmästä toiseen, oikeus vastustaa oikeutettuun etuun perustuvaa käsittelyä, suostumuksen peruuttaminen. Vastaamme pyyntöösi yhden kuukauden kuluessa. Valitus: Kansallinen tietosuoja- ja tiedonvapausviranomainen (NAIH), 1055 Budapest, Falk Miksa utca 9-11., Unkari; postiosoite: 1363 Budapest, Pf.: 9.; +36 (1) 391 1400; <a href="mailto:ugyfelszolgalat@naih.hu">ugyfelszolgalat@naih.hu</a>; naih.hu. Voit kääntyä myös tuomioistuimen puoleen.</p>
+<h2>4. Sovelluksen käyttöoikeudet</h2>
+<p>Annat puhelimen käyttöoikeudet itse, ja voit peruuttaa ne milloin tahansa puhelimesi asetuksissa: <strong>sijainti</strong> (kartta, kompassi, auringonlasku, vaelluksen seuranta, SOS, Lähetä sijaintini, rukousaihe ja rukoileminen: puhelimesi pyöristää sijainnin vielä laitteella noin 50 km:n alueeseen ja lähettää vain sen), <strong>kamera</strong> (QR-koodi, valosignaalien lukeminen; mitään ei tallenneta eikä lähetetä minnekään), <strong>mikrofoni</strong> (äänenä saapuvat signaalit, esimerkiksi SSTV, Morse; äänitallennetta ei tehdä eikä lähetetä minnekään. Poikkeus on puhuttu raamatunjakeiden oppiminen: siinä puhelimen puheentunnistus muuttaa sanomasi tekstiksi, ja puhelimen asetuksista riippuen äänen voi käsitellä tunnistimen tarjoaja, yleensä Google Androidilla ja Apple iPhonessa. Ei ääni eikä tunnistettu teksti päädy palvelimellemme), <strong>ilmoitukset</strong>, <strong>Bluetooth</strong> (lähellä olevat laitteet; viestien vaihto ilman internetiä paikallisissa huoneissa, joissa lähellä olevat puhelimet välittävät salatut huoneviestit toisilleen, sekä Gerah-maksun luovuttaminen kahden vierekkäisen puhelimen välillä), <strong>NFC</strong> (Androidilla Gerah-maksun luovuttaminen kahden yhteen kosketetun puhelimen välillä), <strong>paikallisverkko</strong> (paikallisen huoneen löytäminen ja käyttö yhteisessä Wi-Fi-verkossa tai hotspotissa; ylläpitäjän puhelin ilmoittaa huoneen nimen paikallisverkossa), <strong>liike- ja paineanturit</strong> (kaatumisen tunnistus, myrskyvaroitus; mitatut arvot pysyvät laitteella), <strong>sormenjälki/kasvot</strong> (lompakon avaaminen puhelimen oman järjestelmän avulla). Sijaintia, SOS-hälytystä sekä rukousaiheille ja rukoilemiselle pyöristettyä aluetta lukuun ottamatta mikään näistä ei päädy palvelimellemme. Bluetoothin, NFC:n tai paikallisverkon kautta luovutettu huoneviesti tai Gerah-maksu menee suoraan lähellä oleville puhelimille, ei palvelimellemme.</p>
+<h2>5. Ulkopuoliset palvelut, joihin sovellus ottaa yhteyden</h2>
+<p>Kun käytät näitä toimintoja, puhelimesi ottaa yhteyden palveluntarjoajaan suoraan, ja IP-osoitteesi päätyy sille. Niihin sovelletaan niiden omia tietosuojaselosteita.</p>
+<div class="tabla"><table class="adat">
+<tr><th>Palveluntarjoaja</th><th>Käyttötarkoitus</th><th>Mitä se näkee</th></tr>
+<tr><td>Google (Firebase Cloud Messaging, Google Play, Google-kirjautuminen, Gmail)</td><td>ilmoitukset, osto, sisäänkirjautuminen, vahvistuskoodin sisältävä sähköposti</td><td>ilmoitustunnus; push-viestin sisältö (nimi, huone, aika); ostotiedot; sähköpostiosoite; Google-kirjautumisen yhteydessä se, että kirjauduit sovellukseemme, ja milloin</td></tr>
+<tr><td>Apple</td><td>iPhonessa puheentunnistus (puhuttu raamatunjakeiden oppiminen, jos kieli ei ole laitteella); ilmoitusten toimitus iPhoneen ja Safariin (Apple Push Notification service); Apple-kirjautuminen</td><td>tunnistettava ääni; ilmoituksen päätepiste ja salattu ilmoitus; Apple-kirjautumisen yhteydessä se, että kirjauduit sovellukseemme, ja milloin; jos piilotit osoitteesi, välitysosoitteeseen lähetetyt sähköpostimme (esimerkiksi sisäänkirjautumiskoodi)</td></tr>
+<tr><td>Selaimen valmistaja (esimerkiksi Google, Mozilla, Apple)</td><td>selaimessa pyydettyjen ilmoitusten toimitus</td><td>ilmoituksen päätepiste, salattu ilmoitus ja IP-osoite</td></tr>
+<tr><td>Karttapalvelujen tarjoajat: OpenStreetMap, OpenTopoMap, Esri (ArcGIS), EFFIS (Copernicus)</td><td>karttalaatat, palovaarakerros</td><td>näytettävä karttaosa ja IP-osoite</td></tr>
+<tr><td>Open Food Facts</td><td>viivakoodihaku</td><td>skannattu viivakoodi ja IP-osoite</td></tr>
+<tr><td>Brevo</td><td>uutiskirjeen lähettäminen sekä avaamisen ja napsautusten seuranta (vain jos tilaat)</td><td>sähköpostiosoite, avaamisen ja napsautusten aika ja IP-osoite</td></tr>
+<tr><td>Hugging Face</td><td>Noahin tekoälymallin lataaminen, vain jos pyydät</td><td>IP-osoite</td></tr>
+<tr><td>Valuuttakurssi- ja maailmantilannelähteet (MNB, USGS, GDACS, ECDC, NÉBIH ja muut)</td><td>tietojen päivitys</td><td>palvelimemme pyytää ne, ei puhelimesi</td></tr>
+<tr><td>Google (Androidilla), Apple (iPhonessa)</td><td>rukousaiheiden konekäännöksen kielipaketin lataaminen, kerran kieltä kohti; itse käännös tehdään puhelimessa</td><td>IP-osoite ja ladattu kieli; ei pyynnön tekstiä</td></tr>
+</table></div>
+<h2>6. Kenelle välitämme tietojasi</h2>
+<ul>
+<li><strong>Palvelinhotellipalvelun tarjoaja:</strong> Hetzner Online GmbH (prepperpapa.hu-verkkosivuston, sovelluksen, sisäänkirjautumisportin, verkkokaupan taustajärjestelmän ja varmuuskopioiden palvelin: Nürnberg, Saksa; tietojenkäsittelysopimus: 27. lokakuuta 2026 alkaen).</li>
+<li><strong>Google</strong> (Firebase Cloud Messaging, Google Play, Google-kirjautuminen, Gmail; katso yllä oleva taulukko): voi käsitellä tietoja ETA:n ulkopuolella, myös Yhdysvalloissa; suojatoimet on esitetty Googlen tietojenkäsittelyehdoissa.</li>
+<li><strong>Apple</strong> (puheentunnistus iPhonessa; ilmoitusten toimitus iPhonessa ja Safarissa; Apple-kirjautuminen; katso yllä oleva taulukko): voi käsitellä tietoja ETA:n ulkopuolella, myös Yhdysvalloissa; suojatoimet on esitetty Applen tietojenkäsittelyehdoissa.</li>
+<li><strong>Uutiskirjeen lähetys:</strong> Brevo (henkilötietojen käsittelijä, Ranska; sen tiedot ovat kohdassa 3.11).</li>
+<li><strong>Maksu, laskutus (verkkosivuston osto):</strong> Revolut, Számlázz.hu (KBOSS.hu Kft.), GoAffPro (suosittelupalkkio).</li>
+<li><strong>Huoneen muut jäsenet</strong> näkevät sen, minkä lähetät huoneeseen tai mikä kuuluu jäsenyyteesi (nimi, profiilikuva, viestit, SOS, sijainti).</li>
+<li><strong>Viranomaiset</strong>, jos laki velvoittaa meitä siihen tai rikosepäilyn perusteella (katso käyttöehdot).</li>
+<li>Emme myy tietoja, emme luovuta niitä mainontatarkoituksiin emmekä anna niitä tietovälittäjille.</li>
+</ul>
+<h2>7. Tietoturva</h2>
+<p>Huoneviestien teksti salataan puhelimessasi (AES-GCM 256; avainta käsittelevät jäsenten puhelimet, ei palvelin; tiliisi tehdyssä varmuuskopiossa avain päätyy palvelimelle vain omalla varmuuskopioavaimellasi salattuna). Emme tallenna salasanoja, vain tiivisteitä. Yhteys on HTTPS. Lompakko on PIN-koodilla salattu. Palvelimen levyä ja varmuuskopioita ei ole erikseen salattu, ja ne on suojattu käyttöoikeuksilla; omistajan tietokoneella säilytettävä kopio on salatulla levyllä. Mikään järjestelmä ei ole erehtymätön: palvelin ei näe viestien tekstiä, mutta se näkee jäsenyydet, nimet ja ajat (3.2), emmekä voi suojata puhelimesi menettämiseltä tai jäsenen pahalta tahdolta.</p>
+<h2>8. Ikä</h2>
+<p>Sovelluksen käyttö on sallittua 16 vuoden iästä alkaen. Huoneeseen liittyessäsi ja jättäessäsi ensimmäisen rukousaiheesi ilmoitat erillisellä valintaruudulla, että olet yli 16-vuotias tai että sinulla on huoltajan suostumus. Jos olet alle 16-vuotias, pyydä vanhempasi tai huoltajasi suostumus ja käytä sovellusta heidän kanssaan. Emme tarkista ikää; jos tulee tietoomme, että lapsen tietoja on päätynyt meille ilman huoltajan suostumusta, poistamme ne.</p>
+<h2>9. Oikeutesi ja tilin poistaminen</h2>
+<ul>
+<li><strong>Tilin ja tietojen poistaminen:</strong> sovelluksessa kohdassa <strong>Profiili › Tili › Poista tili</strong>. Se poistaa tilin (Google- tai Apple-kirjautumisen tietoineen), jäsenyytesi, huoneet, joiden ylläpitäjä olet, kaikkine viesteineen, muissa huoneissa lähettämäsi viestit (niiden tilalle jää näkyviin vain poistamisen tosiasia, ja nimesi poistetaan niistä), push-tunnuksesi, palautteesi, uutiskirjeen tilauksesi, lukuajan synkronointisi, synkronoidut raamattutietosi, tiliisi tallennetut varmuuskopiot, rukousaiheesi kiitostekstien kanssa sekä suosittelu- ja avaamistiedot. Jo avaamillasi laitteilla premium toimii poistamisen jälkeenkin, mutta sitä ei voi sitoa uuteen laitteeseen; oston tietue jää ilman nimeä kirjanpitovelvoitteen vuoksi. <strong>Mitä poistamisen jälkeen jää:</strong> sinusta tehdyt ilmoitukset moderointipäätökseen asti ja päätöksen jälkeen enintään 12 kuukautta; sinun tekemäsi ilmoitus ilmoitetun viestin kopion kanssa, ilman nimeäsi ja sähköpostiosoitettasi, 12 kuukautta moderointipäätöksestä; suosittelijaohjelmassa sähköpostiosoitteesi yksisuuntainen sormenjälki (tiiviste) ja lunastuspäivä enintään 24 kuukautta tilin poistamisesta, väärinkäytösten estämiseksi ja sitä varten, että jos rekisteröidyt uudelleen samalla sähköpostiosoitteella, saat kerran takaisin entisen tilisi suosittelupalkkiot (jäsenten välistä Gerahia, eli sitä, minkä sait puhelimelta toiselle, emme voi palauttaa); Gerah-hyvitykset yhteisessä kirjanpidossa, ilman nimeä ja sähköpostiosoitetta; rukousten kokonaismäärä (3.16), jota ei voi yhdistää keneenkään. Voit pyytää samaa myös ilman sovellusta sivulla <strong><a href="https://prepperpapa.hu/fiok-torles/" rel="noopener">https://prepperpapa.hu/fiok-torles/</a></strong> (sähköpostiosoitteeseesi lähetetyllä 6-numeroisella koodilla; jos piilotit osoitteesi Applen luona, anna välitysosoite) tai osoitteessa <strong><a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a></strong>. Poistetut tiedot voivat vielä näkyä varmuuskopioissa enintään noin 12 viikkoa, minkä jälkeen ne poistuvat niistä.</li>
+<li><strong>Muut oikeudet</strong> (GDPR 15-21 artikla): oikeus saada pääsy tietoihin, oikeus oikaista tietoja, oikeus poistaa tiedot, oikeus rajoittaa käsittelyä, oikeus siirtää tiedot järjestelmästä toiseen, oikeus vastustaa oikeutettuun etuun perustuvaa käsittelyä; suostumuksesi peruuttaminen milloin tahansa (ennen peruuttamista tapahtunut käsittely pysyy lainmukaisena). Vastaamme pyyntöösi yhden kuukauden kuluessa.</li>
+<li>Koska tallennamme huoneiden viestit salattuina, pääsyä ja poistamista koskevissa pyynnöissä voimme luovuttaa tai poistaa vain palvelimella olevat tiedot, emme jäsenten puhelimissa olevia kopioita.</li>
+<li><strong>Valitus:</strong> Kansallinen tietosuoja- ja tiedonvapausviranomainen (NAIH), 1055 Budapest, Falk Miksa utca 9-11., Unkari; postiosoite: 1363 Budapest, Pf.: 9.; +36 (1) 391 1400; <a href="mailto:ugyfelszolgalat@naih.hu">ugyfelszolgalat@naih.hu</a>; naih.hu. Voit kääntyä myös tuomioistuimen puoleen.</li>
+</ul>
+<h2>10. Automatisoidut päätökset, profilointi</h2>
+<p>Ei ole. Noah on avoin kielimalli (Gemma 4), joka toimii puhelimessasi, ei tee sinua koskevia päätöksiä eikä lähetä keskustelua minnekään. Se voi erehtyä; hengenvaarallisessa tilanteessa 112 on ensisijainen.</p>
+<h2>11. Muutokset</h2>
+<p>Jos tämä seloste muuttuu olennaisesti, ilmoitamme siitä sovelluksessa. Voimassa oleva versio on se, jossa on yllä oleva päiväys. Aiemmat versiot ovat saatavilla pyynnöstä.</p>
+<a class="vissza" href="/en/">&larr; Takaisin etusivulle</a>
+</main>
+<footer><div>PrepperPapa &middot; Valmistaudu, älä pelkää! &middot; <a href="/en/terms.html">Käyttöehdot</a> &middot; <a href="/en/legal-notice.html">Oikeudellinen huomautus</a> &middot; <a href="/en/partners/">Kumppaniohjelma</a> &middot; <a href="/en/gerah/">Gerah</a></div></footer>
+<script id="fej2js">
+(function(){var n=document.querySelector('header .nav.fej2');if(!n)return;
+  var t=n.querySelector('.tbtn'),u=navigator.userAgent||'';
+  if(t){if(/Android/i.test(u)){t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android&hl=en';t.target='_blank';t.rel='noopener';}
+    else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://prepperpapa.hu/en/app/#letoltes';}
+  // iPhone -> download section while the PP App Store page 404s; switch to https://apps.apple.com/app/id6829021462 when Balint reports PP live
+  var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
+  // the row only where it fits; otherwise (and always on phones) the hamburger
+  function fit(){n.classList.remove('kompakt');
+    if(mq.matches||n.scrollWidth>n.clientWidth)n.classList.add('kompakt');
+    if(!n.classList.contains('kompakt'))zar();}
+  function zar(){n.classList.remove('nyitva');if(h)h.setAttribute('aria-expanded','false');}
+  if(h)h.addEventListener('click',function(e){e.stopPropagation();var o=n.classList.toggle('nyitva');h.setAttribute('aria-expanded',o?'true':'false');});
+  document.addEventListener('click',function(e){if(!n.contains(e.target))zar();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')zar();});
+  n.querySelectorAll('.linkek a').forEach(function(a){a.addEventListener('click',zar);});
+  fit();window.addEventListener('resize',fit);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+<style id="tbtnrejt">@media(max-width:920px){header .nav.fej2 .tbtn{max-height:60px;overflow:hidden;transition:max-height .25s ease,opacity .2s ease,padding .25s ease,margin .25s ease}header .nav.fej2.tbtn-rejt .tbtn{max-height:0;opacity:0;padding-top:0;padding-bottom:0;margin-top:-8px;pointer-events:none}}@media(prefers-reduced-motion:reduce){header .nav.fej2 .tbtn{transition:none}}</style>
+<script id="tbtnrejtjs">
+/* Boss TG 48154/48156: on scroll down the install bar slides away under the header; back on scroll up or at the top */
+(function(){var n=document.querySelector('header .nav.fej2');if(!n||!n.querySelector('.tbtn'))return;var y=window.scrollY,f=false;
+var z=0;function a(r){if(n.classList.contains('tbtn-rejt')!==r){n.classList.toggle('tbtn-rejt',r);z=Date.now()+400}}
+function k(){var u=window.scrollY,d=u-y;f=false;if(Date.now()<z){y=u;return}/* the bar's own height change moves the page: not a user scroll */
+if(u<=40)a(false);else if(d>6)a(true);else if(d<-6)a(false);y=u}
+window.addEventListener('scroll',function(){if(!f){f=true;requestAnimationFrame(k)}},{passive:true})})();
+</script>
+</body>
+</html>

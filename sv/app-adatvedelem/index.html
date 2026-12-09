@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apparna PrepperPapa och Wordlight: information om behandling av personuppgifter - PrepperPapa</title>
+<meta name="description" content="Information om behandling av personuppgifter i apparna PrepperPapa och Wordlight.">
+<link rel="canonical" href="https://prepperpapa.hu/sv/app-adatvedelem/">
+<link rel="icon" href="/assets/favicon-64.png?v=20261030">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Apparna PrepperPapa och Wordlight: information om behandling av personuppgifter">
+<meta property="og:description" content="Information om behandling av personuppgifter i apparna PrepperPapa och Wordlight.">
+<meta property="og:url" content="https://prepperpapa.hu/sv/app-adatvedelem/">
+<meta property="og:site_name" content="PrepperPapa">
+<meta property="og:locale" content="hu_HU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prepperpapa.hu/assets/hero.jpg">
+<meta property="og:image" content="https://prepperpapa.hu/assets/hero.jpg">
+<link rel="preload" href="/assets/pacifico.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:'PP Felirat';src:url('/assets/anton-felirat.woff') format('woff');font-display:swap;font-weight:400;font-style:normal}
+  @font-face{font-family:Pacifico;src:url('/assets/pacifico.woff2') format('woff2');
+             font-display:swap;font-weight:400;font-style:normal}
+  :root{--bg:#0B110E;--panel:#121B16;--line:#22302A;--ink:#EDEBE1;--muted:#98A69D;
+         --zold:#7CB342;--borostyan:#FFB340;--max:760px}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);
+       font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       -webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block;border-radius:8px;margin:26px auto}
+  a{color:var(--zold)}
+  header{border-bottom:1px solid var(--line);background:rgba(11,17,14,.92)}
+  .nav{max-width:var(--max);margin:0 auto;padding:0 22px;display:flex;align-items:center;
+        gap:18px;height:70px}
+  .brand{display:flex;align-items:center;gap:11px;margin-right:auto;text-decoration:none;color:var(--ink)}
+  .brand img{width:38px;height:38px;border-radius:50%;margin:0}
+  .brand span{font-family:'PP Felirat',Impact,'Arial Narrow Bold',sans-serif;font-size:26px;font-weight:400;letter-spacing:.4px;color:#7CB342;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+  .brand img{border-radius:0}
+  /* Boss 2026-10-19 22:25: logo 30% larger, wordmark smaller on phones in portrait */
+  .brand img{width:50px;height:50px}
+  @media (max-width:480px) and (orientation:portrait){.brand span{font-size:20px}}
+  .nav a.link{color:var(--muted);font-size:14px;letter-spacing:.05em;text-transform:uppercase;
+               text-decoration:none}
+  .nav a.link:hover{color:var(--ink)}
+  /* phones: the language picker needs the room (2026-10-19); the page ends with a link back home */
+  @media(max-width:520px){.nav{gap:12px;padding:0 16px}.nav a.link{display:none}}
+  main{max-width:var(--max);margin:0 auto;padding:44px 22px 80px}
+  h1{font-size:34px;line-height:1.22;margin-bottom:14px}
+  h2{font-size:24px;margin:38px 0 12px}
+  h3{font-size:19px;margin:28px 0 10px}
+  h4{font-size:17px;margin:22px 0 8px}
+  p{margin:0 0 17px}
+  ul,ol{margin:0 0 17px 22px}
+  li{margin-bottom:7px}
+  hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+  .meta{color:var(--muted);font-size:14px;margin-bottom:30px}
+  .cimkek{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 0}
+  .cimke{background:var(--panel);border:1px solid var(--line);border-radius:999px;
+          padding:5px 13px;font-size:13px;color:var(--muted)}
+  .video{position:relative;padding-bottom:56.25%;height:0;margin:26px 0;border-radius:8px;
+          overflow:hidden}
+  .video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+  .vissza{display:inline-block;margin-top:44px;color:var(--muted);text-decoration:none;font-size:15px}
+  .vissza:hover{color:var(--ink)}
+  footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  footer div{max-width:var(--max);margin:0 auto;padding:26px 22px}
+</style>
+<style id="appadat">
+  .nyelvek{font-size:14px;color:var(--muted);margin:0 0 18px}.nyelvek a{margin-right:10px}
+  .nyelvek b{margin-right:10px;color:var(--ink)}
+  table.adat{border-collapse:collapse;width:100%;margin:0 0 18px;font-size:15px}
+  table.adat th,table.adat td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  table.adat th{color:var(--ink);background:rgba(255,255,255,.03)}
+  .tabla{overflow-x:auto;-webkit-overflow-scrolling:touch}
+</style>
+<style id="fej2">
+  header .nav.fej2{max-width:1320px;margin:0 auto;padding:0 26px;display:flex;align-items:center;gap:18px;height:74px;flex-wrap:nowrap;position:relative}
+  header .nav.fej2 .brand{width:auto;margin-right:auto;flex-shrink:0}
+  header .nav.fej2 .brand img{width:52px;height:52px}
+  header .nav.fej2 .linkek{display:flex;align-items:center;gap:18px;flex-shrink:0;order:0;position:static;flex:0 0 auto;overflow:visible;padding:0;
+     background:none;border:0;box-shadow:none;-webkit-mask-image:none;mask-image:none}
+  header .nav.fej2 a.link{display:inline;flex-shrink:0;white-space:nowrap;color:var(--muted);font-size:13.5px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}
+  header .nav.fej2 a.link:hover{color:var(--ink)}
+  header .nav.fej2 a.link[aria-current]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--zold);padding-bottom:3px}
+  header .nav.fej2 .fbtn{flex-shrink:0;display:inline-block;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2 .fbtn:hover{filter:brightness(1.1)}
+  header .nav.fej2 .nyelvv,header .nav.fej2 .nyelvv.sarok{position:relative;right:auto;top:auto;margin-left:0;flex-shrink:0}
+  header .nav.fej2 .hamb{display:none;flex-shrink:0;width:44px;height:44px;align-items:center;justify-content:center;background:none;
+     border:1px solid #33453B;border-radius:8px;color:var(--ink);cursor:pointer;padding:0}
+  header .nav.fej2 .hamb svg{width:22px;height:22px}
+  header .nav.fej2.nyitva .hamb{border-color:var(--zold)}
+  /* the hamburger mode: phones by CSS, and any width where the row does not fit (JS adds .kompakt) */
+  header .nav.fej2.kompakt .hamb{display:flex}
+  header .nav.fej2.kompakt .linkek{display:none;position:absolute;right:16px;top:calc(100% - 6px);z-index:60;flex-direction:column;
+     align-items:stretch;gap:0;min-width:240px;padding:8px 0;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+     box-shadow:0 14px 40px rgba(0,0,0,.5)}
+  header .nav.fej2.kompakt.nyitva .linkek{display:flex}
+  header .nav.fej2.kompakt a.link{display:block;padding:13px 20px;font-size:15px;color:var(--ink);box-shadow:none}
+  header .nav.fej2.kompakt a.link[aria-current]{color:var(--zold);box-shadow:inset 3px 0 0 var(--zold)}
+  @media(max-width:920px){
+    header .nav.fej2{padding:0 16px;gap:12px;height:70px}
+    header .nav.fej2 .hamb{display:flex}
+    header .nav.fej2 .linkek{display:none;position:absolute;right:16px;top:calc(100% - 6px);z-index:60;flex-direction:column;
+       align-items:stretch;gap:0;min-width:240px;padding:8px 0;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+       box-shadow:0 14px 40px rgba(0,0,0,.5)}
+    header .nav.fej2.nyitva .linkek{display:flex}
+    header .nav.fej2 a.link{display:block;padding:13px 20px;font-size:15px;color:var(--ink);box-shadow:none}
+    header .nav.fej2 a.link[aria-current]{color:var(--zold);box-shadow:inset 3px 0 0 var(--zold)}
+  }
+  @media(max-width:520px){ header .nav.fej2 .fbtn{display:none} }
+  @media (max-width:480px) and (orientation:portrait){ header .nav.fej2 .brand span{font-size:21px} }
+  header .nav.fej2 .tbtn{display:none;flex-shrink:0;background:var(--zold);color:#0B110E;font-weight:700;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;white-space:nowrap}
+  header .nav.fej2.kompakt .tbtn{display:inline-block}
+  header .nav.fej2 .tbtn:hover{filter:brightness(1.1)}
+  @media(max-width:920px){
+    header .nav.fej2{flex-wrap:wrap;height:auto;min-height:70px;padding-top:9px;padding-bottom:10px;row-gap:8px}
+    header .nav.fej2 .tbtn{display:block;order:9;flex:1 0 100%;text-align:center}
+  }
+</style>
+<!-- goaffpro:general -->
+<style id="pp-suti-css">
+#pp-suti{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;max-height:calc(100vh - 24px);
+  overflow:auto;background:#121B16;color:#EDEBE1;border:1px solid #33453B;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.6);
+  padding:16px 18px;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:left}
+#pp-suti[hidden],#pp-suti .ppr[hidden]{display:none}
+#pp-suti h2{font-size:17px;margin:0 0 6px;color:#EDEBE1;font-weight:700;line-height:1.3}
+#pp-suti p{margin:0 0 12px;font-size:14px;color:#C9CFC6}
+#pp-suti a{color:#7CB342}
+#pp-suti .ppr{border-top:1px solid #22302A;margin:0 0 12px}
+#pp-suti .ppk{border-bottom:1px solid #22302A;padding:10px 0;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#pp-suti .ppk>div:first-child{flex:1 1 300px}
+#pp-suti .ppk b{display:block;font-size:15px;color:#EDEBE1}
+#pp-suti .ppk p{margin:2px 0 0;font-size:13px}
+#pp-suti .ppseg{display:flex;gap:6px;flex:0 0 auto}
+#pp-suti button{font:inherit;font-size:14px;font-weight:700;cursor:pointer;border-radius:6px;padding:9px 14px;
+  background:transparent;color:#EDEBE1;border:1px solid #7CB342;min-height:40px}
+#pp-suti button:hover{background:#1A2820}
+#pp-suti button:focus-visible{outline:2px solid #FFB340;outline-offset:2px}
+#pp-suti .ppseg button[aria-pressed="true"]{background:#7CB342;color:#0B110E}
+#pp-suti .ppm{display:block;width:100%;margin:12px 0 0}
+#pp-suti .ppgomb{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+#pp-suti .ppgomb .ppfo,#pp-suti .ppgomb .ppel{flex:1 1 150px;min-height:48px;font-size:16px}
+#pp-suti .ppgomb .ppfo{background:#7CB342;color:#0B110E;border:2px solid #7CB342;font-weight:800}
+#pp-suti .ppgomb .ppfo:hover{background:#8FCB52;border-color:#8FCB52}
+#pp-suti .ppgomb .ppel{border:2px solid #C9CFC6;color:#EDEBE1}
+#pp-suti .ppgomb .ppbe{flex:0 0 auto;align-self:center;border:0;min-height:40px;padding:8px 6px;color:#C9CFC6;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#pp-suti .ppgomb .ppbe:hover{background:transparent;color:#EDEBE1}
+@media(max-width:520px){#pp-suti{left:8px;right:8px;bottom:8px;padding:14px}#pp-suti .ppseg{width:100%}#pp-suti .ppseg button{flex:1}
+  #pp-suti .ppgomb .ppfo,#pp-suti .ppgomb .ppel{padding:9px 8px;font-size:15px}#pp-suti .ppgomb .ppbe{flex:1 1 100%}}
+</style>
+<script>window.PP_SUTI_CFG={"v": 1, "nap": 365, "shop": "zktbdakdtn", "ga": "G-K4K2L8JMN5", "gaExp": 36720000, "adatv": "/en/privacy.html", "pc": ["pp_ref", "ref", "source", "dcode", "discount_code", "sitestripe", "noref"], "pe": ["gfp_"], "sc": ["_ga", "_gid", "_gat"], "se": ["_ga_", "_gat_"], "t": {"cim": "Cookies och samtycke", "rovid": "Vi använder bara cookies med ditt samtycke: för partnerspårning och anonym besöksstatistik. Om du avböjer fungerar allt ändå, och du kan när som helst ändra ditt val under ”Cookie-inställningar” i sidfoten.", "p_cim": "Partnerspårning", "p_le": "Om du kommer från en av våra partners länkar minns vi partnerns kod och tidpunkten för klicket i cookies (pp_ref och GoAffPro-cookies, i 90 dagar) så att vi kan avgöra vilken partner som har rätt till provision om du köper. En partners rabattkod tillgodoräknas partnern även utan cookies.", "s_cim": "Besöksstatistik", "s_le": "Anonym besöksstatistik med Google Analytics 4 (_ga-cookies). Vi använder den inte för reklam eller profilering; utan ditt samtycke läses den inte ens in.", "igen": "Godkänn", "nem": "Avvisa", "mind_igen": "Godkänn alla", "beall": "Inställningar", "ment": "Spara valet", "adatv": "Information om behandling av personuppgifter", "link": "Cookie-inställningar"}};
+(function(){var C=window.PP_SUTI_CFG,K='pp-suti',mem=null,kesz={p:0,s:0},doboz=null,valasz={};
+function olvas(){var s=mem;try{var r=localStorage.getItem(K);if(r)s=JSON.parse(r);}catch(e){}
+ if(!s||s.v!==C.v||!(Date.now()-s.t<C.nap*864e5))return null;return s;}
+function ment(p,st){var s={v:C.v,p:p?1:0,s:st?1:0,t:Date.now()};mem=s;try{localStorage.setItem(K,JSON.stringify(s));}catch(e){}return s;}
+function partner(){if(kesz.p)return;kesz.p=1;(function(){try{var m=/[?&]ref=([^&#]*)/.exec(location.search);if(!m)return;var r=decodeURIComponent(m[1]).trim();if(!/^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$/.test(r))return;var d=/(^|\.)prepperpapa\.hu$/.test(location.hostname)?'; domain=.prepperpapa.hu':'';document.cookie='pp_ref='+encodeURIComponent(r+'~'+Date.now())+'; max-age=7776000; path=/; SameSite=Lax'+(location.protocol==='https:'?'; Secure':'')+d;}catch(e){}})();
+ var e=document.createElement('script');e.async=true;e.src='https://api.goaffpro.com/loader.js?shop='+C.shop;document.head.appendChild(e);}
+function stat(){if(kesz.s||!C.ga)return;kesz.s=1;window.dataLayer=window.dataLayer||[];
+ window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};
+ gtag('js',new Date());gtag('config',C.ga,{cookie_expires:C.gaExp,allow_google_signals:false,allow_ad_personalization_signals:false});
+ var e=document.createElement('script');e.async=true;e.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(C.ga);document.head.appendChild(e);}
+function torol(nevek,elotag){var h=location.hostname,p=h.split('.'),dl=['','; domain='+h];
+ for(var i=0;i<p.length-1;i++)dl.push('; domain=.'+p.slice(i).join('.'));
+ document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(!n)return;
+  if(nevek.indexOf(n)<0&&!elotag.some(function(x){return n.indexOf(x)===0;}))return;
+  dl.forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0; path=/'+d;});});
+ try{for(var j=localStorage.length-1;j>=0;j--){var k=localStorage.key(j);
+  if(nevek.indexOf(k)>=0||elotag.some(function(x){return k.indexOf(x)===0;}))localStorage.removeItem(k);}}catch(e){}}
+function alkalmaz(s){if(s.p)partner();if(s.s)stat();}
+function tilt(s){if(!s.s&&C.ga)window['ga-disable-'+C.ga]=true;if(!s.p)torol(C.pc,C.pe);if(!s.s)torol(C.sc,C.se);}
+function dont(p,st){var s=ment(p,st);tilt(s);bezar();
+ if((!p&&kesz.p)||(!st&&kesz.s)){location.reload();return;}alkalmaz(s);}
+function el(t,a,x){var e=document.createElement(t);if(a)for(var k in a)e.setAttribute(k,a[k]);if(x)e.textContent=x;return e;}
+function jelol(){doboz.querySelectorAll('.ppseg button').forEach(function(b){
+ b.setAttribute('aria-pressed',String(valasz[b.getAttribute('data-k')]===+b.getAttribute('data-v')));});}
+function kat(k,cim,le){var d=el('div',{'class':'ppk'}),t=el('div');t.appendChild(el('b',{id:'pp-suti-'+k},cim));t.appendChild(el('p',null,le));
+ var g=el('div',{'class':'ppseg',role:'group','aria-labelledby':'pp-suti-'+k});
+ [[1,C.t.igen],[0,C.t.nem]].forEach(function(x){var b=el('button',{type:'button','data-k':k,'data-v':x[0],'aria-pressed':'false'},x[1]);
+  b.addEventListener('click',function(){valasz[k]=x[0];jelol();});g.appendChild(b);});
+ d.appendChild(t);d.appendChild(g);return d;}
+function epit(){doboz=el('div',{id:'pp-suti',role:'dialog','aria-labelledby':'pp-suti-c','aria-describedby':'pp-suti-d'});
+ doboz.appendChild(el('h2',{id:'pp-suti-c'},C.t.cim));var p=el('p',{id:'pp-suti-d'},C.t.rovid);
+ if(C.adatv){p.appendChild(document.createTextNode(' '));p.appendChild(el('a',{href:C.adatv},C.t.adatv));}
+ doboz.appendChild(p);var r=el('div',{'class':'ppr',id:'pp-suti-r'});r.hidden=true;
+ r.appendChild(kat('p',C.t.p_cim,C.t.p_le));r.appendChild(kat('s',C.t.s_cim,C.t.s_le));
+ var m=el('button',{type:'button','class':'ppm','data-pp':'ment'},C.t.ment);
+ m.addEventListener('click',function(){dont(valasz.p===1,valasz.s===1);});r.appendChild(m);doboz.appendChild(r);
+ var g=el('div',{'class':'ppgomb'});
+ [['mind_igen','ppfo',C.t.mind_igen,function(){dont(1,1);}],['mind_nem','ppel',C.t.nem,function(){dont(0,0);}],
+  ['beall','ppbe',C.t.beall,function(){reszlet(r.hidden,true);}]]
+ .forEach(function(x){var b=el('button',{type:'button','data-pp':x[0],'class':x[1]},x[2]);b.addEventListener('click',x[3]);g.appendChild(b);});
+ g.lastChild.setAttribute('aria-controls','pp-suti-r');g.lastChild.setAttribute('aria-expanded','false');
+ doboz.appendChild(g);document.body.appendChild(doboz);}
+function reszlet(be,fokusz){var r=doboz.querySelector('.ppr');r.hidden=!be;
+ doboz.querySelector('[data-pp="beall"]').setAttribute('aria-expanded',String(be));
+ if(be&&fokusz){var f=r.querySelector('button');if(f)f.focus();}}
+function nyit(){var s=olvas();valasz=s?{p:s.p,s:s.s}:{};if(!doboz)epit();reszlet(!!s,false);doboz.hidden=false;jelol();
+ var f=doboz.querySelector(s?'.ppr button':'.ppgomb button');if(f&&s)f.focus();}
+function bezar(){if(doboz)doboz.hidden=true;}
+window.ppSutiBeallitas=nyit;
+function lablec(){var f=document.querySelector('footer');if(!f||f.querySelector('.pp-suti-link'))return;
+ var a=el('a',{href:'#','class':'pp-suti-link',role:'button'},C.t.link);
+ var n=f.querySelector('.fnav');if(n){n.appendChild(a);return;}
+ var d=f.querySelector('div')||f;d.appendChild(document.createTextNode(' · '));d.appendChild(a);}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.pp-suti-link,[data-pp-suti]');
+ if(a){e.preventDefault();nyit();}});
+var s0=olvas();if(s0){tilt(s0);alkalmaz(s0);}
+function indul(){lablec();if(!olvas())nyit();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',indul);else indul();})();</script>
+<!-- /goaffpro:general -->
+</head>
+<body>
+<svg class="pp-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+<defs>
+<symbol id="pp-fenyszoro" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 8.5 H10 V15.5 H3 Z"/><path d="M10 9.8 L15 7.5 V16.5 L10 14.2 Z"/><path d="M18 9 H21.5"/><path d="M18 12 H22.5"/><path d="M18 15 H21.5"/></g></symbol>
+<symbol id="pp-terkep" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M9 3.5 L3 6 V20.5 L9 18 L15 20.5 L21 18 V3.5 L15 6 Z"/><path d="M9 3.5 V18"/><path d="M15 6 V20.5"/></g></symbol>
+<symbol id="pp-kommunikacio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 21 V13"/><path d="M8 21 H16"/><circle cx="12" cy="10.5" r="1.7"/><path d="M8.6 8.6 A4.8 4.8 0 0 1 15.4 8.6"/><path d="M5.6 5.6 A9 9 0 0 1 18.4 5.6"/></g></symbol>
+<symbol id="pp-tudastar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M12 6.6 L3.5 4.4 V18.6 L12 20.8"/><path d="M12 6.6 L20.5 4.4 V18.6 L12 20.8"/><path d="M12 6.6 V20.8"/><path d="M6 9 H9.5"/><path d="M6 12.2 H9.5"/><path d="M14.5 9 H18"/><path d="M14.5 12.2 H18"/></g></symbol>
+<symbol id="pp-keszlet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><rect x="2.5" y="13" width="8.5" height="7.5"/><rect x="13" y="13" width="8.5" height="7.5"/><rect x="7.75" y="4" width="8.5" height="7.5"/><path d="M6.75 13 V20.5"/><path d="M17.25 13 V20.5"/><path d="M12 4 V11.5"/></g></symbol>
+<symbol id="pp-vissza" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"><path d="M20 12 H4.5"/><path d="M10.5 5.5 L4 12 L10.5 18.5"/></g></symbol>
+<symbol id="pp-tobb" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></g></symbol>
+</defs>
+</svg>
+<header><nav class="nav fej2">
+  <a class="brand" href="/en/"><img src="/assets/applogo-96.png" width="52" height="52" alt=""><span>PrepperPapa</span></a>
+  <div class="linkek"><a class="link" href="/en/">Hem</a><a class="link" href="/book/en/" data-ekonyv="menu">E-bok</a> <a class="link" href="/en/#videos">Videor</a> <a class="link" href="/en/articles.html">Kunskapsbank</a> <a class="link" href="/en/calculators/">Kalkylatorer</a> <a class="link" href="/en/apps/">Appen</a> <a class="link" href="/en/gerah/">Gerah</a> <a class="link" href="https://forum.prepperpapa.hu" target="_blank" rel="noopener">Forum</a> <a class="link" href="/en/#contact">Kontakt</a></div>
+  <a class="fbtn" href="https://www.youtube.com/@PrepperPapa" target="_blank" rel="noopener">Prenumerera</a>
+  <a class="tbtn" href="/en/apps/">Installera appen</a>
+  <button class="hamb" type="button" aria-label="Meny" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 6.5 H20"/><path d="M4 12 H20"/><path d="M4 17.5 H20"/></svg></button>
+</nav></header>
+<main>
+<p class="nyelvek"><a href="/app-adatvedelem/" hreflang="hu">Magyar</a> <a href="/en/app-adatvedelem/" hreflang="en">English</a> <a href="/de/app-adatvedelem/" hreflang="de">Deutsch</a> <a href="/es/app-adatvedelem/" hreflang="es">Español</a> <a href="/pl/app-adatvedelem/" hreflang="pl">Polski</a> <a href="/ro/app-adatvedelem/" hreflang="ro">Română</a> <a href="/ru/app-adatvedelem/" hreflang="ru">Русский</a> <a href="/uk/app-adatvedelem/" hreflang="uk">Українська</a> <b>Svenska</b> <a href="/fi/app-adatvedelem/" hreflang="fi">Suomi</a> <a href="/fr/app-adatvedelem/" hreflang="fr">Français</a></p>
+<h1>Apparna PrepperPapa och Wordlight: information om behandling av personuppgifter</h1>
+<p>Denna information gäller appen <strong>PrepperPapa</strong> och appen <strong>Wordlight</strong> (PrepperPapas bibelläsare, en separat app). Där de två apparna skiljer sig åt anger vi det särskilt. Webbplatsen prepperpapa.hu har en egen information om behandling av personuppgifter, som är ett separat dokument.</p>
+<p><strong>Gäller från: 1 december 2026 (publiceringsdatum).</strong></p>
+<h2>1. Kortfattat</h2>
+<ul>
+<li>PrepperPapa-appen är byggd för att fungera offline: ditt förråd, dina anteckningar, dina kartpunkter, ditt Nödkort, din plånbok och dina samtal med Noah finns kvar i din telefon. Wordlight är en bibelläsare: texten finns i din telefon, och inget konto behövs för att läsa.</li>
+<li>Uppgifter når vår server när du <strong>skapar ett konto eller loggar in</strong>, <strong>använder rum</strong>, <strong>skickar en SOS-signal eller din position till dina rum</strong>, <strong>skickar synpunkter eller en rapport</strong>, <strong>löser in premium</strong>, <strong>använder rekommendationsprogrammet</strong>, <strong>får Gerah för daglig läsning eller för en läsplan</strong>, <strong>lämnar in ett böneämne</strong>, <strong>laddar ned en bibelöversättning eller ljud</strong>, <strong>slår på synkronisering av lästid, synkronisering av bibeldata eller säkerhetskopiering till ditt konto</strong>, eller <strong>prenumererar på nyhetsbrevet</strong>, eller <strong>slår på den anonyma dagliga statistiken</strong>. I Wordlight är det inte obligatoriskt att logga in; det behövs bara för att lösa in premium, lämna in ett böneämne, för nyhetsbrevet, för synkronisering av lästid, för synkronisering av bibeldata och för säkerhetskopiering till ditt konto. När ett dagligt mål uppnås i Wordlight går Gerah till PrepperPapa-plånboken om PrepperPapa är installerat på samma telefon. Utöver detta når lästjänstuppgifter från Wordlight servern endast om du slår på synkronisering av lästid (3.13), den anonyma dagliga statistiken (3.17) eller synkronisering av bibeldata (3.18).</li>
+<li>Textmeddelanden i rum krypteras av din telefon innan de skickas. Servern kan inte läsa texten. Servern ser däremot vem som är medlem i vilket rum, under vilket namn, när någon skrev och om en SOS-signal skickades.</li>
+<li>Appen har inget reklam-ID, inga spårare, ingen beteendeanalys, ingen Google Analytics och ingen tjänst för kraschrapportering. Vi säljer inga uppgifter och profilerar dig inte. Den enda spårningen är nyhetsbrevets öppnings- och klickspårning, och bara om du prenumererar på det separat (3.11).</li>
+<li>Du kan radera ditt konto och de uppgifter som hör till det: se avsnitt 9.</li>
+</ul>
+<h2>2. Vem som behandlar dina uppgifter</h2>
+<p>Personuppgiftsansvarig: <strong>Nagy János László, enskild näringsidkare</strong> (säte: 3128 Vizslás, József Attila út 15., Ungern; registreringsnummer: 63017434; skattenummer: 92514027-1-32; verksam sedan: 2026-10-28).<br>
+Kontakt i frågor om personuppgifter: <strong><a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a></strong>.<br>
+Servern drivs av en webbhotellsleverantör (se avsnitt 6); personuppgiftsansvarig är vi.</p>
+<h2>3. Vad vi behandlar, varför, på vilken rättslig grund och hur länge</h2>
+<p>De rättsliga grunderna avser artikel 6.1 i GDPR (Europaparlamentets och rådets förordning (EU) 2016/679). ”Fullgörande av avtal” innebär här att vi utan uppgifterna inte kan tillhandahålla den funktion du har begärt.</p>
+<h3>3.1. Konto och inloggning</h3>
+<ul>
+<li><strong>Uppgifter:</strong> e-postadress; om du tidigare har angett ett lösenord för ditt konto, en enkelriktad (scrypt) hash av lösenordet, aldrig själva lösenordet; om du loggar in med ett Google- eller Apple-konto, de uppgifter som anges i punkten ”Inloggning med ett Google- eller Apple-konto” nedan; tidpunkten då kontot skapades och för senaste inloggningen; kontots status (aktivt, väntande, återkallat); den bekräftelsekod som tas emot via e-post (under kort tid, i serverns minne eller som hash).</li>
+<li><strong>Testversionen:</strong> vid start skickar testversionen din e-postadress och ditt enhets-ID till servern, som returnerar ett signerat tillstånd med begränsad giltighetstid; servern lagrar det inte.</li>
+<li><strong>Ändamål:</strong> inloggning; att knyta rum, premium, rekommendationsprogrammet, Gerah för daglig läsning, synkronisering av lästid, säkerhetskopiering till ditt konto och nyhetsbrevet till ditt konto; förebyggande av missbruk. PrepperPapa ber om ett konto för dessa funktioner; i Wordlight är det inte obligatoriskt att logga in. Samma konto används i båda apparna. Du kan logga in med en e-postadress och en sexsiffrig kod (utan lösenord), eller, om du vill, på Android med ett Google-konto och i webbläsaren med ett Google- eller Apple-konto; om du tidigare har angett ett lösenord kan du också logga in med lösenordet.</li>
+<li><strong>Rättslig grund:</strong> fullgörande av avtal (art. 6.1 b); begränsning av inloggningsförsök är ett berättigat intresse (art. 6.1 f).</li>
+<li><strong>Lagringstid:</strong> tills du raderar kontot. Efter radering finns det kvar i säkerhetskopiorna i högst cirka 12 veckor (servern behåller 14 dagliga och 8 veckovisa säkerhetskopior, och en annan maskin i Ungern behåller 30 dagliga och 12 veckovisa kopior; forumets säkerhetskopia är 7 dagliga, på samma server).</li>
+<li><strong>Dina enheter:</strong> förteckningen över enheter som är kopplade till ditt konto. För varje enhet lagrar vi appens enhets-ID, enhetsmodellen så som appen benämner den (till exempel SM-S938B) samt tidpunkten för första och senaste användning. För varje konto lagrar vi också tidpunkten för senaste frånkoppling och vilka enheter som frånkopplades. På Android är enhets-ID den identifierare som systemet ger till den här appen (ANDROID_ID): den förblir densamma efter en ominstallation, ingen annan utvecklares app får samma identifierare, och den ändras när telefonen återställs till fabriksinställningar. På iPhone är det en slumpmässig identifierare som appen lagrar i telefonens nyckelhanterare (Keychain), så den finns också kvar efter en ominstallation. Vi läser inte reklam-ID, och vi använder inte enhets-ID för spårning. <strong>Ändamål:</strong> att känna igen en ominstallerad telefon som samma enhet, så att den inte tar upp en ny plats i ditt kontos enhetsgräns; att låta dig se och koppla från dina enheter i förteckningen; och att förhindra att enhetsgränsen kringgås. <strong>Rättslig grund:</strong> fullgörande av avtal (art. 6.1 b); skydd mot att gränsen kringgås är ett berättigat intresse (art. 6.1 f). <strong>Lagringstid:</strong> så länge enheten tillhör ditt konto. Frånkopplingsmarkeringarna och tidpunkten finns kvar tills kontot raderas, eftersom regeln om 30 dagars frånkoppling och regeln att en frånkopplad enhet inte kommer tillbaka av sig själv beror på dem. De raderas när du raderar kontot, med undantag för uppgifterna i köpposten enligt 3.7.</li>
+<li><strong>Inloggning med ett Google- eller Apple-konto (bara om du väljer detta):</strong> I så fall loggar du in hos Google respektive hos Apple (om ett lösenord efterfrågas ger du det till dem, inte till oss), och vi lämnar inga uppgifter om dig till dem. Från dem använder vi bara detta: den permanenta identifieraren för ditt konto hos dem (en sträng av bokstäver och siffror) och den e-postadress som de har verifierat; vi frågar inte efter ditt namn. Hos Apple kan du dölja din e-postadress: i så fall får vi en vidarebefordringsadress som slutar på @privaterelay.appleid.com, som vidarebefordrar våra e-postmeddelanden till din riktiga adress, och vi ser inte din riktiga adress. Vi får inte ditt lösenord eller dina kontakter, och vi lagrar inte ditt namn eller din profilbild (på Android kan Google också skicka dessa i inloggningsuppgifterna; vi kasserar dem). För ditt konto lagrar vi identifieraren (per leverantör), e-postadressen (eller vidarebefordringsadressen), inloggningssättet och tidpunkten för kopplingen. Vid Apple-inloggning lagrar vi också den åtkomsttoken som vi får från Apple, krypterad, enbart för att vi, när kontot raderas, också ska kunna avsluta vår apps åtkomst hos Apple. Om den verifierade e-postadressen stämmer överens med adressen till ett befintligt konto som du har loggar du in på just det kontot; med en vidarebefordringsadress skapas ett separat konto. Vid senare inloggningar känner vi igen dig på identifieraren, så du loggar in på samma konto även om din e-postadress under tiden har ändrats hos Google eller hos Apple. Om ett annat Google- eller Apple-konto redan är knutet till en e-postadress hos oss tillåter vi inte inloggning på detta sätt; i så fall kan du logga in med en e-postkod. Vid inloggningen ser Google respektive Apple att du har loggat in i vår app, och när; den genomför inloggningen som en självständigt personuppgiftsansvarig, enligt sin egen integritetspolicy (Google: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a> ; Apple: <a href="https://www.apple.com/legal/privacy/" rel="noopener">https://www.apple.com/legal/privacy/</a>). Om du inte vill detta, välj inloggning med en e-postkod (vi skickar e-postmeddelandet med koden från Gmail, se anmärkningen nedan); du kan också använda Wordlight utan att logga in. <strong>Ändamål:</strong> inloggning och koppling av den till ditt konto. <strong>Rättslig grund:</strong> fullgörande av avtal (art. 6.1 b). <strong>Lagringstid:</strong> tills kontot raderas, och i säkerhetskopiorna i högst cirka 12 veckor; uppgifterna om Apple-kopplingen raderas också tidigare om du avslutar kopplingen hos Apple (se nedan). <strong>Avlänkning:</strong> i inställningarna för ditt Google- eller Apple-konto (Google: bland tredjepartsappar och tredjepartstjänster; Apple: under ”Logga in med Apple”) kan du när som helst sluta använda det för att logga in hos oss. Om du avslutar det hos Apple meddelar Apple oss detta, och vi raderar då också din Apple-identifierare och åtkomsttoken. Vi får inget meddelande om en koppling som avslutats hos Google: identifieraren finns kvar hos oss tills ditt konto raderas, och om du loggar in med Google igen hamnar du på samma konto. Ditt konto raderas inte i något av fallen, och du kan fortfarande logga in med en e-postkod (med en vidarebefordringsadress, via den adressen, så länge vidarebefordran är påslagen hos Apple). Radering av kontot beskrivs i punkt 9; uppgifterna om Google- och Apple-inloggning raderas då också, och vi avslutar även vår apps åtkomst hos Apple (om Apple inte kan nås just då försöker vi igen senare).</li>
+<li><strong>Anmärkning:</strong> vi skickar verifieringskoden från ett Gmail-konto (Google som e-postleverantör).</li>
+</ul>
+<h3>3.2. Rum (gruppmeddelanden)</h3>
+<ul>
+<li><strong>Uppgifter som servern ser i klartext:</strong> rummets namn och rummets språk; medlemmarnas ID och visningsnamn; profilbild; vem som har bett om att få gå med och när, den presentation som skrevs tillsammans med begäran, och att du har godkänt reglerna och intygat att du är 16 år (ett värde, med tidpunkten för begäran); inbjudningar (med utgångsdatum); avsändare, tidpunkt, brådskande-markering samt redigerings- och raderingstidpunkter för meddelanden; reaktioner, sparade objekt, läsmarkeringar; medlemmens kontobundna ID; förteckningen över borttagna medlemmar (e-postadress, namn, tidpunkt). Dessa uppgifter är <strong>inte krypterade</strong>.</li>
+<li><strong>Uppgifter som servern normalt tar emot endast krypterade:</strong> meddelandenas text (AES-GCM 256, med rummets nyckel; nyckeln hanteras av medlemmarnas telefoner; om du slår på säkerhetskopiering till ditt konto (3.14) finns även nycklarna till dina rum i din krypterade säkerhetskopia, och inte heller den kan vi läsa) och privata meddelanden mellan medlemmar. Texten i vissa äldre meddelanden eller systemmeddelanden lagras okrypterad på servern. Bilder som bifogas meddelanden (upp till 500 kB) krypteras normalt av appen i telefonen, men servern tar även emot en okrypterad bild, så krypteringen är ett beteende hos appen, inte en garanti från servern. <strong>Rummets bild och medlemmarnas profilbilder lagras okrypterade</strong> i databasen.</li>
+<li><strong>Ändamål:</strong> att driva rummet.</li>
+<li><strong>Rättslig grund:</strong> fullgörande av avtal. Vid en begäran om att gå med ser rummets värd och medlemmarna, efter att du har godkänt reglerna, det du har lämnat.</li>
+<li><strong>Lagringstid:</strong> så länge rummet eller ditt konto finns; när rummet raderas raderas även de uppgifter som hör till rummet. Rummets händelselogg sparas i 90 dagar. I säkerhetskopior i cirka 12 veckor.</li>
+<li><strong>Viktigt:</strong> det du skriver i ett rum ses av rummets medlemmar, och de kan också spara det eller föra det vidare. Vårt ansvar omfattar inte dem. Krypteringen skyddar meddelandet från servern, inte från medlemmarna. Den värd som skapade rummet ansvarar för innehållet som delas i rummet: värden beslutar om tillträde, bara värden kan ta bort en medlem och bara värden kan radera en annan persons meddelande; värden kan när som helst radera rummet, vilket oåterkalleligen tar bort alla medlemmars meddelanden. Om du lämnar rummet eller tas bort levererar servern inte längre meddelanden till dig, men de som redan finns på din enhet förblir läsbara. Positions- eller förrådsuppgifter som delas i ett rum är känsliga; du ansvarar för din egen säkerhet. Vi granskar inte rummens innehåll i förväg; vi agerar efter en anmälan (se Riktlinjerna för gemenskapen och Användarvillkoren).</li>
+</ul>
+<h3>3.3. SOS, fallupptäckt, ”Skicka min position”, Nödkort</h3>
+<ul>
+<li><strong>Uppgifter:</strong> när du skickar en SOS-signal (manuellt, eller efter fallupptäckt, om den är påslagen) går din exakta position till dina rum i ett meddelande som krypteras av din telefon. Om du kryssar i det separat följer även ditt Nödkort (blodgrupp, allergi, läkemedel, sjukdom, kontaktperson) med. Knappen ”Skicka min position” fungerar på samma sätt, men skickar bara positionen.</li>
+<li><strong>Vad som syns utan kryptering:</strong> att det skickades en SOS-signal, avsändarens namn, rummets namn och tidpunkten. Detta syns också i aviseringen (se 3.4).</li>
+<li><strong>Hälsouppgifter:</strong> Nödkortet är hälsouppgifter (GDPR art. 9). Som standard är det <strong>avstängt</strong>, det skickas bara om du uttryckligen kryssar i det, och du kan bestämma på nytt inför varje SOS. Den rättsliga grunden är ditt samtycke (art. 9.2 a); du kan återkalla det genom att stänga av det.</li>
+<li><strong>Rättslig grund (position):</strong> ditt samtycke (art. 6.1 a), som du lämnar genom att tillåta åtkomst till positionen och genom att skicka SOS-signalen.</li>
+<li><strong>Lagringstid:</strong> det finns kvar bland rummets meddelanden tills du eller rummets värd raderar meddelandet, eller rummet eller kontot upphör att finnas. I säkerhetskopior i cirka 12 veckor.</li>
+<li><strong>Det här behöver du veta:</strong> en SOS-signal är <strong>inte ett nödsamtal</strong>. Den ringer inte ambulans, polis eller räddningstjänst, och bara medlemmarna i dina rum underrättas om den. I en livshotande situation ska du ringa 112. Vi spårar inte din position kontinuerligt i bakgrunden; appen läser din position bara när du ber om det eller när en SOS-signal startar. Om du startar en vandring fortsätter vandringsspårningen med låst skärm så länge vandringen pågår; dessa positionsuppgifter stannar i din telefon och går inte till vår server.</li>
+</ul>
+<h3>3.4. Aviseringar (push)</h3>
+<ul>
+<li><strong>Uppgifter:</strong> din enhets aviserings-ID (Firebase Cloud Messaging-token, eller i en webbläsare en webbpush-slutpunkt och nycklar), enhetens språk och det lokala nödnumret (så att SOS-aviseringen använder rätt språk och rätt nummer), det rum aviseringen hör till; ljudlöst läge.</li>
+<li><strong>Aviseringens innehåll:</strong> avsändarens namn, rummets namn, tidpunkten och en kort text utan innehåll (”X skrev”; vid en SOS-signal, SOS-texten). Meddelandets text passerar inte här. En avisering till appen passerar Googles servrar (Firebase Cloud Messaging). Om du ber om aviseringar i en webbläsare passerar de webbläsartillverkarens pushtjänst (till exempel Google, Mozilla, samt Apple på iPhone och i Safari); den leverantören tar emot aviseringens slutpunkt och den krypterade aviseringen.</li>
+<li><strong>Rättslig grund:</strong> fullgörande av avtal; du ger aviseringstillståndet i telefonens inställningar och kan återkalla det där.</li>
+<li><strong>Lagringstid:</strong> ID:t raderas om du loggar ut, lämnar rummet, raderar kontot, eller om leverantören markerar det som ogiltigt.</li>
+</ul>
+<h3>3.5. Synpunkter och anmälan av ett svar från Noah</h3>
+<ul>
+<li><strong>Uppgifter:</strong> den text du skriver; bilden, om du bifogar en: det kan vara en bild som du väljer från ditt galleri (vi skalar ned den till 1280 pixlar och tar bort dess metadata, till exempel var och när den togs), eller en skärmbild av den skärm från vilken du öppnade synpunktsformuläret (bara om du trycker på dess knapp). Om bilden visar en annan persons uppgifter (till exempel ett meddelande eller ett böneämne), bifoga den inte, eller beskär den först. Typen och modulen; appens namn (PrepperPapa eller Wordlight), dess utgåva (testversion, Google Play eller App Store) och dess exakta versionsnummer, om den körs som app eller i en webbläsare, plattformen, enheten, webbläsarens namn och version samt UA, skärmens och fönstrets storlek och orientering, språket, den aktuella vyn, sändningstidpunkten, om det fanns nätverksanslutning, de senaste upp till 20 fel- och varningsraderna i appens logg (tid, slag, text på upp till 200 tecken, fil och rad; det är appens egna meddelanden, men i sällsynta fall kan de också innehålla något som appen hanterade just då), de tekniska inställningarna för mikrofonen och vibrationsmotorn, vid sändning från Morse-skärmen de aggregerade mätuppgifterna om signalmottagningen (ingen ljudinspelning), för testare ID och rubrik för den dagliga testuppgiften; appens eget enhets-ID; din inloggnings-e-postadress (servern lägger till den). Under ”Mina rapporter” ser du statusen på din rapport och vårt svar; om du bekräftar om rättelsen fungerar lagrar vi också det. När du anmäler ett svar från Noah skickas din fråga, Noahs svar, anledningen till anmälan och namnet på den modell som svarade, tillsammans med de tekniska uppgifterna ovan. Vi skickar inget annat.</li>
+<li><strong>Ändamål:</strong> att rätta fel, att rätta det anmälda innehållet.</li>
+<li><strong>Rättslig grund:</strong> din begäran (fullgörande av avtal) och ett berättigat intresse av att förbättra produkten (art. 6.1 f).</li>
+<li><strong>Lagringstid:</strong> 12 månader efter att ärendet har avslutats, eller, om vi inte avslutar synpunkten, 12 månader efter att den togs emot. När du raderar ditt konto raderas även de synpunkter som är kopplade till ditt konto och de bilder som är bifogade till dem. Om du skickade den utan att logga in är synpunkten kopplad endast till enhets-ID:t: radering av kontot omfattar den inte, så den raderas när de 12 månaderna har gått.</li>
+<li>Noahs samtal pågår för övrigt i din telefon och når inte vår server.</li>
+</ul>
+<h3>3.6. Användningslogg (anonym)</h3>
+<ul>
+<li><strong>Uppgifter:</strong> vilken skärm, vilken knapp, vilket fel, vilken version, och om det är den inbyggda appen eller en webbläsare. Med ett slumpmässigt sessions-ID som skapas när appen startar och som bara finns i minnet.</li>
+<li><strong>Ingår inte:</strong> e-postadress, enhets-ID, IP-adress, namn. Den kan inte kopplas till en person.</li>
+<li><strong>Rättslig grund:</strong> berättigat intresse (art. 6.1 f): att förstå användningen. Eftersom den inte är knuten till en person är den lagrade datamängden inte personuppgifter. På appens adresser för webbservern endast en logg över nedladdningar av bibel- och ljudpaket och av appens installationsfil (APK), med en avkortad IP-adress; vi kopplar inte ihop den med användningsloggen, och med en avkortad IP-adress vore det inte ens möjligt (se 3.9).</li>
+<li><strong>Lagringstid:</strong> 90 dagar.</li>
+<li><strong>Publicering:</strong> vi visar en sammanställning som byggts på loggen (till exempel hur många timmar människor läser bibeln i apparna) offentligt på wordlight.bible; ingen enskild post, session eller person kan ses i den.</li>
+</ul>
+<h3>3.7. Premium och köp</h3>
+<ul>
+<li><strong>Köp via Google Play:</strong> den köpsignal (token) som utfärdas av Google Play, produkten, order-ID, enhets-ID, inloggnings-e-postadressen, de upplåsta modulerna. Vår server behåller endast en hash av token. Google hanterar betalningen; vi ser inte uppgifterna om bankkortet.</li>
+<li><strong>Stöd:</strong> om du köper stöd på skärmen Stöd i appen behandlar vi samma uppgifter som vid ett köp av premium i en appbutik (en hash av den köpsignal som butiken utfärdat, produkten, order-ID), med din inloggnings-e-postadress om du är inloggad. Stöd låser inte upp något. Ändamål och rättslig grund: genomförande av köpet och förande av bokföringsunderlag, som ovan. På iPhone hanterar Apple betalningen.</li>
+<li><strong>Premiumkod (köpt på webbplatsen):</strong> koden, e-postadressen och enhets-ID; en kod kan lösas in på högst 2 (eller, beroende på produkt, så många) enheter.</li>
+<li><strong>Ändamål:</strong> att låsa upp premium och att förhindra missbruk (delning av koder).</li>
+<li><strong>Rättslig grund:</strong> fullgörande av avtal; för bokföringsunderlag den lagringsskyldighet som följer av gällande skatte- och bokföringslagstiftning (fullgörande av en rättslig förpliktelse, art. 6.1 c).</li>
+<li><strong>Lagringstid:</strong> så länge premium är giltigt, och därefter underlagsuppgifterna under den lagstadgade lagringstiden; om du raderar ditt konto fortsätter premium att fungera på de enheter som du redan har låst upp, men kan inte knytas till en ny enhet; efter radering behålls köpets underlagsuppgifter (order-ID, förteckning över upplåsta enheter) utan namn och e-postadress, under en slumpmässig markör.</li>
+<li>Uppgifterna om ett köp på webbplatsen (namn, adress, land, utträdesförklaring, faktura) finns i avsnitt 6 i webbplatsens information om behandling av personuppgifter: <a href="https://prepperpapa.hu/en/privacy.html#vasarlas" rel="noopener">https://prepperpapa.hu/en/privacy.html#vasarlas</a></li>
+</ul>
+<h3>3.8. Rekommendationsprogram och Gerah</h3>
+<ul>
+<li><strong>Uppgifter:</strong> inbjudans ID (rekommendationskod); det faktum att en rekommendationskod har lösts in och vilken dag; en hash av e-postadressen (inte själva adressen); enhets-ID; ID för din Gerah-plånbok; den belöning som erhållits (och premiumbonusen efter 14 dagars väntetid). När du installerar via en rekommendationslänk lämnar Google Play över rekommendationskoden till appen vid installationen (install referrer). Gerah-transaktioner är signerade poster som färdas bland rummens meddelanden. <strong>Belöning för daglig läsning:</strong> när du når ditt dagliga läsmål skickar appen till servern, för tillgodoräknande, dagen, de sekunder som ägnats åt att läsa eller lyssna den dagen och ditt dagliga mål, ditt Gerah-ID (den offentliga nyckelns fingeravtryck), enhets-ID och din inloggnings-e-postadress. Ett dagligt mål som uppnåtts i Wordlight tas över i telefonen av PrepperPapa-appen, som skickar det på samma sätt. Servern räknar högst en dag per kalenderdag, per konto, per enhet och per Gerah-ID, och returnerar ett signerat tillgodohavande. Servern behåller också de räknade dagarna knutna till ditt konto (veckovis deponering): dagen, dagens Gerah-belopp, det dagliga målet, läsesekunderna samt vilken enhet och vilken app som skickade rapporten; den behåller dem i högst 45 dagar. Appen håller också de signerade dagliga tillgodohavandena deponerade i din telefon och flyttar dem till din plånbok när veckomålet uppnås.</li>
+<li><strong>Belöning för läsplan (endast PrepperPapa):</strong> när du har läst eller lyssnat på en dag i en läsplan skickar appen till servern, för tillgodoräknande, planens ID och startdatum, numret på plandagen, läsdagen, dagens bibelkapitel och, per kapitel, tiden som ägnats åt att läsa eller lyssna, kapitlets antal verser och ord, antalet verser som lyssnats på och om du nådde slutet av kapitlet; samt ditt Gerah-ID, enhets-ID och din inloggnings-e-postadress. Knutet till ditt konto lagrar servern vilka dagar i vilken plan den har räknat; för de senaste 10 kalenderdagarna vilket bibelkapitel den räknade vilken dag och det belopp som tillgodoräknats per dag; de senaste signerade tillgodohavandena, högst 30; och, som skydd mot missbruk, vilken enhet och vilken Gerah-plånbok planen tillhör. <strong>Dessa uppgifter kan avslöja din religiösa övertygelse (GDPR art. 9).</strong> De uppstår bara om du följer en läsplan och har en Gerah-plånbok; appen begär då tillgodohavandet av sig själv. Rättslig grund: ditt uttryckliga samtycke (GDPR art. 9.2 a), som du lämnar med en separat ruta innan appen första gången begär tillgodohavandet; utan det fungerar planen likadant, bara ingen Gerah tillgodoräknas, och du kan när som helst återkalla samtycket i Inställningar. Hur länge: så länge ditt konto finns; de raderas när kontot raderas (i säkerhetskopior i högst cirka 12 veckor).</li>
+<li><strong>Vad den som rekommenderar ser:</strong> den som rekommenderar ser inte den inbjudnas namn, e-postadress eller ID, bara att ett tillgodohavande har skett och vilken dag.</li>
+<li><strong>Ändamål:</strong> att tillgodoräkna belöningen och utesluta missbruk (rekommendation av sig själv, flera anspråk); efter att kontot har raderats tjänar det bevarade fingeravtrycket till att du, om du registrerar dig på nytt med samma e-postadress, en gång får tillbaka rekommendationsbelöningarna från ditt tidigare konto, och till att rekommendationsbelöningen och startsaldot inte beviljas en andra gång.</li>
+<li><strong>Rättslig grund:</strong> fullgörande av avtal (genom att du går med i programmet); berättigat intresse mot missbruk.</li>
+<li><strong>Lagringstid:</strong> under programmets varaktighet, därefter endast under den tid som lagen kräver; efter att kontot har raderats behålls e-postadressens nyckelade fingeravtryck, datumet för inlösen och datumet för tillgodoräknande av startsaldot i högst 24 månader (enhets-ID och plånboks-ID behålls inte); den rekommendationskod som det raderade kontot löste in och dess belöningsflaggor finns kvar i din rekommenderares register utan namn, eftersom rekommenderarens gräns för antal och belöningar bygger på dem; de signerade posterna om belöningarna finns kvar bland rummens meddelanden tills meddelandet eller rummet raderas.</li>
+<li><strong>Uppgifter om det dagliga tillgodohavandet:</strong> knutet till kontot, den senaste räknade dagen och antalet räknade dagar, enhets-ID och Gerah-ID samt det signerade tillgodohavandet finns kvar på servern så länge ditt konto finns; när kontot raderas raderas dessa (i säkerhetskopior i högst cirka 12 veckor). Gerah lagras endast av PrepperPapa-appens plånbok; för ett dagligt mål som uppnåtts i Wordlight går Gerah till PrepperPapa-plånboken om PrepperPapa är installerat på samma telefon. Utöver detta når läsuppgifter från Wordlight servern endast om du slår på synkronisering av lästid (3.13), den anonyma dagliga statistiken (3.17) eller synkronisering av bibeldata (3.18).</li>
+<li>Gerah är inte pengar och kan inte växlas mot forint. Namnet ”Gerah-brytning” är bara ett lekfullt namn: du får Gerah för att du läser, vi framställer den inte genom datorarbete.</li>
+</ul>
+<h3>3.9. Serverlogg</h3>
+<ul>
+<li>På appens adresser (app.prepperpapa.hu och app.wordlight.hu) för webbservern en åtkomstlogg endast över nedladdningar av bibel- och ljudpaket och av appens installationsfil (APK), med en avkortad IP-adress (se slutet av detta avsnitt); över inga andra förfrågningar. Tjänstens körningslogg (händelser, fel, leverans av aviseringar) hamnar i serverns systemlogg, för säkerhet och felsökning; enligt mätning loggar de tjänster som finns där (rum, köp, rekommendation, inloggning) inte klienternas IP-adresser. Rättslig grund: berättigat intresse (art. 6.1 f). Lagringstid: vi sparar den i högst 30 dagar. När en inloggningskod skickas loggar inloggningsporten även e-postadressen; även den sparar vi i högst 30 dagar. <strong>Undantag:</strong> när någon loggar in med App Store-granskningskontot loggar porten e-postadressen, IP-adressen och webbläsarens identifierare (User-Agent), och skickar ett meddelande om det till driftansvarig.</li>
+<li><strong>Uppdateringskontroll samt lås- och installationslogg (i testversionens APK, i PrepperPapa och i Wordlight på samma sätt; i butiksversionen finns ingen självuppdatering):</strong> vid uppdateringskontrollen frågar appen vår server. Om testversionen är låst, eller installationen misslyckas, skickar appen en anonym loggpost på högst 160 tecken: appens egen och den krävda versionen, Android- och WebView-versionerna, enhetens tillverkare och modell, vid ett installationsfel systemets statuskoder, tiden som förflutit sedan dess och systemets felmeddelande. Den innehåller ingen e-postadress, inget namn och inget enhets-ID; vi lagrar inte IP-adressen (bara i minnet, för att begränsa förfrågningar). Rättslig grund: berättigat intresse (art. 6.1 f), felsökning. Lagringstid: 90 dagar.</li>
+<li><strong>Räkning av nedladdningar av bibel- och ljudpaket och av appen:</strong> när appen eller webbläsaren laddar ned en bibelöversättning, ljud eller en förteckning över ljudpaket, eller appens installationsfil (APK), från vår server för webbservern en kort logg över det: tidpunkten, den adress från vilken du laddade ned (PrepperPapa eller Wordlight), det nedladdade paketet, svarets status och storlek, plattformen (Android, iPhone, iPad, Windows, Mac eller annan: det är allt som sparas av webbläsarens identifierare) och din avkortade IP-adress (för IPv4 endast de två första talen, för IPv6 de första 32 bitarna). Avkortningen sker vid skrivningen; den fullständiga IP-adressen lagras inte. Vi loggar inget konto, ingen e-postadress, inget enhets-ID och inga andra uppgifter i förfrågan. Ändamål: att se vilka översättningar och vilket ljud som laddas ned, och hur många gånger appen laddas ned (nedladdningsstatistik). Ur loggen tas dagligen endast aggregerade tal fram (dag, app, plattform, paket, antal och storlek på nedladdningar, uppskattat antal enheter); dessa är anonyma. Rättslig grund: berättigat intresse (art. 6.1 f). Lagringstid: loggen sparas i högst 7 dagar; de aggregerade talen sparas.</li>
+</ul>
+<h3>3.10. Vad som stannar i din telefon</h3>
+<p>Förråd, anteckningar, kartpunkter och offlinekartan, inställningar, Nödkortet, Tokenplånboken och dokumentplånboken (krypterade med en nyckel som härleds ur PIN-koden), Noahs samtal och den nedladdade AI-modellen finns i din telefon. Våra servrar kommer inte åt dem om du inte skickar dem. Om du förlorar din telefon kan vi inte återställa PIN-koden eller återställningskoden.</p>
+<h3>3.11. Nyhetsbrev (bara om du ber om det)</h3>
+<ul>
+<li><strong>Uppgifter:</strong> e-postadressen för ditt inloggade konto; samtyckestexten så som du såg den i appen (med dess språk); från vilken app begäran kom (PrepperPapa eller Wordlight); tidpunkten för prenumerationen och ett kort fingeravtryck av din IP-adress vid den tidpunkten (SHA-256, 16 hexadecimala siffror, för att bevisa samtycket; inte själva IP-adressen, men vi använder inget salt, så vi betraktar det som personuppgifter); det faktum och den tidpunkt då prenumerationen bekräftades och samma slags IP-fingeravtryck. En obekräftad prenumerationsbegäran raderas efter 7 dagar. Det utskickssystem som används för nyhetsbrevet registrerar om du öppnade e-postmeddelandet och vilka av dess länkar du klickade på (tid, IP-adress).</li>
+<li><strong>Ändamål:</strong> om du prenumererar i PrepperPapa, att skicka nyheter, tips och erbjudanden om PrepperPapa, högst några gånger i månaden; om du prenumererar i Wordlight, att skicka Wordlights månatliga nyhetsbrev: en sammanfattning av månadens böneämnen som markerats som besvarade (utan namn, ordagrann text eller några uppgifter som identifierar avsändaren) och den månatliga statistiken (skickade begäranden, böner, länder och språk), en gång i månaden. De två nyhetsbreven är separata listor som förs på vår egen server (Brevo levererar bara e-postmeddelandena), vart och ett kräver ett eget samtycke, och att avsluta prenumerationen på det ena påverkar inte det andra. Spårning av öppningar och klick (nedan) gäller för båda nyhetsbreven.</li>
+<li><strong>Rättslig grund:</strong> ditt samtycke (GDPR art. 6.1 a). Rutan är <strong>aldrig förkryssad</strong>; prenumerationen träder i kraft med dubbel bekräftelse (vi skickar ett bekräftelsemeddelande, och du är prenumerant först efter knappen i meddelandet). Bekräftelsemeddelandet har samma spårning av öppningar och klick. Kontots e-postadress är inte i sig ett samtycke.</li>
+<li><strong>Spårning av öppningar och klick:</strong> nyhetsbrevet innehåller osynliga bilder; när de laddas registrerar utskickstjänsten öppningen (tid, IP-adress). Länkarna i e-postmeddelandet passerar utskickstjänstens omdirigering, som registrerar vilken du klickade på (tid, IP-adress). Detta kan inte stängas av inifrån e-postmeddelandet; om du inte vill det, prenumerera inte, eller avsluta prenumerationen.</li>
+<li><strong>Återkallelse:</strong> när som helst, genom att stänga av rutan i appen, med avprenumerationslänken längst ned i varje e-postmeddelande, eller på <a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a>. Vi raderar då din adress från det nyhetsbrevets lista.</li>
+<li><strong>Lagringstid:</strong> till återkallelse. Om du raderar ditt konto avslutas också dina prenumerationer på båda nyhetsbreven: både en bekräftad och en väntande prenumeration raderas, utan ett bekräftelsemeddelande.</li>
+<li><strong>Personuppgiftsbiträde:</strong> Brevo (Brevo, société par actions simplifiée, Paris company registration number: 498 019 298, seat: 9-17, rue Salneuve, 75017 Paris, France). Det kan också överföra uppgifterna utanför EES; skyddsåtgärderna anges i Brevos personuppgiftsbiträdesavtal.</li>
+</ul>
+<h3>3.12. Wordlight: vad som skiljer sig</h3>
+<ul>
+<li>Wordlight är PrepperPapas bibelläsare, en separat app. Bibelns text finns i din telefon; inget konto behövs för att läsa, och den text du läser går inte till servern.</li>
+<li>De uppgifter som når servern är desamma som i PrepperPapa, men bara om du använder funktionen: inloggning (3.1), inlösen av en bibelpremiumkod (3.7), nyhetsbrev (3.11), synpunkter (3.5), synkronisering av lästid (3.13), säkerhetskopiering till ditt konto (3.14), böneämne (3.15), bön (3.16), anonym daglig statistik (3.17), synkronisering av bibeldata (3.18), nedladdning av en bibelöversättning eller ljud (3.9), gemensam fasta (3.19) och gemensam bönevaka (3.20). Den anonyma användningsloggen (3.6) körs även i Wordlight.</li>
+<li>Testversionens uppdateringslogg beskrivs i avsnitt 3.9; den gäller även Wordlight.</li>
+<li>I Wordlight finns ingen Gerah-plånbok: Gerah finns i PrepperPapa-appen (3.8). För ett dagligt mål som uppnåtts i Wordlight går Gerah till PrepperPapa-plånboken om PrepperPapa är installerat på samma telefon. Utöver detta når läsuppgifter från Wordlight servern endast om du slår på synkronisering av lästid (3.13), den anonyma dagliga statistiken (3.17) eller synkronisering av bibeldata (3.18).</li>
+</ul>
+<h3>3.13. Synkronisering av läs- och bönetid (bara om du slår på den)</h3>
+<ul>
+<li><strong>Uppgifter:</strong> för varje dag, de sekunder som ägnats åt att läsa bibeln och be (för högst de senaste 400 dagarna), med ett ID per app och per enhet. Det knyts till ditt konto med en hash som härleds ur din e-postadress; själva adressen skrivs inte i filen. Servern lagrar dessa tal i läsbar form, inte end-to-end-krypterade. Dessa uppgifter kan tyda på din religiösa övertygelse (GDPR art. 9).</li>
+<li><strong>Ändamål:</strong> så att den tid du ägnar i PrepperPapa och i Wordlight, och på dina olika enheter, summeras.</li>
+<li><strong>Rättslig grund:</strong> ditt uttryckliga samtycke (GDPR art. 9.2 a). Reglaget finns i bibelinställningarna, det är avstängt som standard, och enbart inloggning startar det inte.</li>
+<li><strong>Återkallelse:</strong> om du stänger av det upphör synkroniseringen och appen erbjuder dig att radera uppgifterna på servern.</li>
+<li><strong>Lagringstid:</strong> så länge synkroniseringen är påslagen och ditt konto finns. Det raderas när kontot raderas; i säkerhetskopior finns det kvar i högst cirka 12 veckor.</li>
+</ul>
+<h3>3.14. Säkerhetskopiering till ditt konto (bara om du slår på den)</h3>
+<ul>
+<li><strong>Uppgifter:</strong> appens fullständiga säkerhetskopia (anteckningar, markeringar, inställningar, nycklarna till dina rum och övriga uppgifter som lagras i din telefon). Din telefon krypterar den med din egen säkerhetskopienyckel (PBKDF2-SHA256, AES-GCM 256) innan den skickas. Servern lagrar bara den krypterade filen, dess storlek, appversionen och tidpunkten för säkerhetskopian, under en hash som härleds ur din e-postadress. Vi känner inte till din säkerhetskopienyckel, vi kan inte läsa säkerhetskopian, och utan nyckeln kan vi inte heller återställa den. För varje app sparas den senaste och den föregående säkerhetskopian, högst 5 MB.</li>
+<li><strong>Ändamål:</strong> att flytta dina uppgifter till en ny telefon.</li>
+<li><strong>Rättslig grund:</strong> ditt uttryckliga samtycke (GDPR art. 6.1 a). Eftersom säkerhetskopian även kan innehålla hälsouppgifter (Nödkort) eller uppgifter som tyder på religiös övertygelse, även GDPR art. 9.2 a. Kryssrutan är avstängd som standard.</li>
+<li><strong>Återkallelse:</strong> när du stänger av den erbjuder appen att radera säkerhetskopian på servern.</li>
+<li><strong>Lagringstid:</strong> tills du raderar den, eller tills ditt konto raderas. I säkerhetskopior finns den kvar i högst cirka 12 veckor.</li>
+<li><strong>Telefonens egen säkerhetskopia:</strong> om telefonens säkerhetskopiering (Google-konto eller iCloud) är påslagen, eller om du flyttar dina uppgifter till en ny telefon, kan telefonen också föra över de appuppgifter som lagras på telefonen, inklusive uppgifter som appens egen säkerhetskopia utelämnar (till exempel plånboken och uppgifterna i ”Om mig” i Fråga). Den här säkerhetskopian görs av telefonen och säkerhetskopieringsleverantören, inte av oss, och vi har ingen åtkomst till dess innehåll. Om du inte vill det, stäng av säkerhetskopieringen i telefonens inställningar.</li>
+</ul>
+<h3>3.15. Böneämnen (bara om du lämnar in ett)</h3>
+<ul>
+<li><strong>Vad som händer med ditt böneämne:</strong> ett böneämne som du lämnar in är offentligt. Varje användare av bibeln i PrepperPapa och av Wordlight kan läsa den i listan, på kartan och i den guidade bönen, och den visas också på webbplatsen wordlight.bible. Läsarens telefon översätter automatiskt begäran till läsarens språk; det är maskinöversättning, gjord i telefonen, den kan vara felaktig, och originaltexten är ett tryck bort.</li>
+<li><strong>Uppgifter:</strong> begärans text, språk och kategori; det smeknamn under vilket den visas (du kan ändra det för varje begäran; om du lämnar det tomt, ”Anonym”; om du redan har ett profilnamn i PrepperPapa erbjuder vi det); platsen på nivån land och län, region eller provins (din telefon avrundar din position, fortfarande på enheten, till mitten av ett område på cirka 50 km och skickar bara det; utifrån det avgör vi landet och regionen; om du inte ger tillstånd till position väljer du dem själv); tidpunkten för inlämning och för förnyelse, tillståndet (aktiv, besvarad, avslutad, raderad, hållen för moderering), tacktexten om du skriver en, de anmälningar som har kommit in om begäran; och ditt konto, i form av en nyckelad hash som härleds ur din inloggnings-e-postadress, så att du kan hantera begäran. Din e-postadress visas inte. Vi använder din IP-adress endast i serverns minne, för att begränsa antalet inlämningar; vi lagrar den inte, och den glöms senast efter 24 timmar.</li>
+<li><strong>Känsliga uppgifter:</strong> ett böneämne kan avslöja din religiösa övertygelse och handlar ofta om hälsa (GDPR art. 9). Därför ber vi om ditt uttryckliga samtycke till publiceringen med en separat kryssruta. Skriv inga identifierbara uppgifter om andra (fullständigt namn, adress, telefonnummer, e-postadress, bankkontonummer): om begäran gäller en annan person, skriv den så att ingen kan säga vem personen är.</li>
+<li><strong>Moderering:</strong> begäran visas direkt. Ett automatiskt, regelbaserat filter håller tillbaka, tills en person har granskat den, en begäran som innehåller stötande text, ett telefonnummer, en e-postadress, ett användarnamn i en meddelandetjänst, en webbadress, ett fullständigt namn, ett bankkontonummer, en begäran om pengar eller gåvor, text som ser ut som programkod, eller text som tyder på risk för självskada, även när den är skriven på ett förklätt sätt; en begäran som nästan ord för ord upprepar en som lämnats in under de senaste 7 dagarna; varje ny begäran medan ett ovanligt stort antal kommer in under en timme; och en begäran som anmälts av minst tre personer. Det slutliga beslutet fattas av en person; om vi håller tillbaka eller tar bort begäran ser du skälet i appen, om du ber om det. Vem som helst kan anmäla begäran och blockera avsändaren i sin egen vy.</li>
+<li><strong>Ändamål:</strong> att publicera böneämnet och att be tillsammans. <strong>Rättslig grund:</strong> ditt uttryckliga samtycke (GDPR art. 6.1 a och art. 9.2 a); filtrering och hantering av anmälningar är ett berättigat intresse (art. 6.1 f); att agera mot olagligt innehåll är en rättslig förpliktelse (artikel 16 i förordning (EU) 2022/2065).</li>
+<li><strong>Lagringstid:</strong> en aktiv begäran ligger kvar i 30 dagar, och du kan förnya den. En avslutad eller utgången begäran raderas efter 30 dagar. En begäran som hållits för moderering eller inte godtagits raderas 30 dagar efter den senaste av följande: inlämning, förnyelse, markering som besvarad, avslutande eller det senaste modereringsbeslutet. Anmälningar sparas i 12 månader från modereringsbeslutet (se avsnitt 9); en anmälan utan beslut raderas tillsammans med begäran. I säkerhetskopior i cirka 12 veckor.</li>
+<li><strong>Återkallelse:</strong> du kan när som helst radera din begäran i appen; detta återkallar ditt samtycke. Publiceringen före återkallelsen förblir laglig, och det som andra då har läst eller lagt till i sin egen bönelista kan vi inte ta tillbaka från deras telefoner.</li>
+<li><strong>Andras begäranden i din egen bönelista:</strong> om du lägger till en begäran i din egen bönelista lagras den i din telefon. Den går till servern endast end-to-end-krypterad, om du slår på synkroniseringen av din egen bönelista (3.18).</li>
+</ul>
+<h3>3.16. Att be för en begäran eller för ett ämne i den guidade bönen</h3>
+<ul>
+<li>När du ber för en begäran eller för ett ämne i den guidade bönen (till exempel en världshändelse) lagrar servern bara detta: för vilket ämne, vilken dag, från vilket område på cirka 50 km och hur många. <strong>Vi lagrar inte vem som bad:</strong> inget namn, inget konto, ingen e-postadress, inget enhets-ID. Bara din telefon vet vad du bad för; det är också det som förhindrar att samma bön räknas två gånger, och det som visar dig tackvarvet när begäran har besvarats.</li>
+<li><strong>Vem som ser vad:</strong> alla kan se talen och kartan (områdets mittpunkt, aldrig en exakt plats) i listan, i statistiken och på kartan; den som lämnade in begäran ser dem på sin egen begäran. Ingen ser namn, smeknamn eller profilnamn på dem som bad. Om bara en person bad från ett område kan den som känner personen sluta sig till vem det var.</li>
+<li>Utifrån dessa tal kan vi inte identifiera någon, så vi ber inte om ett separat samtycke, och radering av ditt konto påverkar dem inte. <strong>Rättslig grund:</strong> berättigat intresse (GDPR art. 6.1 f): statistiken över att be tillsammans. <strong>Lagringstid:</strong> som en del av statistiken, utan tidsgräns.</li>
+</ul>
+<h3>3.17. Anonym daglig läs- och bönestatistik (bara om du slår på den)</h3>
+<ul>
+<li><strong>Vad appen skickar.</strong> Om du slår på reglaget ”Anonym statistik” i bibelinställningarna skickar appen efter en avslutad dag en enda uppsättning tal: hur många minuter du läste bibeln och hur många minuter du bad den dagen, avrundat nedåt till ett intervall (0, 1, 2, 5, 10, 15, 20, 30, 45, 60, 90, 120 minuter eller mer); i vilken app (PrepperPapa eller Wordlight); och ett slumptal som gjorts bara för den dagen, med vilket servern filtrerar bort en upprepad sändning av samma post. Om du inte läste eller bad den dagen skickar appen ingenting. Dagar innan du slog på reglaget skickas inte.</li>
+<li><strong>Vad som inte ingår.</strong> Konto, e-postadress, namn, enhets-ID, en cookie som länkar till ditt konto. Servern lagrar inte din IP-adress: den använder den bara i minnet, för att filtrera bort för många förfrågningar, i form av en hash gjord med en nyckel som byts varje timme, och skriver den aldrig någonstans.</li>
+<li><strong>Vad servern lagrar.</strong> Den behåller inte den uppsättning tal som den tar emot utan lägger direkt till den i dagens summa (per dag och per app: hur många som läste, hur många som bad, hur många minuter totalt). Hashen (SHA-256) av det dagliga slumptalet raderas efter 4 dagar. Ingen enskild post blir kvar, och summan kan inte kopplas till dig eller till dina andra dagar.</li>
+<li><strong>Ändamål.</strong> Att på Wordlights webbplats och i apparna publicera hur många som läste bibeln och hur många som bad en dag, och hur många minuter i genomsnitt. En dag publiceras först när inga fler poster kan komma in för den (4 dagar efter dagen). Vi publicerar aldrig en siffra för en grupp på färre än tio personer, och vi delar upp siffrorna så att en dold liten grupp inte heller kan räknas ut ur de publicerade talen.</li>
+<li><strong>Rättslig grund.</strong> Ditt uttryckliga samtycke: GDPR art. 6.1 a och art. 9.2 a, eftersom uppgifterna vid sändningstillfället kan peka på din religiösa utövning; och, för läsningen av de minuter som lagras på din enhet, 155 § (4) i den ungerska lagen C av 2003 om elektronisk kommunikation. Reglaget är avstängt som standard.</li>
+<li><strong>Återkallelse.</strong> Genom att stänga av reglaget, på samma plats där du slog på det; därefter skickar appen ingenting mer. Återkallelsen påverkar inte lagligheten av tidigare sändningar. De dagar som redan skickats finns bara i den anonyma summan, från vilken dina uppgifter inte kan separeras, så vi kan inte radera dem separat (GDPR art. 11).</li>
+<li><strong>Hur länge.</strong> Vi sparar den dagliga summan i 400 dagar och hashen av det dagliga slumptalet i 4 dagar.</li>
+<li><strong>Utlämnande.</strong> Till ingen. De publicerade siffrorna är summor, inte personuppgifter.</li>
+</ul>
+<h3>3.18. Synkronisering av bibeldata mellan dina enheter (bara om du slår på den)</h3>
+<ul>
+<li><strong>Uppgifter:</strong> om du slår på den synkroniserar din telefon dina personliga bibeldata via ditt konto med dina andra enheter, även mellan PrepperPapa och Wordlight. Det omfattar anteckningar, bokmärken och markeringar, inlärda verser och dina framsteg, verskort, läsplaner och de kapitel som markerats som lästa, spel, sökhistorik, inställningar för bibelläsning, bönemål och dina framsteg, samt tillståndet i den guidade bönen. Innan något skickas krypterar din telefon det med en nyckel som den härleder i telefonen ur din egen lösenfras (end-to-end-kryptering). För varje post lagrar servern bara den krypterade datan, en krypterad hash av postens ID och tidpunkten för ändringen, under en hash som härleds ur din e-postadress. För en raderad post lagrar den en raderingsmarkör med tidpunkten för raderingen, så att även dina andra enheter raderar den. <strong>Att lägga till en ny enhet med en QR-kod:</strong> du kan också överföra nyckeln till den nya enheten från en enhet som redan är kopplad, med en QR-kod, utan att skriva din lösenfras. För detta krypterar den kopplade enheten nyckeln med en engångshemlighet som bara finns i QR-koden och laddar upp den till servern i högst 10 minuter; vi raderar den när den nya enheten laddar ned den, eller när den har löpt ut. Inte heller på detta sätt känner vi till nyckeln.</li>
+<li><strong>Vad vi ser och vad vi inte ser:</strong> dina uppgifter lagras krypterade, och bara du kan öppna dem, med din lösenfras. Vi känner inte till din lösenfras eller nyckeln, och vi kan inte läsa innehållet. Vi kan se hur många poster du har, hur stora de är och när de ändrades. Om du glömmer din lösenfras kan uppgifterna på servern inte öppnas och vi kan inte heller återställa dem; kopian i dina telefoner finns kvar.</li>
+<li><strong>Om du inte slår på den:</strong> dessa uppgifter finns bara på den enhet där du skapade dem, och de visas inte på en annan telefon även om du loggar in med samma konto.</li>
+<li><strong>Vad som inte ingår:</strong> nedladdade översättningar och röster, layouten och de övriga inställningar som bara gäller den telefonen. Läs- och bönetid har en egen synkronisering (3.13).</li>
+<li><strong>Din egen bönelista:</strong> din egen bönelista, inklusive de andras begäranden som du har lagt till, kommer med i synkroniseringen med ett separat reglage. Även det reglaget är avstängt som standard, och bönelistan skickas på samma sätt, krypterad.</li>
+<li><strong>Ändamål:</strong> så att dina bibeldata är desamma på alla dina enheter och i båda apparna.</li>
+<li><strong>Rättslig grund:</strong> ditt uttryckliga samtycke (GDPR art. 6.1 a). Eftersom uppgifterna kan tyda på religiös övertygelse, även GDPR art. 9.2 a. Reglaget finns i bibelinställningarna, det är avstängt som standard, och enbart inloggning startar det inte.</li>
+<li><strong>Återkallelse:</strong> om du stänger av det upphör synkroniseringen och vi raderar dina krypterade uppgifter på servern. Uppgifterna i dina telefoner finns kvar.</li>
+<li><strong>Lagringstid:</strong> så länge synkroniseringen är påslagen och ditt konto finns. Vi sparar raderingsmarkörerna i högst 400 dagar. Allt raderas när kontot raderas; i säkerhetskopior finns det kvar i högst cirka 12 veckor, även där krypterat.</li>
+</ul>
+<h3>3.19. Fastedagbok och gemensam fasta (Wordlight och PrepperPapas bibel)</h3>
+<ul>
+<li><strong>Dagboken:</strong> dina fastor, dina anteckningar, ditt humör, din kropps signaler och allt du skriver i fastedagboken lagras bara i din telefon. De går inte till servern, och appen sparar dem inte heller till ditt konto. Om du raderar appen eller dess data raderas även dagboken.</li>
+<li>Om telefonens egen säkerhetskopiering (Google-konto eller iCloud) är påslagen följer dagboken också med i den. Den säkerhetskopian förvaras av ditt Google- eller Apple-konto; vi ser den inte och har ingen åtkomst till den. Du kan radera den ur säkerhetskopian i telefonens inställningar.</li>
+<li><strong>Att utlysa en gemensam fasta (bara om du utlyser en):</strong> utlysningen är offentlig, precis som ett böneämne (3.15): alla som använder Wordlight eller PrepperPapas bibel kan se den, i maskinöversättning. <strong>Uppgifter:</strong> fastans slag, start och längd, texten med föresatsen, smeknamnet (om du lämnar det tomt, ”Anonym”), landet och länet eller provinsen (din telefon avrundar din position, fortfarande på enheten, till mitten av ett område på cirka 50 km), utlysningens tidpunkt och tillstånd, de anmälningar som kommit in om den, och ditt konto, i form av en nyckelad hash som härleds ur din inloggnings-e-postadress, så att du kan hantera utlysningen. Ingenting ur din dagbok ingår.</li>
+<li><strong>Känsliga uppgifter:</strong> utlysningen kan avslöja din religiösa övertygelse, och föresatsen kan också handla om din hälsa (GDPR art. 9). Därför ber vi om ditt uttryckliga samtycke med en separat kryssruta. <strong>Moderering:</strong> densamma som för böneämnen (3.15).</li>
+<li><strong>Bevis på samtycke:</strong> när du kryssar i rutan lagrar vi att du har samtyckt: din kontohash (nyckelad), versionen av samtyckestexten och tidpunkten (GDPR art. 7.1). Vi raderar detta när du raderar ditt konto.</li>
+<li><strong>Att gå med:</strong> när du går med lagrar servern bara detta: vilken fasta, vilken dag, från vilket område på cirka 50 km och hur många. Vi lagrar inte vem som gick med: inget namn, inget konto, ingen e-postadress, inget enhets-ID, ingen IP-adress. Bara din telefon vet att du gick med. Alla kan se antalet och länderna; om bara en person gick med från ett område kan den som känner personen sluta sig till vem det kan ha varit.</li>
+<li><strong>Ändamål:</strong> att utlysa en gemensam fasta och att fasta tillsammans. <strong>Rättslig grund:</strong> för utlysningen ditt uttryckliga samtycke (art. 6.1 a och art. 9.2 a); filtrering och hantering av anmälningar är ett berättigat intresse (art. 6.1 f); talen över dem som gått med är ett berättigat intresse (art. 6.1 f), eftersom vi inte identifierar någon utifrån dem.</li>
+<li><strong>Lagringstid:</strong> vi raderar utlysningen 30 dagar efter fastans slut, och även när du raderar ditt konto. Vi sparar anmälningar i 12 månader från modereringsbeslutet. Talen över dem som gått med finns kvar som en del av statistiken, utan tidsgräns. I säkerhetskopior i cirka 12 veckor.</li>
+<li><strong>Återkallelse:</strong> du kan när som helst radera utlysningen i appen; detta återkallar ditt samtycke. Publiceringen före återkallelsen förblir laglig.</li>
+</ul>
+<h3>3.20. Gemensam bönevaka (Wordlight och PrepperPapas bibel)</h3>
+<ul>
+<li><strong>Att utlysa (bara om du utlyser en):</strong> en gemensam bönevaka är ett böneämne för vilket du anger en start och en längd; texten i ditt böneämne är bönevakans föresats. Utlysningen är offentlig, precis som ett böneämne (3.15): alla som använder Wordlight eller PrepperPapas bibel kan se den, i maskinöversättning. <strong>Uppgifter:</strong> böneämnets uppgifter (3.15), samt bönevakans start och slut.</li>
+<li><strong>Känsliga uppgifter och samtycke:</strong> utlysningen kan avslöja din religiösa övertygelse (GDPR art. 9). Publicering kräver ditt uttryckliga samtycke för böneämnen (3.15), eftersom bönevakan är en del av ditt böneämne: utöver böneämnet publicerar vi bara dess tid. <strong>Moderering:</strong> densamma som för böneämnen (3.15).</li>
+<li><strong>Att ta timmar (Bönekedja):</strong> när du tar en timme lagrar servern bara detta: i vilken bönevaka, vilken timme, och ett fingeravtryck av en slumpmässig token. Token görs av din telefon för just den här bönevakan, och bara din telefon behåller den; vi härleder den inte ur ditt konto eller din enhet. Fingeravtrycket behövs för att du ska kunna lämna ifrån dig din egen timme, och för att ett upprepat tryck inte ska räknas två gånger. Inom samma bönevaka länkar det ihop de timmar du har tagit, men det talar inte om vem du är: vi lagrar tillsammans med det inget namn, inget konto, ingen e-postadress, inget enhets-ID, ingen IP-adress och ingen position. Om du raderar appen eller dess data går token förlorad: du kan då inte längre lämna ifrån dig den timme du tog, och den finns kvar i talen till bönevakans slut.</li>
+<li><strong>Bönevaka vid ett enda tillfälle (Gå med):</strong> om du går med i en bönevaka som utlysts för ett enda tillfälle lagrar servern likaså bara vilken bönevaka du gick med i och ett fingeravtryck av en slumpmässig token som gjorts av din telefon. Alla ser bara antalet deltagare; ingen ser vem som gick med, inte ens den som utlyste bönevakan. Du kan när som helst dra dig ur.</li>
+<li><strong>Vem som ser vad:</strong> alla kan se antalet åtaganden för varje timme, hur många timmar som redan har tagits och hur många personer som har tagit en timme. Ingen ser vem som tog en, inte ens den som utlyste bönevakan.</li>
+<li>Om du har tagit en timme i en gemensam bönevaka, eller om du utlyste den, frågar din telefon servern en gång i timmen tills bönevakan slutar, utan någon identifierare, efter antalet personer i varje timme, så att den kan tala om för dig om en kommande timme är tom.</li>
+<li><strong>Skydd mot överbelastning:</strong> när du tar eller lämnar ifrån dig en timme räknar vi din nätverksadress bara i serverns minne, så att timmar inte kan tas i bulk från en och samma adress. Vi skriver inte ned den, och den går förlorad när servern startas om.</li>
+<li><strong>I fastedagboken:</strong> den bönevaka du utlyste och de timmar du har tagit läggs också till i din fastedagbok, som lagras bara i din telefon (3.19).</li>
+<li><strong>Ändamål:</strong> att utlysa en gemensam bönevaka och ta dess timmar. <strong>Rättslig grund:</strong> för utlysningen ditt uttryckliga samtycke (art. 6.1 a och art. 9.2 a), detsamma som för böneämnen; filtrering och hantering av anmälningar är ett berättigat intresse (art. 6.1 f); åtagandena och skyddet mot överbelastning är ett berättigat intresse (art. 6.1 f): vi kan inte identifiera någon utifrån fingeravtrycket, så vi ber inte om ett separat samtycke för detta.</li>
+<li><strong>Lagringstid:</strong> vi raderar utlysningen och alla åtaganden som hör till den 30 dagar efter bönevakans slut; även när utlysningen raderas, och när du raderar ditt konto. Vi sparar anmälningar i 12 månader från modereringsbeslutet. I säkerhetskopior i cirka 12 veckor.</li>
+<li><strong>Återkallelse:</strong> du kan när som helst radera utlysningen i appen; detta återkallar ditt samtycke. Publiceringen före återkallelsen förblir laglig. Du kan lämna ifrån dig en timme du har tagit tills den har passerat.</li>
+</ul>
+<p>I slutet av varje gemensam bönevaka och gemensam fasta sparar vi en anonym sammanfattningsrad: dess slag, dess planerade längd, antalet timmar som täckts, den längsta oavbrutna sträckan, antalet deltagare samt året och månaden då den började. Vi lagrar inget namn, smeknamn, föresats, position, identifierare eller nätverksadress i den.</p>
+<h3>3.21. Nedladdning av e-boken ”Var förberedd, inte rädd!” (prepperpapa.hu/book/)</h3>
+<p><strong>Vi skickar boken som en gåva i samband med en prenumeration på det månatliga PrepperPapa-nyhetsbrevet.</strong> Utan prenumerationen kan vi inte skicka boken.</p>
+<p><strong>a) Utskick av boken</strong></p>
+<ul>
+<li><strong>Uppgifter:</strong> din e-postadress; tidpunkten för begäran och för bekräftelsen; ett nyckelat fingeravtryck gjort av den IP-adress du använde vid begäran och vid bekräftelsen (HMAC-SHA-256, nyckeln finns bara på servern; inte själva IP-adressen, men vi betraktar det som personuppgifter); nedladdningslänken och antalet nedladdningar.</li>
+<li><strong>Ändamål:</strong> att skicka dig den bok du bad om: vi skickar ett enda e-postmeddelande; dess länk öppnar en sida där knappen ”Ladda ned boken” både bekräftar begäran och laddar ned boken. Länken i e-postmeddelandet är giltig i 7 dagar; sedan knappen har tryckts förblir nedladdningslänken giltig i ytterligare 7 dagar, för högst 5 nedladdningar. Detta är det enda sättet att ladda ned.</li>
+<li><strong>Rättslig grund:</strong> att uppfylla din begäran (GDPR art. 6.1 b). Om du inte uppger adressen kan vi inte skicka boken.</li>
+<li><strong>Hur länge:</strong> en obekräftad begäran raderas efter <strong>7 dagar</strong> (länken i e-postmeddelandet är giltig till dess); i så fall träder inte heller nyhetsbrevsprenumerationen i kraft. Uppgifterna i en bekräftad begäran (inklusive fingeravtrycket) raderas <strong>30 dagar</strong> efter den senaste bekräftelsen; därefter finns din e-postadress kvar bara i nyhetsbrevslistan, enligt beskrivningen i b). Nedladdningen registreras också i webbserverns vanliga logg (se 3.9).</li>
+<li><strong>Skydd mot missbruk:</strong> vi skickar högst 3 e-postmeddelanden till en adress inom 24 timmar (den räknaren lagras tillsammans med begäran, i högst 7 dagar), och vi tar emot högst 10 begäranden per timme från en IP-adress, så att ingen kan få e-postmeddelanden skickade i bulk till någon annans adress. För gränsen per IP-adress behåller vi IP-adressen bara i serverns minne, skriver den aldrig till disk och kasserar den efter en timme (berättigat intresse, GDPR art. 6.1 f: skydd av tjänsten och andras brevlådor).</li>
+</ul>
+<p><strong>b) Nyhetsbrevsprenumeration (villkoret för nedladdningen)</strong></p>
+<ul>
+<li><strong>Prenumerationen är villkoret för boken.</strong> Rutan är inte förkryssad; om du inte kryssar i den godtar vi inte begäran och skickar inte boken. Det finns ingen annan nackdel: resten av webbplatsen förblir tillgänglig på samma sätt.</li>
+<li><strong>Uppgifter:</strong> din e-postadress; samtyckestexten så som du såg den (dess version och språk); tidpunkten för prenumerationen (för att bevisa samtycket). Vi lagrar ingen IP-adress för detta.</li>
+<li><strong>Ändamål:</strong> att skicka det månatliga PrepperPapa-nyhetsbrevet: tips om krisberedskap, nya delar i serien ”Var förberedd, inte rädd!”, nyheter om apparna PrepperPapa och Wordlight.</li>
+<li><strong>Rättslig grund:</strong> ditt samtycke (GDPR art. 6.1 a). Prenumerationen träder i kraft först när du trycker på knappen ”Ladda ned boken” på den sida som öppnas med länken från e-postmeddelandet.</li>
+<li><strong>Återkallelse:</strong> när som helst, med avprenumerationslänken längst ned i varje e-postmeddelande, eller på <a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a>. Behandling före återkallelsen förblir laglig. <strong>Att avsluta prenumerationen påverkar inte den bok du redan har fått:</strong> den nedladdade boken förblir din, och nedladdningslänken fortsätter att fungera efter avprenumerationen tills den löper ut (7 dagar, högst 5 nedladdningar).</li>
+<li><strong>Hur länge:</strong> till återkallelse. När du avslutar prenumerationen tar vi bort din adress från sändlistan, och du får inga fler nyhetsbrev. För att kunna bevisa ditt samtycke och dess återkallelse sparar vi posten (adress, version av samtyckestexten, tidpunkterna) i 5 år från återkallelsen, skickar inget e-postmeddelande till den, och raderar den sedan (berättigat intresse, GDPR art. 6.1 f: vid ett rättsligt anspråk måste vi kunna bevisa samtycket).</li>
+<li><strong>Tidigare begäranden:</strong> den som begärde boken utan att prenumerera innan detta villkor infördes läggs inte till i nyhetsbrevet i efterhand och får inget nyhetsbrev.</li>
+</ul>
+<p><strong>c) Spårning av öppningar och klick</strong></p>
+<p>E-postmeddelandena (både meddelandet med nedladdningslänken och nyhetsbrevet) skickas av Brevo. Brevo lägger in en osynlig bild i varje e-postmeddelande, även i nedladdningsmeddelandet (det gör också ett e-postmeddelande i ren text till HTML): när bilden laddas registrerar Brevo öppningen (tid, IP-adress). Brevo kan omdirigera länkarna i e-postmeddelandena via sin egen adress, och registrerar då vilken du klickade på (tid, IP-adress). Detta kan inte stängas av; du kan blockera inläsning av bilder i ditt e-postprogram.</p>
+<p><strong>d) Personuppgiftsbiträde</strong></p>
+<p>Brevo (Brevo, société par actions simplifiée, Paris company registration number: 498 019 298, seat: 9-17, rue Salneuve, 75017 Paris, France): leverans av e-postmeddelandena och spårningen. Det kan också överföra uppgifterna utanför EES; skyddsåtgärderna anges i Brevos personuppgiftsbiträdesavtal. Adresslistan för vi på vår egen server; Brevo levererar bara e-postmeddelandena.</p>
+<p><strong>e) Personuppgiftsansvarig, dina rättigheter, klagomål</strong></p>
+<p>Personuppgiftsansvarig: Nagy János László, enskild näringsidkare (säte: 3128 Vizslás, József Attila út 15., Ungern; registreringsnummer: 63017434; skattenummer: 92514027-1-32). Kontakt: <a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a>.</p>
+<p>Dina rättigheter (GDPR artiklarna 15-21): tillgång, rättelse, radering, begränsning, dataportabilitet, invändning mot behandling som grundas på berättigat intresse, återkallelse av samtycke. Vi besvarar din begäran inom en månad. Klagomål: Nationella myndigheten för dataskydd och informationsfrihet (NAIH), 1055 Budapest, Falk Miksa utca 9-11., Ungern; postadress: 1363 Budapest, Pf.: 9.; +36 (1) 391 1400; <a href="mailto:ugyfelszolgalat@naih.hu">ugyfelszolgalat@naih.hu</a>; naih.hu. Du kan också vända dig till en domstol.</p>
+<h2>4. Appens behörigheter</h2>
+<p>Du ger telefonens behörigheter, och du kan när som helst återkalla dem i telefonens inställningar: <strong>position</strong> (karta, kompass, solnedgång, vandringsspårning, SOS, Skicka min position, böneämne och bön: din telefon avrundar positionen, fortfarande på enheten, till ett område på cirka 50 km och skickar bara det), <strong>kamera</strong> (QR-kod, läsning av ljussignaler; ingen inspelning görs eller skickas någonstans), <strong>mikrofon</strong> (signaler som kommer som ljud, till exempel SSTV, morse; ingen ljudinspelning görs eller skickas någonstans. Undantaget är inlärning av bibelverser genom tal: där omvandlar telefonens taligenkänning det du säger till text, och beroende på telefonens inställningar kan ljudet behandlas av taligenkänningens leverantör, vanligen Google på Android och Apple på iPhone. Varken ljudet eller den igenkända texten når vår server), <strong>aviseringar</strong>, <strong>Bluetooth</strong> (enheter i närheten; meddelandeutbyte utan internet i lokala rum, där telefoner i närheten vidarebefordrar de krypterade rumsmeddelandena till varandra, och överlämnande av en Gerah-betalning mellan två telefoner bredvid varandra), <strong>NFC</strong> (på Android, överlämnande av en Gerah-betalning mellan två telefoner som hålls mot varandra), <strong>lokalt nätverk</strong> (att hitta och använda ett lokalt rum på ett delat Wi-Fi eller en hotspot; värdens telefon tillkännager rummets namn i det lokala nätverket), <strong>rörelse- och trycksensorer</strong> (fallupptäckt, stormvarning; de uppmätta värdena stannar på enheten), <strong>fingeravtryck/ansikte</strong> (upplåsning av plånboken med telefonens eget system). Bortsett från position, SOS och det avrundade området för böneämnen och bön går ingen av dessa till vår server. Ett rumsmeddelande eller en Gerah-betalning som överlämnas via Bluetooth, NFC eller det lokala nätverket går direkt till telefonerna i närheten, inte till vår server.</p>
+<h2>5. Externa tjänster som appen kontaktar</h2>
+<p>När du använder dessa funktioner kontaktar din telefon leverantören direkt, och din IP-adress når den. För dem gäller deras egna informationstexter om behandling av personuppgifter.</p>
+<div class="tabla"><table class="adat">
+<tr><th>Leverantör</th><th>Används för</th><th>Vad den ser</th></tr>
+<tr><td>Google (Firebase Cloud Messaging, Google Play, Google-inloggning, Gmail)</td><td>aviseringar, köp, inloggning, e-post med verifieringskod</td><td>aviserings-ID; pushens innehåll (namn, rum, tid); köpuppgifter; e-postadress; vid inloggning med Google, att du loggade in i vår app, och när</td></tr>
+<tr><td>Apple</td><td>på iPhone, taligenkänning (inlärning av bibelverser genom tal, om språket inte finns på enheten); leverans av aviseringar till iPhone och Safari (Apple Push Notification service); Apple-inloggning</td><td>det ljud som ska kännas igen; aviseringens slutpunkt och den krypterade aviseringen; vid inloggning med Apple, att du loggade in i vår app, och när; om du dolde din adress, våra e-postmeddelanden som skickas till vidarebefordringsadressen (till exempel inloggningskoden)</td></tr>
+<tr><td>Webbläsartillverkaren (till exempel Google, Mozilla, Apple)</td><td>leverans av aviseringar som begärts i webbläsaren</td><td>aviseringens slutpunkt, den krypterade aviseringen och IP-adressen</td></tr>
+<tr><td>Kartleverantörer: OpenStreetMap, OpenTopoMap, Esri (ArcGIS), EFFIS (Copernicus)</td><td>kartrutor, lager för brandrisk</td><td>den del av kartan som visas och IP-adressen</td></tr>
+<tr><td>Open Food Facts</td><td>streckkodssökning</td><td>den skannade streckkoden och IP-adressen</td></tr>
+<tr><td>Brevo</td><td>utskick av nyhetsbrevet och spårning av öppningar och klick (bara om du prenumererar)</td><td>e-postadress, tidpunkt och IP-adress för öppning och klick</td></tr>
+<tr><td>Hugging Face</td><td>nedladdning av Noahs AI-modell, bara om du ber om det</td><td>IP-adress</td></tr>
+<tr><td>Källor för växelkurser och världsläget (MNB, USGS, GDACS, ECDC, NÉBIH med flera)</td><td>uppdatering av data</td><td>vår server begär dem, inte din telefon</td></tr>
+<tr><td>Google (på Android), Apple (på iPhone)</td><td>nedladdning av språkpaketet för maskinöversättningen av böneämnen, en gång per språk; själva översättningen görs i telefonen</td><td>IP-adressen och det nedladdade språket; inte begärans text</td></tr>
+</table></div>
+<h2>6. Vilka vi lämnar dina uppgifter till</h2>
+<ul>
+<li><strong>Webbhotellsleverantör:</strong> Hetzner Online GmbH (servern för webbplatsen prepperpapa.hu, appen, inloggningsporten, webbshoppens backend och säkerhetskopiorna: Nürnberg, Tyskland; personuppgiftsbiträdesavtal: från 27 oktober 2026).</li>
+<li><strong>Google</strong> (Firebase Cloud Messaging, Google Play, Google-inloggning, Gmail; se tabellen ovan): kan behandla uppgifter utanför EES, även i USA; skyddsåtgärderna anges i Googles villkor för personuppgiftsbehandling.</li>
+<li><strong>Apple</strong> (taligenkänning på iPhone; leverans av aviseringar på iPhone och i Safari; Apple-inloggning; se tabellen ovan): kan behandla uppgifter utanför EES, även i USA; skyddsåtgärderna anges i Apples villkor för personuppgiftsbehandling.</li>
+<li><strong>Utskick av nyhetsbrev:</strong> Brevo (personuppgiftsbiträde, Frankrike; närmare uppgifter finns i avsnitt 3.11).</li>
+<li><strong>Betalning, fakturering (köp på webbplatsen):</strong> Revolut, Számlázz.hu (KBOSS.hu Kft.), GoAffPro (rekommendationsprovision).</li>
+<li><strong>Rummets övriga medlemmar</strong> ser det du skickar in i rummet eller det som ingår i ditt medlemskap (namn, profilbild, meddelanden, SOS, position).</li>
+<li><strong>Myndigheter</strong>, om lagen förpliktar oss till det, eller vid misstanke om brott (se Användarvillkoren).</li>
+<li>Vi säljer inte uppgifter, lämnar inte ut dem för reklamändamål och ger dem inte till datamäklare.</li>
+</ul>
+<h2>7. Säkerhet</h2>
+<p>Texten i rumsmeddelanden krypteras av din telefon (AES-GCM 256; nyckeln hanteras av medlemmarnas telefoner, inte av servern; i säkerhetskopian till ditt konto når nyckeln servern endast krypterad med din egen säkerhetskopienyckel). Vi lagrar inga lösenord, bara hashar. Anslutningen är HTTPS. Plånboken är PIN-krypterad. Serverns disk och säkerhetskopiorna är inte separat krypterade och skyddas av åtkomstbehörigheter; kopian som lagras på ägarens dator finns på en krypterad disk. Inget system är ofelbart: servern ser inte meddelandenas text, men den ser medlemskap, namn och tidpunkter (3.2), och vi kan inte skydda mot att du förlorar din telefon eller mot en medlems onda vilja.</p>
+<h2>8. Ålder</h2>
+<p>Användning av appen är tillåten från 16 års ålder. När du går med i ett rum och när du lämnar in ditt första böneämne intygar du, med en separat kryssruta, att du är över 16 år eller har föräldrarnas samtycke. Om du är yngre än 16 år, be din förälder eller vårdnadshavare om samtycke och använd appen tillsammans med dem. Vi kontrollerar inte åldern; om det kommer till vår kännedom att ett barns uppgifter har nått oss utan föräldrars samtycke raderar vi dem.</p>
+<h2>9. Dina rättigheter och radering av ditt konto</h2>
+<ul>
+<li><strong>Radering av ditt konto och dina uppgifter:</strong> i appen under <strong>Profil › Konto › Radera konto</strong>. Det raderar kontot (tillsammans med uppgifterna om Google- eller Apple-inloggning), dina medlemskap, de rum du är värd för, med alla deras meddelanden, de meddelanden du skickade i andra rum (bara det faktum att de raderats förblir synligt på deras plats, och ditt namn tas bort från dem), dina push-ID, dina synpunkter, din nyhetsbrevsprenumeration, din synkronisering av lästid, dina synkroniserade bibeldata, de säkerhetskopior som sparats till ditt konto, dina böneämnen tillsammans med tacktexterna, samt uppgifterna om rekommendationer och upplåsning. På de enheter som du redan har låst upp fortsätter premium att fungera efter radering men kan inte knytas till en ny enhet; köpets underlag finns kvar utan namn på grund av en bokföringsskyldighet. <strong>Vad som finns kvar efter radering:</strong> anmälningar som gjorts om dig till modereringsbeslutet, och efter beslutet i högst 12 månader; en anmälan som du gjorde, med en kopia av det anmälda meddelandet, utan ditt namn och din e-postadress, i 12 månader från modereringsbeslutet; i rekommendationsprogrammet ett enkelriktat fingeravtryck (hash) av din e-postadress och datumet för inlösen i högst 24 månader från raderingen av kontot, som skydd mot missbruk och så att du, om du registrerar dig på nytt med samma e-postadress, en gång får tillbaka rekommendationsbelöningarna från ditt tidigare konto (den Gerah som överförts mellan medlemmar, det vill säga det du fick från telefon till telefon, kan vi inte ge tillbaka); Gerah-tillgodohavanden i det gemensamma huvudboken, utan namn och e-postadress; det totala antalet böner (3.16), som inte kan kopplas till någon. Du kan också begära detsamma utan appen på sidan <strong><a href="https://prepperpapa.hu/fiok-torles/" rel="noopener">https://prepperpapa.hu/fiok-torles/</a></strong> (med en 6-siffrig kod som skickas till din e-postadress; om du dolde din adress hos Apple, ange vidarebefordringsadressen), eller på <strong><a href="mailto:prepperpapa@gmail.com">prepperpapa@gmail.com</a></strong>. Raderade uppgifter kan fortfarande finnas i säkerhetskopior i högst cirka 12 veckor och lämnar dem sedan.</li>
+<li><strong>Ytterligare rättigheter</strong> (GDPR artiklarna 15-21): tillgång, rättelse, radering, begränsning, dataportabilitet, invändning mot behandling som grundas på berättigat intresse; återkallelse av ditt samtycke när som helst (behandling före återkallelsen förblir laglig). Vi besvarar din begäran inom en månad.</li>
+<li>Eftersom vi lagrar rummens meddelanden krypterade kan vi, vid begäranden om tillgång och radering, bara lämna ut eller radera uppgifterna på servern, inte kopiorna i medlemmarnas telefoner.</li>
+<li><strong>Klagomål:</strong> Nationella myndigheten för dataskydd och informationsfrihet (NAIH), 1055 Budapest, Falk Miksa utca 9-11., Ungern; postadress: 1363 Budapest, Pf.: 9.; +36 (1) 391 1400; <a href="mailto:ugyfelszolgalat@naih.hu">ugyfelszolgalat@naih.hu</a>; naih.hu. Du kan också vända dig till en domstol.</li>
+</ul>
+<h2>10. Automatiserat beslutsfattande, profilering</h2>
+<p>Inget. Noah är en öppen språkmodell (Gemma 4) som körs i din telefon, som inte fattar något beslut om dig och inte skickar samtalet någonstans. Den kan ha fel; i en livshotande situation kommer 112 först.</p>
+<h2>11. Ändringar</h2>
+<p>Om denna information ändras i väsentlig mån meddelar vi dig i appen. Den gällande versionen är den med datumet ovan. Tidigare versioner finns att få på begäran.</p>
+<a class="vissza" href="/en/">&larr; Tillbaka till startsidan</a>
+</main>
+<footer><div>PrepperPapa &middot; Var förberedd, inte rädd! &middot; <a href="/en/terms.html">Villkor</a> &middot; <a href="/en/legal-notice.html">Juridisk information</a> &middot; <a href="/en/partners/">Partnerprogram</a> &middot; <a href="/en/gerah/">Gerah</a></div></footer>
+<script id="fej2js">
+(function(){var n=document.querySelector('header .nav.fej2');if(!n)return;
+  var t=n.querySelector('.tbtn'),u=navigator.userAgent||'';
+  if(t){if(/Android/i.test(u)){t.href='https://play.google.com/store/apps/details?id=hu.prepperpapa.android&hl=en';t.target='_blank';t.rel='noopener';}
+    else if(/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://prepperpapa.hu/en/app/#letoltes';}
+  // iPhone -> download section while the PP App Store page 404s; switch to https://apps.apple.com/app/id6829021462 when Balint reports PP live
+  var h=n.querySelector('.hamb'), mq=window.matchMedia('(max-width:920px)');
+  // the row only where it fits; otherwise (and always on phones) the hamburger
+  function fit(){n.classList.remove('kompakt');
+    if(mq.matches||n.scrollWidth>n.clientWidth)n.classList.add('kompakt');
+    if(!n.classList.contains('kompakt'))zar();}
+  function zar(){n.classList.remove('nyitva');if(h)h.setAttribute('aria-expanded','false');}
+  if(h)h.addEventListener('click',function(e){e.stopPropagation();var o=n.classList.toggle('nyitva');h.setAttribute('aria-expanded',o?'true':'false');});
+  document.addEventListener('click',function(e){if(!n.contains(e.target))zar();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')zar();});
+  n.querySelectorAll('.linkek a').forEach(function(a){a.addEventListener('click',zar);});
+  fit();window.addEventListener('resize',fit);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+<style id="tbtnrejt">@media(max-width:920px){header .nav.fej2 .tbtn{max-height:60px;overflow:hidden;transition:max-height .25s ease,opacity .2s ease,padding .25s ease,margin .25s ease}header .nav.fej2.tbtn-rejt .tbtn{max-height:0;opacity:0;padding-top:0;padding-bottom:0;margin-top:-8px;pointer-events:none}}@media(prefers-reduced-motion:reduce){header .nav.fej2 .tbtn{transition:none}}</style>
+<script id="tbtnrejtjs">
+/* Boss TG 48154/48156: on scroll down the install bar slides away under the header; back on scroll up or at the top */
+(function(){var n=document.querySelector('header .nav.fej2');if(!n||!n.querySelector('.tbtn'))return;var y=window.scrollY,f=false;
+var z=0;function a(r){if(n.classList.contains('tbtn-rejt')!==r){n.classList.toggle('tbtn-rejt',r);z=Date.now()+400}}
+function k(){var u=window.scrollY,d=u-y;f=false;if(Date.now()<z){y=u;return}/* the bar's own height change moves the page: not a user scroll */
+if(u<=40)a(false);else if(d>6)a(true);else if(d<-6)a(false);y=u}
+window.addEventListener('scroll',function(){if(!f){f=true;requestAnimationFrame(k)}},{passive:true})})();
+</script>
+</body>
+</html>
