@@ -4,6 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PrepperPapa – fiók törlése</title>
+<script>
+/* THE SHELL IN THE VISITOR'S LANGUAGE BEFORE THE BODY IS DRAWN (Hungarian-text audit 2026-11-19, section 6 A1; Marveen 44377 "A"): the
+   static copy (prepperpapa.hu/fiok-torles/) has no server to rewrite it, so <html lang> and <title> are set here, in <head>, with the
+   SAME rule and the SAME titles as rajzol() below ("PrepperPapa – " + T[ny].cim; ?lang= first, then the browser's languages, else
+   English). No new text. A reader without script still sees the Hungarian shell; the gate's copy (/gate/fiok-torles) is already
+   rewritten server-side (kapu-nyelv.mjs torlesLapNyelvre). rajzol() sets the same two values again after load. */
+(function () {
+  var C = { hu: 'PrepperPapa-fiók törlése', en: 'Delete your PrepperPapa account', de: 'PrepperPapa-Konto löschen',
+    es: 'Eliminar tu cuenta de PrepperPapa', pl: 'Usuń konto PrepperPapa', ro: 'Șterge contul PrepperPapa',
+    ru: 'Удаление аккаунта PrepperPapa', uk: 'Видалення облікового запису PrepperPapa' };
+  var ny = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2).toLowerCase();
+  if (!C[ny]) {
+    ny = 'en';
+    var l = navigator.languages || [navigator.language || ''];
+    for (var i = 0; i < l.length; i++) { var n = String(l[i] || '').slice(0, 2).toLowerCase(); if (C[n]) { ny = n; break; } }
+  }
+  document.documentElement.lang = ny;
+  document.title = 'PrepperPapa – ' + C[ny];
+})();
+</script>
 <meta name="robots" content="noindex">
 <!-- ACCOUNT DELETION, THE PUBLIC WEB ROUTE (store compliance, 2026-10-27; Google Play "delete account URL").
      Served by the gate at /gate/fiok-torles (outside the gate, no login needed). The same file also works as a static
@@ -43,7 +63,7 @@
 <body>
 <main>
   <div class="fejlec">
-    <strong>PrepperPapa</strong>
+    <strong id="marka">PrepperPapa</strong>
     <select id="nyelv" aria-label="Nyelv / Language">
       <option value="hu">Magyar</option><option value="en">English</option><option value="de">Deutsch</option>
       <option value="es">Español</option><option value="pl">Polski</option><option value="ro">Română</option>
@@ -52,6 +72,7 @@
   </div>
   <h1 data-t="cim"></h1>
   <p data-t="bevezeto"></p>
+  <p data-t="kozos_fiok"></p>
   <p class="halvany" data-t="appban"></p>
 
   <div class="kartya">
@@ -71,7 +92,7 @@
   <div class="kartya" id="lepes2" hidden>
     <p data-t="kod_elkuldve"></p>
     <label for="kod" data-t="kod_cimke"></label>
-    <input type="text" id="kod" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]*">
+    <input type="text" id="kod" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*">
     <p class="figyelem" data-t="mentes_figyelem"></p>
     <label class="jelolo"><input type="checkbox" id="ertem"><span data-t="ertem"></span></label>
     <button class="torol" id="torol" disabled data-t="torles_gomb"></button>
@@ -94,6 +115,8 @@
   var T = {
     hu: { cim: 'PrepperPapa-fiók törlése',
       bevezeto: 'Itt kérheted a PrepperPapa-fiókod és a hozzá tartozó adatok végleges törlését, az app nélkül is.',
+      kozos_fiok: 'Ez egy közös fiók a PrepperPapához és a Wordlighthoz: a törlés után egyikbe sem tudsz vele belépni, és a fiók adatai mindkét alkalmazásból törlődnek; ami jogszabály vagy a visszaélések elleni védelem miatt megmarad, azt a törlési oldal sorolja fel.',
+      cim_wl: 'Wordlight- és PrepperPapa-fiók törlése',
       appban: 'Az appban ugyanez: Profil › Fiók › Fiók törlése.',
       mi_torlodik: 'Ami törlődik',
       torlodik: ['a fiókod: az e-mail-címed, a jelszavad és a belépési adataid',
@@ -119,6 +142,8 @@
       h_szerver: 'A törlést most nem sikerült elvégezni. Próbáld újra pár perc múlva.', h_halo: 'Nincs kapcsolat a szerverrel. Ellenőrizd az internetet.' },
     en: { cim: 'Delete your PrepperPapa account',
       bevezeto: 'Here you can request the permanent deletion of your PrepperPapa account and its data, without the app.',
+      kozos_fiok: 'It is one shared account for PrepperPapa and Wordlight: after deletion you cannot sign in to either app with it, and the account\'s data is deleted from both apps; what we must keep by law or to protect against abuse is listed on the deletion page.',
+      cim_wl: 'Delete your Wordlight and PrepperPapa account',
       appban: 'In the app: Profile › Account › Delete account.',
       mi_torlodik: 'What is deleted',
       torlodik: ['your account: your e-mail address, password and sign-in data',
@@ -135,7 +160,7 @@
       email_cimke: 'Your account e-mail address', kod_kuldes: 'Send deletion code',
       kod_elkuldve: 'If a PrepperPapa account belongs to this address, we have sent a 6-digit deletion code to it. Check your e-mail (and the spam folder). The code is valid for 10 minutes.',
       kod_cimke: 'Deletion code', ertem: 'I understand that deletion is permanent and cannot be undone.',
-      mentes_figyelem: 'Before you delete: the Gerah on your phone stays after the account is deleted, but it is lost if you delete the app or lose the phone. If you want to restore it later, make a backup first, and save the Gerah wallet with a password.',
+      mentes_figyelem: 'Before you delete: the Gerah on your phone stays after the account is deleted, but it is lost if you delete the app or lose the phone. If you want to restore it later, make a backup first, and save your Gerah with a password.',
       torles_gomb: 'Permanently delete account', uj_kod: 'Request a new code',
       kesz_cim: 'Your account has been deleted.', kesz_szoveg: 'Your PrepperPapa account and its data have been permanently deleted.',
       kerdes: 'Questions?',
@@ -144,6 +169,8 @@
       h_szerver: 'The deletion could not be completed right now. Try again in a few minutes.', h_halo: 'No connection to the server. Check your internet.' },
     de: { cim: 'PrepperPapa-Konto löschen',
       bevezeto: 'Hier kannst du die endgültige Löschung deines PrepperPapa-Kontos und der zugehörigen Daten beantragen, auch ohne die App.',
+      kozos_fiok: 'Es ist ein gemeinsames Konto für PrepperPapa und Wordlight: Nach der Löschung kannst du dich damit in keiner der beiden Apps mehr anmelden, und die Daten des Kontos werden aus beiden Apps gelöscht; was wir aufgrund gesetzlicher Pflichten oder zum Schutz vor Missbrauch aufbewahren müssen, steht auf der Löschseite.',
+      cim_wl: 'Wordlight- und PrepperPapa-Konto löschen',
       appban: 'In der App: Profil › Konto › Konto löschen.',
       mi_torlodik: 'Was gelöscht wird',
       torlodik: ['dein Konto: deine E-Mail-Adresse, dein Passwort und deine Anmeldedaten',
@@ -169,6 +196,8 @@
       h_szerver: 'Die Löschung konnte gerade nicht durchgeführt werden. Versuche es in ein paar Minuten erneut.', h_halo: 'Keine Verbindung zum Server. Prüfe deine Internetverbindung.' },
     es: { cim: 'Eliminar tu cuenta de PrepperPapa',
       bevezeto: 'Aquí puedes solicitar la eliminación definitiva de tu cuenta de PrepperPapa y de sus datos, también sin la app.',
+      kozos_fiok: 'Es una cuenta común para PrepperPapa y Wordlight: después de eliminarla no podrás iniciar sesión con ella en ninguna de las dos apps, y los datos de la cuenta se eliminan de ambas; lo que debemos conservar por ley o para proteger contra abusos se indica en la página de eliminación.',
+      cim_wl: 'Eliminar tu cuenta de Wordlight y PrepperPapa',
       appban: 'En la app: Perfil › Cuenta › Eliminar cuenta.',
       mi_torlodik: 'Qué se elimina',
       torlodik: ['tu cuenta: tu dirección de correo, tu contraseña y tus datos de acceso',
@@ -194,6 +223,8 @@
       h_szerver: 'Ahora no se ha podido completar la eliminación. Inténtalo de nuevo en unos minutos.', h_halo: 'Sin conexión con el servidor. Comprueba tu conexión a internet.' },
     pl: { cim: 'Usuń konto PrepperPapa',
       bevezeto: 'Tutaj możesz poprosić o trwałe usunięcie konta PrepperPapa i powiązanych z nim danych, także bez aplikacji.',
+      kozos_fiok: 'To jedno wspólne konto dla PrepperPapa i Wordlight: po usunięciu nie zalogujesz się nim do żadnej z tych aplikacji, a dane konta zostaną usunięte z obu; to, co musimy zachować z mocy prawa lub w celu ochrony przed nadużyciami, wymienia strona usuwania konta.',
+      cim_wl: 'Usuń konto Wordlight i PrepperPapa',
       appban: 'W aplikacji: Profil › Konto › Usuń konto.',
       mi_torlodik: 'Co zostanie usunięte',
       torlodik: ['Twoje konto: adres e-mail, hasło i dane logowania',
@@ -219,6 +250,8 @@
       h_szerver: 'Nie udało się teraz przeprowadzić usunięcia. Spróbuj ponownie za kilka minut.', h_halo: 'Brak połączenia z serwerem. Sprawdź internet.' },
     ro: { cim: 'Șterge contul PrepperPapa',
       bevezeto: 'Aici poți cere ștergerea definitivă a contului PrepperPapa și a datelor asociate, chiar și fără aplicație.',
+      kozos_fiok: 'Este un cont comun pentru PrepperPapa și Wordlight: după ștergere nu te mai poți autentifica cu el în niciuna dintre aplicații, iar datele contului sunt șterse din ambele; ce trebuie să păstrăm prin lege sau pentru protecția împotriva abuzurilor este enumerat pe pagina de ștergere.',
+      cim_wl: 'Șterge contul Wordlight și PrepperPapa',
       appban: 'În aplicație: Profil › Cont › Șterge contul.',
       mi_torlodik: 'Ce se șterge',
       torlodik: ['contul tău: adresa de e-mail, parola și datele de conectare',
@@ -244,6 +277,8 @@
       h_szerver: 'Ștergerea nu a putut fi efectuată acum. Încearcă din nou peste câteva minute.', h_halo: 'Nu există conexiune cu serverul. Verifică internetul.' },
     ru: { cim: 'Удаление аккаунта PrepperPapa',
       bevezeto: 'Здесь можно запросить окончательное удаление аккаунта PrepperPapa и связанных с ним данных, даже без приложения.',
+      kozos_fiok: 'Это один общий аккаунт для PrepperPapa и Wordlight: после удаления ты не сможешь войти с ним ни в одно из приложений, а данные аккаунта будут удалены из обоих; то, что мы обязаны сохранить по закону или для защиты от злоупотреблений, перечислено на странице удаления.',
+      cim_wl: 'Удаление аккаунта Wordlight и PrepperPapa',
       appban: 'В приложении: Профиль › Аккаунт › Удалить аккаунт.',
       mi_torlodik: 'Что удаляется',
       torlodik: ['твой аккаунт: адрес электронной почты, пароль и данные входа',
@@ -269,6 +304,8 @@
       h_szerver: 'Сейчас удалить не удалось. Попробуй ещё раз через несколько минут.', h_halo: 'Нет связи с сервером. Проверь интернет.' },
     uk: { cim: 'Видалення облікового запису PrepperPapa',
       bevezeto: 'Тут можна попросити остаточно видалити обліковий запис PrepperPapa і пов’язані з ним дані, навіть без застосунку.',
+      kozos_fiok: 'Це один спільний обліковий запис для PrepperPapa і Wordlight: після видалення ти не зможеш увійти з ним у жоден із застосунків, а дані облікового запису буде видалено з обох; те, що ми мусимо зберегти за законом або для захисту від зловживань, перелічено на сторінці видалення.',
+      cim_wl: 'Видалення облікового запису Wordlight і PrepperPapa',
       appban: 'У застосунку: Профіль › Обліковий запис › Видалити обліковий запис.',
       mi_torlodik: 'Що видаляється',
       torlodik: ['твій обліковий запис: адреса пошти, пароль і дані входу',
@@ -320,10 +357,14 @@
     return 'en';
   }
   var ny = nyelvValaszt();
-  function t(k) { return (T[ny] && T[ny][k] != null) ? T[ny][k] : T.en[k]; }
+  // the gate adds <meta name="kapu-app" content="wordlight"> on the Wordlight host (app.wordlight.hu): only the page title differs there
+  var WL = !!document.querySelector('meta[name="kapu-app"][content="wordlight"]');
+  function t(k) { if (k === 'cim' && WL) k = 'cim_wl'; return (T[ny] && T[ny][k] != null) ? T[ny][k] : T.en[k]; }
   function rajzol() {
     document.documentElement.lang = ny;
-    document.title = 'PrepperPapa – ' + t('cim');
+    // the Wordlight host (Marveen 44769): the tab is the signed title ALONE and the header brand is Wordlight; every other host as before
+    document.title = WL ? t('cim') : 'PrepperPapa – ' + t('cim');
+    if (WL) $('marka').textContent = 'Wordlight';
     $('nyelv').value = ny;
     var el = document.querySelectorAll('[data-t]');
     for (var i = 0; i < el.length; i++) el[i].textContent = t(el[i].getAttribute('data-t'));
@@ -351,9 +392,9 @@
       uzen('uz1', r.st === 429 ? 'h_sok' : r.st === 400 ? 'h_email' : 'h_szerver', true);
     }, function () { $('kodKer').disabled = false; uzen('uz1', 'h_halo', true); });
   }
-  function gombAllit() { $('torol').disabled = !($('ertem').checked && /^\d{6}$/.test($('kod').value.trim())); }
+  function gombAllit() { $('torol').disabled = !($('ertem').checked && /^\d{6}$/.test(kodKinyer($('kod').value))); }
   function torol() {
-    var kod = $('kod').value.trim();
+    var kod = kodKinyer($('kod').value);
     if (!/^\d{6}$/.test(kod)) return uzen('uz2', 'h_kod', true);
     if (!$('ertem').checked) return;
     $('torol').disabled = true; uzen('uz2', '');
@@ -367,6 +408,29 @@
   $('nyelv').addEventListener('change', function () { ny = this.value; rajzol(); });
   $('kodKer').addEventListener('click', kodKer);
   $('email').addEventListener('keydown', function (e) { if (e.key === 'Enter') kodKer(); });
+  // THE CODE FIELD TAKES A PASTED CODE (card 6036c582, Boss TG 46022; the same fix as the app's sign-in sheet): maxlength="6"
+  // cut a paste to 6 characters before any script saw it, so " 123456", "123 456", "Kód: 123456" or a copy from the code mail
+  // left 5 digits. Now no maxlength; kodKinyer picks the code: a lone 6-digit run wins, else every digit in order, at most 6.
+  // A paste carrying a code replaces the field; typing / autofill is cleaned to digits; the submit reads it the same way.
+  function kodKinyer(s) {
+    s = String(s == null ? '' : s).replace(/[\uFF10-\uFF19]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFF10 + 48); });
+    var m = s.match(/(?:^|\D)(\d{6})(?!\d)/);
+    return m ? m[1] : s.replace(/\D+/g, '').slice(0, 6);
+  }
+  (function (f) {
+    f.addEventListener('paste', function (e) {
+      var t = ''; try { t = (e.clipboardData || window.clipboardData).getData('text') || ''; } catch (x) {}
+      var k = kodKinyer(t);
+      if (k.length !== 6) return;
+      e.preventDefault(); f.value = k;
+      try { f.setSelectionRange(k.length, k.length); } catch (x) {}
+      f.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+    f.addEventListener('input', function () {
+      var v = f.value, k = kodKinyer(v);
+      if (k !== v) { f.value = k; try { f.setSelectionRange(k.length, k.length); } catch (x) {} }
+    });
+  })($('kod'));
   $('kod').addEventListener('input', gombAllit);
   $('ertem').addEventListener('change', gombAllit);
   $('torol').addEventListener('click', torol);
