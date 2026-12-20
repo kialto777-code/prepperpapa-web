@@ -997,7 +997,7 @@ window.PP_FORD_SZOTAR.ru = {
   "A domb mögé a jel behajlik, de gyengülve. Egy dombtetőre felsétálni többet ér, mint tízszeres teljesítmény.":
     "За холм сигнал огибает, но ослабевая. Подняться на вершину холма даёт больше, чем десятикратная мощность.",
   "A lombozat a rövid hullámot nyeli el jobban, ezért itt a 70 centi a leggyengébb.":
-    "Листва сильнее поглощает короткую волну, поэтому здесь 70 сантиметров, самый слабый.",
+    "Листва сильнее поглощает короткую волну, поэтому здесь слабее всего 70 сантиметров.",
   "Itt fordul meg a sorrend: a 70 centi jobban jut át épületek között, a CB-nek meg antennája sincs hova.":
     "Здесь порядок меняется: 70 сантиметров лучше проходит между зданиями, а для CB и антенну поставить некуда.",
   "Völgyben ülve a rálátás nulla. Itt a megoldás nem a watt, hanem az átjátszó vagy a gerincre feljutás.":
@@ -1033,7 +1033,7 @@ window.PP_FORD_SZOTAR.ru = {
   "A gyerekekkel a felnőtt adag 60 százalékával számoltunk: ez átlag,":
     "Для детей мы считали 60 процентов взрослой порции: это среднее,",
   "egy tizenkét éves többet eszik egy hároméves(nél). A kalória nem minden:":
-    "двенадцатилетний ест больше, чем трёхлетний. Калории это не всё:",
+    "двенадцатилетний ест больше, чем трёхлетний. Но калории ещё не всё:",
   "fehérje, só és zsír nélkül a puszta kalória pár hét alatt legyengít, és a":
     "без белка, соли и жира одни калории за несколько недель ослабят, а",
   "C-vitamin hiánya hetek alatt jelentkezik. Ez a szám a KIHÚZÁST méri, nem az egészséget.":
@@ -1091,7 +1091,7 @@ window.PP_FORD_SZOTAR.ru = {
   "A watt a leggyengébb eszközöd. A távolság a teljesítmény negyedik":
     "Ватты — твой самый слабый инструмент. Дальность растёт как корень четвёртой степени",
   "gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett":
-    "из мощности: в четыре раза больше ватт: в полтора раза больше дальность. Антенна, поднятая на метр выше,",
+    "из мощности: в четыре раза больше ватт дают в полтора раза большую дальность. Антенна, поднятая на метр выше,",
   "antenna rendszerint többet ad, mint a teljesítmény megduplázása, és nem fogyaszt.":
     "обычно даёт больше, чем удвоение мощности, и ничего не потребляет.",
   "Rövidhullámon ez a szám csak a talajhullám. A 7 és a 3,6":
@@ -2169,7 +2169,7 @@ window.PP_FORD_SZOTAR.ru = {
   "Három rövid jel, szünet, ismétlés — ez a nemzetközi vészjelzés. Hangosabban és tovább hallatszik, mint a kiabálás.": "Три коротких сигнала, пауза, повтор — это международный сигнал бедствия. Слышно громче и дальше, чем крик.",
   "A kód alatti betűsor UGYANEZ az adat. Faxon a képet küldd, morzével a betűsort.": "Строка букв под кодом — ЭТИ ЖЕ данные. Факсом отправляй изображение, азбукой Морзе — строку букв.",
   "A lejátszás ugyanazzal a gombbal indul és áll. Nincs külön Állj gomb — ha újra rákoppintasz, leáll.": "Воспроизведение запускается и останавливается той же кнопкой. Отдельной кнопки «Стоп» нет — нажми ещё раз, и оно остановится.",
-  "A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.": "Ватт-час и ватт это не одно и то же, и их часто путают.",
+  "A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.": "Ватт-час и ватт не одно и то же, и их часто путают.",
   "A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak 600 wattot tud leadni, akkor sem, ha tele van.": "Ватт-час (Вт·ч) говорит, КАК ДОЛГО будет работать; ватт (Вт): ЧТО ты вообще можешь подключить. Даже устройство на 2000 ватт-часов не запустит чайник на 2000 ватт, если способно отдать лишь 600 ватт, даже полностью заряженным.",
   "Helyszínenként: kik érkeznek oda, hány napra, és elég-e az ott lévő víz és élelem.": "По локациям: кто туда прибывает, на сколько дней, и хватит ли имеющейся там воды и еды.",
   "Telepítés a kezdőképernyőre": "Установить на главный экран",

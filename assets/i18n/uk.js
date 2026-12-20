@@ -1029,7 +1029,7 @@ window.PP_FORD_SZOTAR.uk = {
   "A gyerekekkel a felnőtt adag 60 százalékával számoltunk: ez átlag,":
     "Для дітей ми рахували 60 відсотків дорослої порції: це середнє,",
   "egy tizenkét éves többet eszik egy hároméves(nél). A kalória nem minden:":
-    "дванадцятирічний їсть більше, ніж трирічний. Калорії це ще не все:",
+    "дванадцятирічний їсть більше, ніж трирічний. Але калорії ще не все:",
   "fehérje, só és zsír nélkül a puszta kalória pár hét alatt legyengít, és a":
     "без білка, солі й жиру самі калорії за кілька тижнів виснажать, а",
   "C-vitamin hiánya hetek alatt jelentkezik. Ez a szám a KIHÚZÁST méri, nem az egészséget.":
@@ -1087,7 +1087,7 @@ window.PP_FORD_SZOTAR.uk = {
   "A watt a leggyengébb eszközöd. A távolság a teljesítmény negyedik":
     "Вати: твій найслабший інструмент. Дальність зростає як корінь четвертого",
   "gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett":
-    "степеня з потужності: учетверо більше ват: у півтора раза більша дальність. Антена, піднята на метр вище,",
+    "степеня з потужності: учетверо більше ват дають у півтора раза більшу дальність. Антена, піднята на метр вище,",
   "antenna rendszerint többet ad, mint a teljesítmény megduplázása, és nem fogyaszt.":
     "зазвичай дає більше, ніж подвоєння потужності, і не споживає енергії.",
   "Rövidhullámon ez a szám csak a talajhullám. A 7 és a 3,6":
@@ -2511,7 +2511,7 @@ window.PP_FORD_SZOTAR.uk = {
   "Három rövid jel, szünet, ismétlés — ez a nemzetközi vészjelzés. Hangosabban és tovább hallatszik, mint a kiabálás.": "Три короткі сигнали, пауза, повтор — це міжнародний сигнал лиха. Чути гучніше й далі, ніж крик.",
   "A kód alatti betűsor UGYANEZ az adat. Faxon a képet küldd, morzével a betűsort.": "Рядок літер під кодом — ЦЕ ТІ САМІ дані. Факсом надсилай зображення, азбукою Морзе — рядок літер.",
   "A lejátszás ugyanazzal a gombbal indul és áll. Nincs külön Állj gomb — ha újra rákoppintasz, leáll.": "Відтворення запускається і зупиняється тією ж кнопкою. Окремої кнопки «Стоп» немає — торкнися ще раз, і воно зупиниться.",
-  "A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.": "Ват-година і ват це не те саме, і їх часто плутають.",
+  "A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.": "Ват-година і ват не те саме, і їх часто плутають.",
   "A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak 600 wattot tud leadni, akkor sem, ha tele van.": "Ват-година (Вт·год) каже, ЯК ДОВГО працюватиме; ват (Вт): ЩО ти взагалі можеш під'єднати. Навіть пристрій на 2000 ват-годин не запустить чайник на 2000 ват, якщо здатен віддати лише 600 ват, навіть повністю зарядженим.",
   "Helyszínenként: kik érkeznek oda, hány napra, és elég-e az ott lévő víz és élelem.": "За локаціями: хто туди прибуває, на скільки днів, і чи вистачить наявної там води та їжі.",
   "Nemzetközi vészjelzés Morzéval: SOS (··· ─── ···), folyamatosan ismételve. Fénnyel, hang nélkül — a hangjelzés lent külön van, mert az mást tud.": "Міжнародний сигнал лиха азбукою Морзе: SOS (··· ─── ···), безперервно повторюваний. Світлом, без звуку — звуковий сигнал нижче окремо, бо він уміє інше.",
