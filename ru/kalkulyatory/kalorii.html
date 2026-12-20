@@ -329,7 +329,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <input type="number" autocomplete="off" id="kalNap" min="1" step="1" value="14">
 
       <label style="margin-top:14px">Mi van a készletben?</label>
-      <p class="note">Írd be, amit tudsz — ami nincs a listán, azt add hozzá a végén. A
+      <p class="note">Írd be, amit tudsz: ami nincs a listán, azt add hozzá a végén. A
         kilogrammnál a SZÁRAZ tömeg számít (a rizs főzve nehezebb, de ugyanannyi kalória).</p>
       <div id="kalLista" class="arafogy"></div>
       <div id="kalEgyeniLista" class="arafogy"></div>
@@ -521,14 +521,14 @@ $('kalSzamol').onclick = ()=>{
     + (r.kertNap ? '<p class="note"><b>'+r.kertNap+' napra '+ppSzam(r.kellOsszes)+' kcal kell.</b> '
         + (eleg ? 'Ez megvan.' : 'Ehhez a készlet kevés.')+'</p>' : '')
     + potlas
-    + '<p class="note">A gyerekekkel a felnőtt adag 60 százalékával számoltunk — ez átlag, '
+    + '<p class="note">A gyerekekkel a felnőtt adag 60 százalékával számoltunk: ez átlag, '
     + 'egy tizenkét éves többet eszik egy hároméves(nél). A kalória nem minden: '
     + 'fehérje, só és zsír nélkül a puszta kalória pár hét alatt legyengít, és a '
     + 'C-vitamin hiánya hetek alatt jelentkezik. Ez a szám a KIHÚZÁST méri, nem az egészséget.</p>'
     + '</div>'
     + '<div class="vizfigy"><p><b>A víz nincs ebben a számban, és hamarabb fogy el.</b> '
     + 'Élelem nélkül hetekig el lehet lenni, víz nélkül napokig. Ha a készletet tervezed, '
-    + 'a vízzel kezdd — arra külön kalkulátor van.</p></div>';
+    + 'a vízzel kezdd: arra külön kalkulátor van.</p></div>';
   el.style.display='block';
 };
 kalEpit();

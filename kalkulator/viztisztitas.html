@@ -409,7 +409,7 @@ $('vizSzamol').onclick = ()=>{
   if(!v.liter){ $('vizEredmeny').style.display='none'; return; }
   const el=$('vizEredmeny');
   // TRANSLATED AS WHOLE SENTENCES (v43.386, tester #84 check): the result used to be one concatenated text node per
-  // paragraph ("Buzgó forrás 3 percig — ..."), which the text-node translator never matched, so every non-Hungarian UI
+  // paragraph ("Buzgó forrás 3 percig: ..."), which the text-node translator never matched, so every non-Hungarian UI
   // showed this block in Hungarian. Each sentence is now a dictionary key with {placeholders}.
   const T=(k,v)=>{ let t=ppForditSzoveg(k); for(const n in (v||{})) t=t.split('{'+n+'}').join(String(v[n])); return esc(t); };
   // warning paragraphs: the dictionary key is the whole paragraph; the first sentence stays bold
@@ -418,7 +418,7 @@ $('vizSzamol').onclick = ()=>{
     return m ? '<p><b>'+esc(m[1])+'</b> '+esc(m[2])+'</p>' : '<p>'+esc(t)+'</p>'; };
   el.innerHTML=
     '<div class="koorddoboz"><h3>'+T('Forralás (ez a legbiztosabb)')+'</h3>'
-    + '<p class="note">' + T(v.magas>2000 ? 'Buzgó forrás {perc} percig — kétezer méter felett vagy, ott hosszabb kell, mert alacsonyabb a forráspont.' : 'Buzgó forrás {perc} percig.', {perc:v.forralasPerc})
+    + '<p class="note">' + T(v.magas>2000 ? 'Buzgó forrás {perc} percig: kétezer méter felett vagy, ott hosszabb kell, mert alacsonyabb a forráspont.' : 'Buzgó forrás {perc} percig.', {perc:v.forralasPerc})
     + ' ' + T('Hagyd kihűlni fedő alatt.') + '</p></div>'
     + '<div class="koorddoboz"><h3>'+T('Ha nem tudsz forralni: hipó')+'</h3>'
     + '<p class="note">' + T(v.zavaros ? '{liter} liter zavaros vízhez {csepp} csepp {hipo} százalékos hipó, ami körülbelül {ml} milliliter.' : '{liter} liter tiszta vízhez {csepp} csepp {hipo} százalékos hipó, ami körülbelül {ml} milliliter.',

@@ -318,7 +318,7 @@ window.PP_FORD_SZOTAR.en = {
   "Visszatöltöd a többi adatot a Token tárca és a Gerah nélkül?": "Restore the rest of the data without the Token wallet and the Gerah wallet?",
   // ===== 2026-10-26 v43.386 (tester #84): water purification, ice-cold water + altitude bands =====
   "Buzgó forrás {perc} percig.": "Rolling boil for {perc} min.",
-  "Buzgó forrás {perc} percig — kétezer méter felett vagy, ott hosszabb kell, mert alacsonyabb a forráspont.": "Rolling boil for {perc} min — you are above two thousand metres, where it needs longer because the boiling point is lower.",
+  "Buzgó forrás {perc} percig: kétezer méter felett vagy, ott hosszabb kell, mert alacsonyabb a forráspont.": "Rolling boil for {perc} min: you are above two thousand metres, where it needs longer because the boiling point is lower.",
   "{liter} liter tiszta vízhez {csepp} csepp {hipo} százalékos hipó, ami körülbelül {ml} milliliter.": "For {liter} litres of clear water: {csepp} drops of {hipo} percent bleach, about {ml} millilitres.",
   "{liter} liter zavaros vízhez {csepp} csepp {hipo} százalékos hipó, ami körülbelül {ml} milliliter.": "For {liter} litres of cloudy water: {csepp} drops of {hipo} percent bleach, about {ml} millilitres.",
   "Keverd el, várj {perc} percet, és utána is enyhén klóros szagúnak kell lennie.": "Stir, wait {perc} minutes, and afterwards it should still smell slightly of chlorine.",
@@ -477,7 +477,7 @@ window.PP_FORD_SZOTAR.en = {
   "Kikapcsolva a szoba minden tagjának.": "Switched off for every member of the room.",
   "A szoba gazdája kapcsolja be; ilyenkor minden tag telefonja magától átküldi ide a Gerah-könyvét, és innen fogadja a többiekét. A szoba minden tagja látja a Gerah-mozgásokat.": "The room admin switches it on; then every member's phone sends its Gerah ledger here automatically and receives the others'. Every member of the room sees the Gerah movements.",
   // ===== 2026-10-11 22:2x: LoRa a radio-kalkulatorban =====
-  "LoRa (868 MHz) — engedély nélküli adatrádió": "LoRa (868 MHz) — licence-free data radio",
+  "LoRa (868 MHz): engedély nélküli adatrádió": "LoRa (868 MHz): licence-free data radio",
   "Engedély nélkül használható: alapból 25 mW, a 869,4-869,65 MHz-es alsávon 500 mW, korlátozott adásidővel. Nem beszéd, hanem rövid szöveges üzenet; cserébe kis teljesítménnyel is kilométereket visz, mert a zaj alatt is vesz. A telefon nem tud LoRát: egy LoRa-egység kell, amihez a telefon Bluetooth-on csatlakozik.": "Licence-free: 25 mW by default, 500 mW on the 869.4-869.65 MHz sub-band, with limited airtime. Not voice, but short text messages; in return it covers kilometres with little power, because it receives below the noise. Phones have no LoRa: you need a LoRa unit that the phone connects to over Bluetooth.",
   // ===== 2026-10-11 21:4x: gira minusz-hatar =====
   "ennyit fizethetsz most": "you can pay now",
@@ -854,8 +854,8 @@ window.PP_FORD_SZOTAR.en = {
     "This won't fit at the same time. The listed devices together draw",
   "wattot kérnek, a gép":
     "watts, the unit",
-  "Nem attól múlik, hogy mekkora a wattórája — ennyit egyszerre nem bír.":
-    "It's not about its watt-hours — it simply can't handle that much at once.",
+  "Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír.":
+    "It's not about its watt-hours: it simply can't handle that much at once.",
   "Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.":
     "Either you need a more powerful unit, or don't run them at the same time.",
   "Az indulási áram kiviheti. A folyamatos fogyasztás belefér,":
@@ -882,8 +882,8 @@ window.PP_FORD_SZOTAR.en = {
     "These would be enough for this list:",
   "A napelem naponta":
     "The solar panel gives",
-  "wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó — de csak amíg süt: két borús nap":
-    "watt-hours more per day than you use. That makes it self-sustaining — but only while the sun shines: two cloudy days would take",
+  "wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap":
+    "watt-hours more per day than you use. That makes it self-sustaining, but only while the sun shines: two cloudy days would take",
   "wattórát vinne el a tartalékból.":
     "watt-hours from the reserve.",
   "ezzel a listával.":
@@ -1036,8 +1036,8 @@ window.PP_FORD_SZOTAR.en = {
     "You have that.",
   "Ehhez a készlet kevés.":
     "The supplies are not enough for this.",
-  "A gyerekekkel a felnőtt adag 60 százalékával számoltunk — ez átlag,":
-    "For children we counted 60 percent of an adult portion — that's an average,",
+  "A gyerekekkel a felnőtt adag 60 százalékával számoltunk: ez átlag,":
+    "For children we counted 60 percent of an adult portion: that's an average,",
   "egy tizenkét éves többet eszik egy hároméves(nél). A kalória nem minden:":
     "a twelve-year-old eats more than a three-year-old. Calories aren't everything:",
   "fehérje, só és zsír nélkül a puszta kalória pár hét alatt legyengít, és a":
@@ -1048,8 +1048,8 @@ window.PP_FORD_SZOTAR.en = {
     "Water is not included in this number, and it runs out sooner.",
   "Élelem nélkül hetekig el lehet lenni, víz nélkül napokig. Ha a készletet tervezed,":
     "You can go weeks without food, but only days without water. If you're planning supplies,",
-  "a vízzel kezdd — arra külön kalkulátor van.":
-    "start with water — there's a separate calculator for that.",
+  "a vízzel kezdd: arra külön kalkulátor van.":
+    "start with water: there's a separate calculator for that.",
   "Ez a teljesítmény PMR446-on nem legális. A sávon":
     "This power is not legal on PMR446. On this band",
   "maximum 0,5 watt engedélyezett, gyári antennával. A számot kiszámoltuk, de egy":
@@ -1060,14 +1060,14 @@ window.PP_FORD_SZOTAR.en = {
     "This band requires a licence.",
   "használatához":
     "to use it",
-  "vizsga és hívójel kell. A vizsga előre megszerezhető — és pont ez a lényeg:":
-    "you need an exam and a call sign. The exam can be taken in advance — and that's exactly the point:",
+  "vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg:":
+    "you need an exam and a call sign. The exam can be taken in advance, and that's exactly the point:",
   "egy vészhelyzetben már késő elkezdeni.":
     "in an emergency it's too late to start.",
   "kilométerre ezen a sávon a teljesítmény":
     "kilometres on this band, the power",
-  "nem elég — bármennyi. A rálátásod":
-    "is not enough — no matter how much. Your line of sight is",
+  "nem elég, bármennyi. A rálátásod":
+    "is not enough, no matter how much. Your line of sight is",
   "kilométer, és a Föld görbülete":
     "kilometres, and VHF/UHF signals don't bend behind",
   "mögé a VHF/UHF jel nem hajlik be. Amin múlik: magasság (menj fel egy dombra vagy":
@@ -1092,20 +1092,20 @@ window.PP_FORD_SZOTAR.en = {
     "Your line of sight is",
   "km, a terep és a teljesítmény":
     "km, terrain and power allow",
-  "km-t enged — a kettő közül a kisebbik számít.":
-    "km — the smaller of the two counts.",
+  "km-t enged: a kettő közül a kisebbik számít.":
+    "km: the smaller of the two counts.",
   "A watt a leggyengébb eszközöd. A távolság a teljesítmény negyedik":
     "Watts are your weakest tool. Distance grows with the fourth",
   "gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett":
     "root of power: four times the watts gives one and a half times the distance. An antenna raised one metre higher",
-  "antenna rendszerint többet ad, mint a teljesítmény megduplázása — és nem fogyaszt.":
-    "usually gives more than doubling the power — and uses no energy.",
+  "antenna rendszerint többet ad, mint a teljesítmény megduplázása, és nem fogyaszt.":
+    "usually gives more than doubling the power, and uses no energy.",
   "Rövidhullámon ez a szám csak a talajhullám. A 7 és a 3,6":
     "On shortwave this number is only the ground wave. The real range of the 7 and 3.6",
   "megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől":
     "megahertz bands comes from the ionosphere: depending on time of day and sunspot activity,",
-  "függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi — arra":
-    "from 100 to several thousand kilometres. This calculator doesn't model that — for that",
+  "függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi: arra":
+    "from 100 to several thousand kilometres. This calculator doesn't model that: for that",
   "terjedési előrejelzés kell.":
     "you need a propagation forecast.",
   "Tölts ki minden mezőt.":
@@ -1120,8 +1120,8 @@ window.PP_FORD_SZOTAR.en = {
     "kg of gas, that's",
   "darab 11,5 kilós palack":
     "11.5 kg cylinders",
-  "PB-gázt zárt térben égetni életveszélyes lehet. Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés — nem elég percenként kinyitni az ablakot.":
-    "Burning LPG indoors can be life-threatening. It produces carbon monoxide, which is odourless and kills you in your sleep. You need a carbon monoxide detector and continuous ventilation — opening the window every few minutes is not enough.",
+  "PB-gázt zárt térben égetni életveszélyes lehet. Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés: nem elég percenként kinyitni az ablakot.":
+    "Burning LPG indoors can be life-threatening. It produces carbon monoxide, which is odourless and kills you in your sleep. You need a carbon monoxide detector and continuous ventilation: opening the window every few minutes is not enough.",
   "Párát is termel: minden elégetett kiló gázból másfél liter víz kerül a levegőbe. Ettől penészedik a fal, és hidegebbnek érzed a szobát.":
     "It also produces moisture: every kilo of gas burned puts one and a half litres of water into the air. This makes walls go mouldy and the room feel colder.",
   "Palackot soha ne tarts a lakótérben tartalékként, és ne a fűtés mellett.":
@@ -2212,8 +2212,8 @@ window.PP_FORD_SZOTAR.en = {
     'Playback starts and stops with the same button. There is no separate Stop button — tap it again and it stops.',
   'A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.':
     'Watt-hour and watt are not the same, and they are commonly confused.',
-  'A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak 600 wattot tud leadni — akkor sem, ha tele van.':
-    'The watt-hour (Wh) tells you HOW LONG it runs; the watt (W) tells you WHAT you can hang on it at all. Even a 2000 Wh unit will not start a 2000 W kettle if it can only deliver 600 W — not even when fully charged.',
+  'A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak 600 wattot tud leadni, akkor sem, ha tele van.':
+    'The watt-hour (Wh) tells you HOW LONG it runs; the watt (W) tells you WHAT you can hang on it at all. Even a 2000 Wh unit will not start a 2000 W kettle if it can only deliver 600 W, not even when fully charged.',
   'Helyszínenként: kik érkeznek oda, hány napra, és elég-e az ott lévő víz és élelem.':
     'Per location: who arrives there, for how many days, and whether the water and food there is enough.',
 
@@ -2526,7 +2526,7 @@ window.PP_FORD_SZOTAR.en = {
   'változó, felhős': 'variable, cloudy',
   'borult, esős': 'overcast, rainy',
   'nincs napelem': 'no solar panel',
-  'saját panel — megadom a wattot': 'my own panel — I enter the watts',
+  'saját panel: megadom a wattot': 'my own panel: I enter the watts',
   'Panel': 'Panel',
   'Milyen a ház': 'What the house is like',
   'Jól szigetelt (60 W/m²)': 'Well insulated (60 W/m²)',
@@ -3487,12 +3487,12 @@ window.PP_FORD_SZOTAR.en = {
   // tenylegesen MAGYARUL jelent meg az idegen nyelvu feluleten. A kulcsok a mero
   // kimenetebol valok (`store/pp-i18n-hiany.json`), nem kezzel gepelve.
   // Az ALLPOWERS-tetelknel a MARKANEV es a TIPUS valtozatlan, csak a leiras fordul.
-  '2 méter (145 MHz) — amatőr': '2 metres (145 MHz) — amateur',
-  '40 méter (7 MHz) — amatőr, rövidhullám': '40 metres (7 MHz) — amateur, shortwave',
-  '70 cm (435 MHz) — amatőr': '70 cm (435 MHz) — amateur',
-  '80 méter (3,6 MHz) — amatőr, rövidhullám': '80 metres (3.6 MHz) — amateur, shortwave',
-  'CB (27 MHz) — polgári sáv': 'CB (27 MHz) — citizens band',
-  'PMR446 (446 MHz) — engedély nélküli kézirádió': 'PMR446 (446 MHz) — licence-free handheld',
+  '2 méter (145 MHz): amatőr': '2 metres (145 MHz): amateur',
+  '40 méter (7 MHz): amatőr, rövidhullám': '40 metres (7 MHz): amateur, shortwave',
+  '70 cm (435 MHz): amatőr': '70 cm (435 MHz): amateur',
+  '80 méter (3,6 MHz): amatőr, rövidhullám': '80 metres (3.6 MHz): amateur, shortwave',
+  'CB (27 MHz): polgári sáv': 'CB (27 MHz): citizens band',
+  'PMR446 (446 MHz): engedély nélküli kézirádió': 'PMR446 (446 MHz): licence-free handheld',
   'ALLPOWERS B1000 bővítő akku (1152 Wh)': 'ALLPOWERS B1000 expansion battery (1152 Wh)',
   'ALLPOWERS B3000 bővítő akku (3168 Wh)': 'ALLPOWERS B3000 expansion battery (3168 Wh)',
   'ALLPOWERS P1800 (1024 Wh): 1024 Wh tárolt energia, 1800 W folyamatos kimenet': 'ALLPOWERS P1800 (1024 Wh): 1024 Wh stored energy, 1800 W continuous output',
@@ -3501,8 +3501,8 @@ window.PP_FORD_SZOTAR.en = {
   'ALLPOWERS SP012 (100 W, terepszínű)': 'ALLPOWERS SP012 (100 W, camouflage)',
   'Jegyzet rajzolása': 'Draw a note',
   '2100 kcal fejenként naponta. Járkálás, ház körüli teendők. Ez a nemzetközi vészhelyzeti tervezés alapszáma is.': '2100 kcal per person per day. Walking about, chores around the house. This is also the baseline figure used in international emergency planning.',
-  'A hatótávot HÁROM dolog dönti el, és a watt csak az egyik — rendszerint a legkisebb súlyú. A másik kettő: hogy MILYEN SÁVON adsz, és hogy MI van közted és a másik között. Ezért nem lehet egy rádióra egyetlen kilométer-számot mondani.': 'THREE things decide the range, and watts are only one of them — usually the least important. The other two: WHICH BAND you transmit on, and WHAT is between you and the other station. That is why no single kilometre figure can be given for a radio.',
-  'Írd be, amit tudsz — ami nincs a listán, azt add hozzá a végén. A kilogrammnál a SZÁRAZ tömeg számít (a rizs főzve nehezebb, de ugyanannyi kalória).': 'Enter what you know — add anything not on the list at the end. For kilograms the DRY weight counts (rice is heavier cooked, but has the same calories).',
+  'A hatótávot HÁROM dolog dönti el, és a watt csak az egyik, rendszerint a legkisebb súlyú. A másik kettő: hogy MILYEN SÁVON adsz, és hogy MI van közted és a másik között. Ezért nem lehet egy rádióra egyetlen kilométer-számot mondani.': 'THREE things decide the range, and watts are only one of them, usually the least important. The other two: WHICH BAND you transmit on, and WHAT is between you and the other station. That is why no single kilometre figure can be given for a radio.',
+  'Írd be, amit tudsz: ami nincs a listán, azt add hozzá a végén. A kilogrammnál a SZÁRAZ tömeg számít (a rizs főzve nehezebb, de ugyanannyi kalória).': 'Enter what you know: add anything not on the list at the end. For kilograms the DRY weight counts (rice is heavier cooked, but has the same calories).',
   'Magyarországon engedély nélkül használható, de a törvény MAXIMUM 0,5 wattot és gyári, nem cserélhető antennát enged. Ezért van, hogy a doboz 10 kilométert ígér, a valóság meg 1-3.': 'In Hungary it may be used without a licence, but the law allows a MAXIMUM of 0.5 watts and a factory-fitted, non-replaceable antenna. That is why the box promises 10 kilometres and reality gives 1-3.',
   'Nem fogyókúrás számoló. Azt mondja meg, hogy a KÉSZLETED hány napra elég, és mennyi hiányzik ahhoz a naphoz, ameddig ki akarod húzni. A napi szükséglet nem „normál" étkezés: vészhelyzetben a cél a működőképesség, nem a jóllakottság.': 'Not a weight-loss calculator. It tells you how many days YOUR STOCK will last, and how much is missing to reach the day you want to hold out to. The daily requirement is not a \'normal\' diet: in an emergency the goal is staying functional, not feeling full.',
 
@@ -8561,11 +8561,11 @@ Object.assign(window.PP_FORD_SZOTAR.en, {
   "Napi {nap} kWh hőigénnyel, összesen {ossz} kWh.": "With a heat demand of {nap} kWh a day, {ossz} kWh in total.",
   "{kg} kg gáz, ez {palack} darab 11,5 kilós palack": "{kg} kg of gas, that is {palack} × 11.5 kg cylinder",
   "PB-gázt zárt térben égetni életveszélyes lehet.": "Burning LPG in a closed space can be deadly.",
-  "Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés — nem elég percenként kinyitni az ablakot.": "Carbon monoxide forms, which is odourless and kills you in your sleep. You need a carbon monoxide detector and continuous ventilation: opening the window briefly now and then is not enough.",
+  "Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés: nem elég percenként kinyitni az ablakot.": "Carbon monoxide forms, which is odourless and kills you in your sleep. You need a carbon monoxide detector and continuous ventilation: opening the window briefly now and then is not enough.",
   "Párát is termel:": "It also produces moisture:",
   "minden elégetett kiló gázból másfél liter víz kerül a levegőbe. Ettől penészedik a fal, és hidegebbnek érzed a szobát.": "every kilogram of gas burned puts one and a half litres of water into the air. That makes the walls mouldy, and the room feels colder.",
   "Ez nem fér el egyszerre.": "This is too much at once.",
-  "A felsorolt fogyasztók együtt {w} wattot kérnek, a gép {max} wattot tud leadni. Nem attól múlik, hogy mekkora a wattórája — ennyit egyszerre nem bír. Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.": "Together, the listed devices draw {w} W, and the unit can deliver {max} W. It does not depend on its watt-hour capacity: it simply cannot supply that much at once. You need either a more powerful unit or you must not run them all at the same time.",
+  "A felsorolt fogyasztók együtt {w} wattot kérnek, a gép {max} wattot tud leadni. Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír. Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.": "Together, the listed devices draw {w} W, and the unit can deliver {max} W. It does not depend on its watt-hour capacity: it simply cannot supply that much at once. You need either a more powerful unit or you must not run them all at the same time.",
   "Az indulási áram kiviheti.": "The starting surge can trip it.",
   "A folyamatos fogyasztás belefér, de a motoros készülék induláskor kb. {w} wattot húz pár másodpercig, a gép {max} wattos. Ilyenkor a gép lekapcsol, pedig „papíron belefért volna\".": "The continuous load fits, but a motorised appliance draws about {w} W for a few seconds when it starts, and the unit is rated {max} W. Then the unit shuts off, even though it “should have fit on paper”.",
   "{napra} {wh} Wh valóban felhasználható energia kell": "For {napra} you need {wh} Wh of truly usable energy",
@@ -8584,7 +8584,7 @@ Object.assign(window.PP_FORD_SZOTAR.en, {
   "Ez nagyjából {psh} napfényórának felel meg, tehát napi kb. {wh} Wh jön be. A névleges teljesítmény 70 százalékával számolunk: az állásszög, a hő és a töltésvezérlő mind levesz belőle.": "That is roughly {psh} hours of full sun, so about {wh} Wh a day comes in. We count on 70 percent of the nominal output: the angle, the heat and the charge controller all take some away.",
   "{az}{nev} teletöltése ilyen időben {ido}": "Fully charging {nev} in such weather takes {ido}",
   ", ha közben nem használod.": ", if you do not use it in the meantime.",
-  "A napelem naponta {n} wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó — de csak amíg süt: két borús nap {m} wattórát vinne el a tartalékból.": "The solar panel gives {n} Wh more per day than you use. That is self-sustaining, but only while the sun shines: two overcast days would take {m} Wh out of the reserve.",
+  "A napelem naponta {n} wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap {m} wattórát vinne el a tartalékból.": "The solar panel gives {n} Wh more per day than you use. That is self-sustaining, but only while the sun shines: two overcast days would take {m} Wh out of the reserve.",
   "Ennyi ideig tart {az}{nev} ezzel a listával.": "This is how long {nev} lasts with this list.",
   "{nev}: {wh} Wh tárolt energia, {w} W folyamatos kimenet": "{nev}: {wh} Wh of stored energy, {w} W continuous output",
   "{nev}: {wh} Wh tárolt energia, a kimenet az inverteren múlik": "{nev}: {wh} Wh of stored energy, the output depends on the inverter",
@@ -8617,23 +8617,23 @@ Object.assign(window.PP_FORD_SZOTAR.en, {
   "A sávon maximum 0,5 watt engedélyezett, gyári antennával. A számot kiszámoltuk, de egy erősebb adóval a saját frekvenciádon te zavarod meg azokat, akikkel beszélni akarsz.": "On this band a maximum of 0.5 watts is allowed, with the factory antenna. We calculated the number, but with a stronger transmitter on your own frequency you are the one disturbing the very people you want to talk to.",
   "Ez a teljesítmény LoRa-n nem legális.": "This power is not legal on LoRa.",
   "A 868 MHz-es sávon legfeljebb 0,5 watt (a 869,4-869,65 MHz-es alsávon), máshol 25 mW engedélyezett.": "On the 868 MHz band at most 0.5 watts are allowed (on the 869.4-869.65 MHz sub-band), elsewhere 25 mW.",
-  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető — és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "To use {sav} you need an exam and a call sign. The exam can be taken in advance — and that is exactly the point: in an emergency it is too late to start.",
+  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "To use {sav} you need an exam and a call sign. The exam can be taken in advance, and that is exactly the point: in an emergency it is too late to start.",
   "{also}–{felso} km": "{also}–{felso} km",
   "Ennyire várható összeköttetés {sav}-on, {terep} terepen, {w} watttal, {h1} és {h2} méter antennamagassággal.": "Expected range on {sav}, terrain: {terep}, with {w} watts and antenna heights of {h1} and {h2} metres.",
-  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged — a kettő közül a kisebbik számít.": "Your line of sight is {ralatas} km, and terrain and power allow {terep} km — the smaller of the two counts.",
-  "{cel} kilométerre ezen a sávon a teljesítmény nem elég — bármennyi.": "At {cel} kilometres on this band, power is not enough — no matter how much.",
+  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Your line of sight is {ralatas} km, and terrain and power allow {terep} km: the smaller of the two counts.",
+  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "At {cel} kilometres on this band, power is not enough, no matter how much.",
   "A rálátásod {ralatas} kilométer, és a Föld görbülete mögé a VHF/UHF jel nem hajlik be. Amin múlik: {mag} (menj fel egy dombra vagy tedd fel az antennát), {atj}, vagy {alsav} (CB vagy rövidhullám).": "Your line of sight is {ralatas} kilometres, and VHF/UHF signals do not bend behind the curvature of the Earth. What it depends on: {mag} (go up a hill or raise the antenna), a {atj}, or a {alsav} (CB or shortwave).",
   "magasság": "height",
   "átjátszó": "repeater",
   "alacsonyabb sáv": "lower band",
   "{cel} kilométerhez kb. {kw} watt kellene": "For {cel} kilometres you would need about {kw} watts",
-  "ezen a sávon és ezen a terepen — ami már nem kézirádió-kategória, és rendszerint olcsóbb feljebb vinni az antennát.": "on this band and this terrain — which is no longer handheld-radio territory, and it is usually cheaper to raise the antenna.",
+  "ezen a sávon és ezen a terepen, ami már nem kézirádió-kategória, és rendszerint olcsóbb feljebb vinni az antennát.": "on this band and this terrain, which is no longer handheld-radio territory, and it is usually cheaper to raise the antenna.",
   "ezen a sávon és ezen a terepen.": "on this band and this terrain.",
   "Amin most múlik: {korlat}.": "What it depends on now: {korlat}.",
   "A watt a leggyengébb eszközöd.": "Watts are your weakest tool.",
-  "A távolság a teljesítmény negyedik gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett antenna rendszerint többet ad, mint a teljesítmény megduplázása — és nem fogyaszt.": "Range grows with the fourth root of the power: four times the watts gives one and a half times the distance. An antenna raised by one metre usually gives more than doubling the power — and it uses no energy.",
+  "A távolság a teljesítmény negyedik gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett antenna rendszerint többet ad, mint a teljesítmény megduplázása, és nem fogyaszt.": "Range grows with the fourth root of the power: four times the watts gives one and a half times the distance. An antenna raised by one metre usually gives more than doubling the power, and it uses no energy.",
   "Rövidhullámon ez a szám csak a talajhullám.": "On shortwave this number is only the ground wave.",
-  "A 7 és a 3,6 megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi — arra terjedési előrejelzés kell.": "The real range of the 7 and 3.6 megahertz bands comes from the ionosphere: from 100 to several thousand kilometres, depending on the time of day and sunspot activity. This calculator does not model that — you need a propagation forecast for it.",
+  "A 7 és a 3,6 megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi: arra terjedési előrejelzés kell.": "The real range of the 7 and 3.6 megahertz bands comes from the ionosphere: from 100 to several thousand kilometres, depending on the time of day and sunspot activity. This calculator does not model that: you need a propagation forecast for it.",
 });
 
 // WL reading plan, design D (Boss TG 40942, card 21a392b9): streak unit for weekly plans + the per-day mark button

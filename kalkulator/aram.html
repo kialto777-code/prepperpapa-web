@@ -340,7 +340,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <p class="note"><b>A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.</b>
         A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán
         ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak
-        600 wattot tud leadni — akkor sem, ha tele van.</p>
+        600 wattot tud leadni, akkor sem, ha tele van.</p>
 
       <label style="margin-top:14px">Mit üzemeltetnél? (hány darab · watt · naponta mennyit)</label>
       <div id="araFogyLista" class="arafogy"></div>
@@ -484,7 +484,7 @@ const ARA_PANELEK = [
   {id:'sp035', nev:'ALLPOWERS SP035 (200 W)',          w:200, ap:'allpowers-sp035-foldable-solar-panel-200w'},
   {id:'sp037', nev:'ALLPOWERS SP037 (400 W)',          w:400, ap:'allpowers-sp037-portable-solar-panel-400w'},
   {id:'sp039', nev:'ALLPOWERS SP039 (600 W)',          w:600, ap:'allpowers-sp039-600w-monocrystalline-portable-solar-panel'},
-  {id:'sajat', nev:'saját panel — megadom a wattot',   w:0},
+  {id:'sajat', nev:'saját panel: megadom a wattot',   w:0},
 ];
 
 function araNapelemEpit(){
@@ -693,7 +693,7 @@ $('araSzamol').onclick = ()=>{
   if(r.maxW>0 && r.csucsW>r.maxW){
     fig += '<p class="note koordfigy"><b>Ez nem fér el egyszerre.</b> A felsorolt fogyasztók együtt '
       + Math.round(r.csucsW)+' wattot kérnek, a gép '+r.maxW+' wattot tud leadni. '
-      + 'Nem attól múlik, hogy mekkora a wattórája — ennyit egyszerre nem bír. '
+      + 'Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír. '
       + 'Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.</p>';
   } else if(r.maxW>0 && r.induloW>r.maxW){
     fig += '<p class="note koordfigy"><b>Az indulási áram kiviheti.</b> A folyamatos fogyasztás belefér, '
@@ -720,7 +720,7 @@ $('araSzamol').onclick = ()=>{
 
   el.innerHTML='<div class="koorddoboz"><p class="eginagy">'+fej+'</p>'
     + '<p class="note">'+(r.napok===Infinity
-        ? 'A napelem naponta '+Math.round(-r.nettoNap)+' wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó — de csak amíg süt: két borús nap '+Math.round(2*r.napiWh)+' wattórát vinne el a tartalékból.'
+        ? 'A napelem naponta '+Math.round(-r.nettoNap)+' wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap '+Math.round(2*r.napiWh)+' wattórát vinne el a tartalékból.'
         : 'Ennyi ideig tart '+ppNevelo(r.nev)+r.nev+' ezzel a listával.')+'</p>'
     + fig
     + '<p class="note"><b>Napi fogyasztás: '+Math.round(r.napiWh)+' Wh</b>'

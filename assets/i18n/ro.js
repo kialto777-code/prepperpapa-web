@@ -312,7 +312,7 @@ window.PP_FORD_SZOTAR.ro = {
   "Visszatöltöd a többi adatot a Token tárca és a Gerah nélkül?": "Restaurezi restul datelor fără portofelul de tokenuri și Gerah?",
   // ===== 2026-10-26 v43.386 (tester #84): water purification, ice-cold water + altitude bands =====
   "Buzgó forrás {perc} percig.": "Fierbere în clocot {perc} min.",
-  "Buzgó forrás {perc} percig — kétezer méter felett vagy, ott hosszabb kell, mert alacsonyabb a forráspont.": "Fierbere în clocot {perc} min — ești peste două mii de metri, acolo durează mai mult, pentru că punctul de fierbere e mai jos.",
+  "Buzgó forrás {perc} percig: kétezer méter felett vagy, ott hosszabb kell, mert alacsonyabb a forráspont.": "Fierbere în clocot {perc} min: ești peste două mii de metri, acolo durează mai mult, pentru că punctul de fierbere e mai jos.",
   "{liter} liter tiszta vízhez {csepp} csepp {hipo} százalékos hipó, ami körülbelül {ml} milliliter.": "Pentru {liter} litri de apă limpede: {csepp} picături de clor (hipoclorit) {hipo} la sută, aproximativ {ml} mililitri.",
   "{liter} liter zavaros vízhez {csepp} csepp {hipo} százalékos hipó, ami körülbelül {ml} milliliter.": "Pentru {liter} litri de apă tulbure: {csepp} picături de clor (hipoclorit) {hipo} la sută, aproximativ {ml} mililitri.",
   "Keverd el, várj {perc} percet, és utána is enyhén klóros szagúnak kell lennie.": "Amestecă, așteaptă {perc} minute; după aceea trebuie să miroasă încă ușor a clor.",
@@ -471,7 +471,7 @@ window.PP_FORD_SZOTAR.ro = {
   "Kikapcsolva a szoba minden tagjának.": "Dezactivat pentru toți membrii camerei.",
   "A szoba gazdája kapcsolja be; ilyenkor minden tag telefonja magától átküldi ide a Gerah-könyvét, és innen fogadja a többiekét. A szoba minden tagja látja a Gerah-mozgásokat.": "O activează administratorul camerei; atunci telefonul fiecărui membru trimite automat aici registrul Gerah și le primește pe ale celorlalți. Toți membrii văd mișcările Gerah.",
   // ===== 2026-10-11 22:2x: LoRa a radio-kalkulatorban =====
-  "LoRa (868 MHz) — engedély nélküli adatrádió": "LoRa (868 MHz) — radio de date fără licență",
+  "LoRa (868 MHz): engedély nélküli adatrádió": "LoRa (868 MHz): radio de date fără licență",
   "Engedély nélkül használható: alapból 25 mW, a 869,4-869,65 MHz-es alsávon 500 mW, korlátozott adásidővel. Nem beszéd, hanem rövid szöveges üzenet; cserébe kis teljesítménnyel is kilométereket visz, mert a zaj alatt is vesz. A telefon nem tud LoRát: egy LoRa-egység kell, amihez a telefon Bluetooth-on csatlakozik.": "Fără licență: implicit 25 mW, pe subbanda 869,4-869,65 MHz 500 mW, cu timp de emisie limitat. Nu voce, ci mesaje text scurte; în schimb acoperă kilometri cu putere mică, pentru că recepționează sub zgomot. Telefonul nu are LoRa: e nevoie de o unitate LoRa la care telefonul se conectează prin Bluetooth.",
   // ===== 2026-10-11 21:4x: gira minusz-hatar =====
   "ennyit fizethetsz most": "poți plăti acum",
@@ -841,8 +841,8 @@ window.PP_FORD_SZOTAR.ro = {
     "Nu încap simultan. Consumatorii enumerați cer împreună",
   "wattot kérnek, a gép":
     "wați, aparatul",
-  "Nem attól múlik, hogy mekkora a wattórája — ennyit egyszerre nem bír.":
-    "Nu depinde de câți wattori are — atât nu duce simultan.",
+  "Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír.":
+    "Nu depinde de câți wattori are: atât nu duce simultan.",
   "Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.":
     "Ori îți trebuie un aparat mai puternic, ori nu trebuie să funcționeze toate deodată.",
   "Az indulási áram kiviheti. A folyamatos fogyasztás belefér,":
@@ -869,8 +869,8 @@ window.PP_FORD_SZOTAR.ro = {
     "Acestea ar fi suficiente pentru această listă:",
   "A napelem naponta":
     "Panoul solar dă zilnic cu",
-  "wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó — de csak amíg süt: két borús nap":
-    "wattori mai mult decât consumi. Așa e autosuficient — dar doar cât e soare: două zile înnorate",
+  "wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap":
+    "wattori mai mult decât consumi. Așa e autosuficient, dar doar cât e soare: două zile înnorate",
   "wattórát vinne el a tartalékból.":
     "wattori ar lua din rezervă.",
   "ezzel a listával.":
@@ -1023,8 +1023,8 @@ window.PP_FORD_SZOTAR.ro = {
     "Asta există.",
   "Ehhez a készlet kevés.":
     "Pentru asta proviziile sunt prea puține.",
-  "A gyerekekkel a felnőtt adag 60 százalékával számoltunk — ez átlag,":
-    "Pentru copii am calculat cu 60 la sută din porția unui adult — e o medie,",
+  "A gyerekekkel a felnőtt adag 60 százalékával számoltunk: ez átlag,":
+    "Pentru copii am calculat cu 60 la sută din porția unui adult: e o medie,",
   "egy tizenkét éves többet eszik egy hároméves(nél). A kalória nem minden:":
     "un copil de doisprezece ani mănâncă mai mult decât unul de trei. Caloriile nu sunt totul:",
   "fehérje, só és zsír nélkül a puszta kalória pár hét alatt legyengít, és a":
@@ -1035,8 +1035,8 @@ window.PP_FORD_SZOTAR.ro = {
     "Apa nu e inclusă în această cifră și se termină mai repede.",
   "Élelem nélkül hetekig el lehet lenni, víz nélkül napokig. Ha a készletet tervezed,":
     "Fără mâncare se poate rezista săptămâni, fără apă doar zile. Dacă îți planifici proviziile,",
-  "a vízzel kezdd — arra külön kalkulátor van.":
-    "începe cu apa — pentru asta există un calculator separat.",
+  "a vízzel kezdd: arra külön kalkulátor van.":
+    "începe cu apa: pentru asta există un calculator separat.",
   "Ez a teljesítmény PMR446-on nem legális. A sávon":
     "Această putere nu e legală pe PMR446. Pe această bandă",
   "maximum 0,5 watt engedélyezett, gyári antennával. A számot kiszámoltuk, de egy":
@@ -1047,14 +1047,14 @@ window.PP_FORD_SZOTAR.ro = {
     "Această bandă necesită licență.",
   "használatához":
     "pentru folosire",
-  "vizsga és hívójel kell. A vizsga előre megszerezhető — és pont ez a lényeg:":
-    "îți trebuie examen și indicativ. Examenul se poate lua din timp — și exact asta e ideea:",
+  "vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg:":
+    "îți trebuie examen și indicativ. Examenul se poate lua din timp, și exact asta e ideea:",
   "egy vészhelyzetben már késő elkezdeni.":
     "într-o situație de urgență e deja prea târziu să începi.",
   "kilométerre ezen a sávon a teljesítmény":
     "kilometri, pe această bandă puterea",
-  "nem elég — bármennyi. A rálátásod":
-    "nu ajunge — oricât ar fi. Vizibilitatea ta directă e de",
+  "nem elég, bármennyi. A rálátásod":
+    "nu ajunge, oricât ar fi. Vizibilitatea ta directă e de",
   "kilométer, és a Föld görbülete":
     "kilometri, iar după curbura Pământului",
   "mögé a VHF/UHF jel nem hajlik be. Amin múlik: magasság (menj fel egy dombra vagy":
@@ -1079,20 +1079,20 @@ window.PP_FORD_SZOTAR.ro = {
     "Vizibilitatea ta directă",
   "km, a terep és a teljesítmény":
     "km, terenul și puterea",
-  "km-t enged — a kettő közül a kisebbik számít.":
-    "km permit — contează cea mai mică dintre ele.",
+  "km-t enged: a kettő közül a kisebbik számít.":
+    "km permit: contează cea mai mică dintre ele.",
   "A watt a leggyengébb eszközöd. A távolság a teljesítmény negyedik":
     "Wații sunt unealta ta cea mai slabă. Distanța crește cu rădăcina a patra",
   "gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett":
     "a puterii: de patru ori mai mulți wați dau o distanță de o dată și jumătate mai mare. O antenă ridicată cu un metru",
-  "antenna rendszerint többet ad, mint a teljesítmény megduplázása — és nem fogyaszt.":
-    "aduce de obicei mai mult decât dublarea puterii — și nu consumă.",
+  "antenna rendszerint többet ad, mint a teljesítmény megduplázása, és nem fogyaszt.":
+    "aduce de obicei mai mult decât dublarea puterii, și nu consumă.",
   "Rövidhullámon ez a szám csak a talajhullám. A 7 és a 3,6":
     "Pe unde scurte cifra asta e doar unda de sol. Raza reală a benzilor de 7 și 3,6",
   "megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől":
     "megahertzi o dă ionosfera: în funcție de momentul zilei și de activitatea petelor solare",
-  "függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi — arra":
-    "de la 100 până la mii de kilometri. Calculatorul nu modelează asta — pentru asta",
+  "függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi: arra":
+    "de la 100 până la mii de kilometri. Calculatorul nu modelează asta: pentru asta",
   "terjedési előrejelzés kell.":
     "îți trebuie o prognoză de propagare.",
   "Tölts ki minden mezőt.":
@@ -1107,8 +1107,8 @@ window.PP_FORD_SZOTAR.ro = {
     "kg de gaz, adică",
   "darab 11,5 kilós palack":
     "butelii de 11,5 kg",
-  "PB-gázt zárt térben égetni életveszélyes lehet. Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés — nem elég percenként kinyitni az ablakot.":
-    "Arderea GPL-ului într-un spațiu închis poate fi mortală. Se formează monoxid de carbon, care e inodor și te omoară în somn. Îți trebuie un detector de monoxid de carbon și aerisire continuă — nu ajunge să deschizi geamul din când în când.",
+  "PB-gázt zárt térben égetni életveszélyes lehet. Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés: nem elég percenként kinyitni az ablakot.":
+    "Arderea GPL-ului într-un spațiu închis poate fi mortală. Se formează monoxid de carbon, care e inodor și te omoară în somn. Îți trebuie un detector de monoxid de carbon și aerisire continuă: nu ajunge să deschizi geamul din când în când.",
   "Párát is termel: minden elégetett kiló gázból másfél liter víz kerül a levegőbe. Ettől penészedik a fal, és hidegebbnek érzed a szobát.":
     "Produce și umezeală: din fiecare kilogram de gaz ars ajunge în aer un litru și jumătate de apă. De la asta mucegăiește peretele și simți camera mai rece.",
   "Palackot soha ne tarts a lakótérben tartalékként, és ne a fűtés mellett.":
@@ -2163,7 +2163,7 @@ window.PP_FORD_SZOTAR.ro = {
   "A kód alatti betűsor UGYANEZ az adat. Faxon a képet küldd, morzével a betűsort.": "Șirul de caractere de sub cod conține ACELEAȘI date. Prin fax trimite imaginea, prin Morse șirul de caractere.",
   "A lejátszás ugyanazzal a gombbal indul és áll. Nincs külön Állj gomb — ha újra rákoppintasz, leáll.": "Redarea pornește și se oprește cu același buton. Nu există un buton Stop separat — dacă atingi din nou, se oprește.",
   "A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.": "Wattora și wattul nu sunt același lucru, iar acestea se confundă adesea.",
-  "A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak 600 wattot tud leadni — akkor sem, ha tele van.": "Wattora (Wh) spune CÂT TIMP funcționează; wattul (W) spune CE poți conecta în general. Nici un aparat de 2000 de wattore nu pornește un fierbător de 2000 de wați dacă poate livra doar 600 de wați — nici măcar plin.",
+  "A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak 600 wattot tud leadni, akkor sem, ha tele van.": "Wattora (Wh) spune CÂT TIMP funcționează; wattul (W) spune CE poți conecta în general. Nici un aparat de 2000 de wattore nu pornește un fierbător de 2000 de wați dacă poate livra doar 600 de wați, nici măcar plin.",
   "Helyszínenként: kik érkeznek oda, hány napra, és elég-e az ott lévő víz és élelem.": "Pentru fiecare loc: cine ajunge acolo, pentru câte zile și dacă ajung apa și hrana de acolo.",
   "Telepítés a kezdőképernyőre": "Adaugă la ecranul principal",
   "Nemzetközi vészjelzés Morzéval: SOS (··· ─── ···), folyamatosan ismételve. Fénnyel, hang nélkül — a hangjelzés lent külön van, mert az mást tud.": "Semnal internațional de urgență în Morse: SOS (··· ─── ···), repetat continuu. Cu lumină, fără sunet — semnalul sonor este separat mai jos, pentru că face altceva.",
@@ -2412,7 +2412,7 @@ window.PP_FORD_SZOTAR.ro = {
   "változó, felhős": "variabil, noros",
   "borult, esős": "acoperit, ploios",
   "nincs napelem": "fără panou solar",
-  "saját panel — megadom a wattot": "panoul meu — introduc wații",
+  "saját panel: megadom a wattot": "panoul meu: introduc wații",
   "Panel": "Panou",
   "Milyen a ház": "Cum este casa",
   "Jól szigetelt (60 W/m²)": "Bine izolată (60 W/m²)",
@@ -3155,12 +3155,12 @@ window.PP_FORD_SZOTAR.ro = {
   // tenylegesen MAGYARUL jelent meg az idegen nyelvu feluleten. A kulcsok a mero
   // kimenetebol valok (`store/pp-i18n-hiany.json`), nem kezzel gepelve.
   // Az ALLPOWERS-tetelknel a MARKANEV es a TIPUS valtozatlan, csak a leiras fordul.
-  "2 méter (145 MHz) — amatőr": "2 metri (145 MHz) — radioamatori",
-  "40 méter (7 MHz) — amatőr, rövidhullám": "40 de metri (7 MHz) — radioamatori, unde scurte",
-  "70 cm (435 MHz) — amatőr": "70 cm (435 MHz) — radioamatori",
-  "80 méter (3,6 MHz) — amatőr, rövidhullám": "80 de metri (3,6 MHz) — radioamatori, unde scurte",
-  "CB (27 MHz) — polgári sáv": "CB (27 MHz) — banda cetățenească",
-  "PMR446 (446 MHz) — engedély nélküli kézirádió": "PMR446 (446 MHz) — stație portabilă fără licență",
+  "2 méter (145 MHz): amatőr": "2 metri (145 MHz): radioamatori",
+  "40 méter (7 MHz): amatőr, rövidhullám": "40 de metri (7 MHz): radioamatori, unde scurte",
+  "70 cm (435 MHz): amatőr": "70 cm (435 MHz): radioamatori",
+  "80 méter (3,6 MHz): amatőr, rövidhullám": "80 de metri (3,6 MHz): radioamatori, unde scurte",
+  "CB (27 MHz): polgári sáv": "CB (27 MHz): banda cetățenească",
+  "PMR446 (446 MHz): engedély nélküli kézirádió": "PMR446 (446 MHz): stație portabilă fără licență",
   "ALLPOWERS B1000 bővítő akku (1152 Wh)": "ALLPOWERS B1000 acumulator de extensie (1152 Wh)",
   "ALLPOWERS B3000 bővítő akku (3168 Wh)": "ALLPOWERS B3000 acumulator de extensie (3168 Wh)",
   "ALLPOWERS P1800 (1024 Wh): 1024 Wh tárolt energia, 1800 W folyamatos kimenet": "ALLPOWERS P1800 (1024 Wh): 1024 Wh energie stocată, 1800 W putere continuă",
@@ -3169,8 +3169,8 @@ window.PP_FORD_SZOTAR.ro = {
   "ALLPOWERS SP012 (100 W, terepszínű)": "ALLPOWERS SP012 (100 W, camuflaj)",
   "Jegyzet rajzolása": "Desenează o notiță",
   "2100 kcal fejenként naponta. Járkálás, ház körüli teendők. Ez a nemzetközi vészhelyzeti tervezés alapszáma is.": "2100 kcal de persoană pe zi. Mers prin casă, treburi în jurul casei. Este și cifra de bază a planificării internaționale de urgență.",
-  "A hatótávot HÁROM dolog dönti el, és a watt csak az egyik — rendszerint a legkisebb súlyú. A másik kettő: hogy MILYEN SÁVON adsz, és hogy MI van közted és a másik között. Ezért nem lehet egy rádióra egyetlen kilométer-számot mondani.": "Raza de acțiune este decisă de TREI lucruri, iar wații sunt doar unul dintre ele — de obicei cel mai puțin important. Celelalte două: pe CE BANDĂ emiți și CE se află între tine și celălalt. De aceea nu se poate da o singură cifră în kilometri pentru o stație.",
-  "Írd be, amit tudsz — ami nincs a listán, azt add hozzá a végén. A kilogrammnál a SZÁRAZ tömeg számít (a rizs főzve nehezebb, de ugyanannyi kalória).": "Scrie ce știi — ce nu e pe listă, adaugă la sfârșit. La kilograme contează masa USCATĂ (orezul fiert e mai greu, dar are aceleași calorii).",
+  "A hatótávot HÁROM dolog dönti el, és a watt csak az egyik, rendszerint a legkisebb súlyú. A másik kettő: hogy MILYEN SÁVON adsz, és hogy MI van közted és a másik között. Ezért nem lehet egy rádióra egyetlen kilométer-számot mondani.": "Raza de acțiune este decisă de TREI lucruri, iar wații sunt doar unul dintre ele, de obicei cel mai puțin important. Celelalte două: pe CE BANDĂ emiți și CE se află între tine și celălalt. De aceea nu se poate da o singură cifră în kilometri pentru o stație.",
+  "Írd be, amit tudsz: ami nincs a listán, azt add hozzá a végén. A kilogrammnál a SZÁRAZ tömeg számít (a rizs főzve nehezebb, de ugyanannyi kalória).": "Scrie ce știi: ce nu e pe listă, adaugă la sfârșit. La kilograme contează masa USCATĂ (orezul fiert e mai greu, dar are aceleași calorii).",
   "Magyarországon engedély nélkül használható, de a törvény MAXIMUM 0,5 wattot és gyári, nem cserélhető antennát enged. Ezért van, hogy a doboz 10 kilométert ígér, a valóság meg 1-3.": "În Ungaria poate fi folosit fără licență, dar legea permite MAXIMUM 0,5 wați și o antenă din fabrică, neînlocuibilă. De aceea cutia promite 10 kilometri, iar realitatea este 1-3.",
   "Nem fogyókúrás számoló. Azt mondja meg, hogy a KÉSZLETED hány napra elég, és mennyi hiányzik ahhoz a naphoz, ameddig ki akarod húzni. A napi szükséglet nem „normál\" étkezés: vészhelyzetben a cél a működőképesség, nem a jóllakottság.": "Nu este un calculator de slăbit. Îți spune pentru câte zile ajunge REZERVA TA și cât lipsește până în ziua până la care vrei să reziști. Necesarul zilnic nu este o alimentație 'normală': în situație de urgență scopul este să rămâi funcțional, nu sătul.",
 
@@ -8197,11 +8197,11 @@ Object.assign(window.PP_FORD_SZOTAR.ro, {
   "Napi {nap} kWh hőigénnyel, összesen {ossz} kWh.": "Cu o necesitate de căldură de {nap} kWh pe zi, în total {ossz} kWh.",
   "{kg} kg gáz, ez {palack} darab 11,5 kilós palack": "{kg} kg de gaz, adică {palack} × butelie de 11.5 kg",
   "PB-gázt zárt térben égetni életveszélyes lehet.": "Arderea gazului GPL într-un spațiu închis poate fi mortală.",
-  "Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés — nem elég percenként kinyitni az ablakot.": "Se formează monoxid de carbon, care este inodor și te omoară în somn. Ai nevoie de un detector de monoxid de carbon și de ventilație continuă: nu ajunge să deschizi fereastra scurt din când în când.",
+  "Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés: nem elég percenként kinyitni az ablakot.": "Se formează monoxid de carbon, care este inodor și te omoară în somn. Ai nevoie de un detector de monoxid de carbon și de ventilație continuă: nu ajunge să deschizi fereastra scurt din când în când.",
   "Párát is termel:": "Produce și umezeală:",
   "minden elégetett kiló gázból másfél liter víz kerül a levegőbe. Ettől penészedik a fal, és hidegebbnek érzed a szobát.": "din fiecare kilogram de gaz ars ajunge în aer un litru și jumătate de apă. De aceea mucegăiesc pereții, iar camera pare mai rece.",
   "Ez nem fér el egyszerre.": "Este prea mult deodată.",
-  "A felsorolt fogyasztók együtt {w} wattot kérnek, a gép {max} wattot tud leadni. Nem attól múlik, hogy mekkora a wattórája — ennyit egyszerre nem bír. Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.": "Aparatele din listă cer împreună {w} W, iar stația poate livra {max} W. Nu depinde de capacitatea în wattore: pur și simplu nu rezistă atât deodată. Ai nevoie fie de o stație mai puternică, fie să nu le folosești pe toate în același timp.",
+  "A felsorolt fogyasztók együtt {w} wattot kérnek, a gép {max} wattot tud leadni. Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír. Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.": "Aparatele din listă cer împreună {w} W, iar stația poate livra {max} W. Nu depinde de capacitatea în wattore: pur și simplu nu rezistă atât deodată. Ai nevoie fie de o stație mai puternică, fie să nu le folosești pe toate în același timp.",
   "Az indulási áram kiviheti.": "Curentul de pornire îl poate scoate din funcțiune.",
   "A folyamatos fogyasztás belefér, de a motoros készülék induláskor kb. {w} wattot húz pár másodpercig, a gép {max} wattos. Ilyenkor a gép lekapcsol, pedig „papíron belefért volna\".": "Consumul continuu se încadrează, dar aparatul cu motor trage la pornire cca {w} W câteva secunde, iar stația are {max} W. Atunci stația se oprește, deși „pe hârtie ar fi încăput”.",
   "{napra} {wh} Wh valóban felhasználható energia kell": "Pentru {napra} sunt necesare {wh} Wh de energie cu adevărat utilizabilă",
@@ -8220,7 +8220,7 @@ Object.assign(window.PP_FORD_SZOTAR.ro, {
   "Ez nagyjából {psh} napfényórának felel meg, tehát napi kb. {wh} Wh jön be. A névleges teljesítmény 70 százalékával számolunk: az állásszög, a hő és a töltésvezérlő mind levesz belőle.": "Asta echivalează cu aproximativ {psh} ore de soare plin, deci intră zilnic cca {wh} Wh. Socotim 70 la sută din puterea nominală: unghiul, căldura și controlerul de încărcare scad toate din ea.",
   "{az}{nev} teletöltése ilyen időben {ido}": "Încărcarea completă a {nev} pe un asemenea timp durează {ido}",
   ", ha közben nem használod.": ", dacă nu îl folosești între timp.",
-  "A napelem naponta {n} wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó — de csak amíg süt: két borús nap {m} wattórát vinne el a tartalékból.": "Panoul solar produce zilnic cu {n} Wh mai mult decât consumi. Se menține singur, dar doar cât timp strălucește soarele: două zile noroase ar lua {m} Wh din rezervă.",
+  "A napelem naponta {n} wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap {m} wattórát vinne el a tartalékból.": "Panoul solar produce zilnic cu {n} Wh mai mult decât consumi. Se menține singur, dar doar cât timp strălucește soarele: două zile noroase ar lua {m} Wh din rezervă.",
   "Ennyi ideig tart {az}{nev} ezzel a listával.": "Atât ține {nev} cu această listă.",
   "{nev}: {wh} Wh tárolt energia, {w} W folyamatos kimenet": "{nev}: {wh} Wh energie stocată, {w} W putere continuă",
   "{nev}: {wh} Wh tárolt energia, a kimenet az inverteren múlik": "{nev}: {wh} Wh energie stocată, puterea depinde de invertor",
@@ -8253,23 +8253,23 @@ Object.assign(window.PP_FORD_SZOTAR.ro, {
   "A sávon maximum 0,5 watt engedélyezett, gyári antennával. A számot kiszámoltuk, de egy erősebb adóval a saját frekvenciádon te zavarod meg azokat, akikkel beszélni akarsz.": "Pe această bandă sunt permiși maximum 0,5 wați, cu antenă originală. Am calculat cifra, dar cu un emițător mai puternic, pe propria frecvență îi perturbi chiar pe cei cu care vrei să vorbești.",
   "Ez a teljesítmény LoRa-n nem legális.": "Această putere nu e legală pe LoRa.",
   "A 868 MHz-es sávon legfeljebb 0,5 watt (a 869,4-869,65 MHz-es alsávon), máshol 25 mW engedélyezett.": "Pe banda de 868 MHz sunt permiși cel mult 0,5 wați (pe subbanda 869,4-869,65 MHz), în rest 25 mW.",
-  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető — és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Pentru folosirea {sav} îți trebuie examen și indicativ. Examenul se poate lua din timp — și exact asta e ideea: într-o situație de urgență e deja prea târziu să începi.",
+  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Pentru folosirea {sav} îți trebuie examen și indicativ. Examenul se poate lua din timp, și exact asta e ideea: într-o situație de urgență e deja prea târziu să începi.",
   "{also}–{felso} km": "{also}–{felso} km",
   "Ennyire várható összeköttetés {sav}-on, {terep} terepen, {w} watttal, {h1} és {h2} méter antennamagassággal.": "Legătură estimată pe {sav}, teren: {terep}, cu {w} wați și antene la {h1} și {h2} metri înălțime.",
-  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged — a kettő közül a kisebbik számít.": "Vizibilitatea ta directă e de {ralatas} km, iar terenul și puterea permit {terep} km — contează cea mai mică dintre cele două.",
-  "{cel} kilométerre ezen a sávon a teljesítmény nem elég — bármennyi.": "La {cel} kilometri, pe această bandă puterea nu ajunge — oricât ar fi.",
+  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Vizibilitatea ta directă e de {ralatas} km, iar terenul și puterea permit {terep} km: contează cea mai mică dintre cele două.",
+  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "La {cel} kilometri, pe această bandă puterea nu ajunge, oricât ar fi.",
   "A rálátásod {ralatas} kilométer, és a Föld görbülete mögé a VHF/UHF jel nem hajlik be. Amin múlik: {mag} (menj fel egy dombra vagy tedd fel az antennát), {atj}, vagy {alsav} (CB vagy rövidhullám).": "Vizibilitatea ta directă e de {ralatas} kilometri, iar după curbura Pământului semnalul VHF/UHF nu se curbează. De ce depinde: {mag} (urcă pe un deal sau pune antena sus), {atj} sau o {alsav} (CB sau unde scurte).",
   "magasság": "înălțime",
   "átjátszó": "repetor",
   "alacsonyabb sáv": "bandă mai joasă",
   "{cel} kilométerhez kb. {kw} watt kellene": "Pentru {cel} kilometri ar fi nevoie de cca {kw} wați",
-  "ezen a sávon és ezen a terepen — ami már nem kézirádió-kategória, és rendszerint olcsóbb feljebb vinni az antennát.": "pe această bandă și pe acest teren — ceea ce nu mai e categoria stațiilor portabile, și de obicei e mai ieftin să urci antena mai sus.",
+  "ezen a sávon és ezen a terepen, ami már nem kézirádió-kategória, és rendszerint olcsóbb feljebb vinni az antennát.": "pe această bandă și pe acest teren, ceea ce nu mai e categoria stațiilor portabile, și de obicei e mai ieftin să urci antena mai sus.",
   "ezen a sávon és ezen a terepen.": "pe această bandă și pe acest teren.",
   "Amin most múlik: {korlat}.": "De ce depinde acum: {korlat}.",
   "A watt a leggyengébb eszközöd.": "Wații sunt cea mai slabă unealtă a ta.",
-  "A távolság a teljesítmény negyedik gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett antenna rendszerint többet ad, mint a teljesítmény megduplázása — és nem fogyaszt.": "Distanța crește cu rădăcina a patra a puterii: de patru ori mai mulți wați dau o distanță de o dată și jumătate mai mare. O antenă ridicată cu un metru dă de obicei mai mult decât dublarea puterii — și nu consumă.",
+  "A távolság a teljesítmény negyedik gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett antenna rendszerint többet ad, mint a teljesítmény megduplázása, és nem fogyaszt.": "Distanța crește cu rădăcina a patra a puterii: de patru ori mai mulți wați dau o distanță de o dată și jumătate mai mare. O antenă ridicată cu un metru dă de obicei mai mult decât dublarea puterii, și nu consumă.",
   "Rövidhullámon ez a szám csak a talajhullám.": "Pe unde scurte, acest număr este doar unda de sol.",
-  "A 7 és a 3,6 megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi — arra terjedési előrejelzés kell.": "Raza reală a benzilor de 7 și 3,6 megahertzi o dă ionosfera: de la 100 la câteva mii de kilometri, după ora zilei și activitatea petelor solare. Calculatorul acesta nu modelează asta — pentru asta e nevoie de o prognoză de propagare.",
+  "A 7 és a 3,6 megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi: arra terjedési előrejelzés kell.": "Raza reală a benzilor de 7 și 3,6 megahertzi o dă ionosfera: de la 100 la câteva mii de kilometri, după ora zilei și activitatea petelor solare. Calculatorul acesta nu modelează asta: pentru asta e nevoie de o prognoză de propagare.",
 });
 
 // WL reading plan, design D (Boss TG 40942, card 21a392b9): streak unit for weekly plans + the per-day mark button

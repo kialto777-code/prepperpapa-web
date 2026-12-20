@@ -313,7 +313,7 @@ window.PP_FORD_SZOTAR.uk = {
   "Visszatöltöd a többi adatot a Token tárca és a Gerah nélkül?": "Відновити решту даних без токен-гаманця і Gerah?",
   // ===== 2026-10-26 v43.386 (tester #84): water purification, ice-cold water + altitude bands =====
   "Buzgó forrás {perc} percig.": "Кип’ятити при сильному кипінні {perc} хв.",
-  "Buzgó forrás {perc} percig — kétezer méter felett vagy, ott hosszabb kell, mert alacsonyabb a forráspont.": "Кип’ятити при сильному кипінні {perc} хв — ви вище двох тисяч метрів, там потрібно довше, бо температура кипіння нижча.",
+  "Buzgó forrás {perc} percig: kétezer méter felett vagy, ott hosszabb kell, mert alacsonyabb a forráspont.": "Кип’ятити при сильному кипінні {perc} хв: ви вище двох тисяч метрів, там потрібно довше, бо температура кипіння нижча.",
   "{liter} liter tiszta vízhez {csepp} csepp {hipo} százalékos hipó, ami körülbelül {ml} milliliter.": "На {liter} л чистої води: {csepp} крапель {hipo}-відсоткового гіпохлориту, приблизно {ml} мл.",
   "{liter} liter zavaros vízhez {csepp} csepp {hipo} százalékos hipó, ami körülbelül {ml} milliliter.": "На {liter} л каламутної води: {csepp} крапель {hipo}-відсоткового гіпохлориту, приблизно {ml} мл.",
   "Keverd el, várj {perc} percet, és utána is enyhén klóros szagúnak kell lennie.": "Перемішайте, зачекайте {perc} хвилин; після цього вода має ще трохи пахнути хлором.",
@@ -352,7 +352,7 @@ window.PP_FORD_SZOTAR.uk = {
   "Szélesség, pl. 47.50": "Широта, напр. 47.50",
   "Hosszúság, pl. 19.04": "Довгота, напр. 19.04",
   "pl. 400": "напр. 400",
-  "A szélesség -90 és 90, a hosszúság -180 és 180 fok közötti szám.": "Широта — число від -90 до 90, довгота — від -180 до 180 градусів.",
+  "A szélesség -90 és 90, a hosszúság -180 és 180 fok közötti szám.": "Широта: число від -90 до 90, довгота: від -180 до 180 градусів.",
   "Még nem tudom, hol vagy. Nyomd meg a „Mérés a helyzetemre” gombot, vagy add meg kézzel.": "Я ще не знаю, де ти. Натисни «Розрахувати для мого місця» або введи вручну.",
   "kézzel megadva": "введено вручну",
   "Ezen a napon itt a nap nem kel fel.": "Цього дня сонце тут не сходить.",
@@ -374,7 +374,7 @@ window.PP_FORD_SZOTAR.uk = {
   "a választott nap": "обраний день",
   "napfordulók, napéjegyenlőség": "сонцестояння, рівнодення",
   "Tartsd a telefont állva, a kamerával a panel felé: a kamera bekapcsol, és a nap pályája a képen látszik. A tájoló a panel irányára mutat.": "Тримай телефон вертикально, камерою в бік панелі: камера ввімкнеться, і шлях сонця з’явиться на зображенні. Компас показує напрямок панелі.",
-  "AMIT EZ TUD ÉS AMIT NEM. A nap helyzetét és a napkeltét pár perc pontossággal számolja, internet nélkül. A dőlésszög és a termelés tiszta égboltra szóló becslés: a felhőt, az árnyékot (fa, ház, domb) és a panel melegedését nem ismeri. A tájoló mágneses irányt mutat, ami Magyarországon kb. 5 fokkal tér el a valódi déltől; a panel termelésén ez alig látszik.": "ЩО ЦЕ ВМІЄ І ЧОГО НІ. Положення сонця і схід розраховуються з точністю до кількох хвилин, без інтернету. Нахил і вироблення — оцінки для ясного неба: хмари, тінь (дерева, будинки, пагорби) і нагрівання панелі не враховуються. Компас показує магнітний напрямок, який може відрізнятися від справжнього півдня на кілька градусів; на виробленні це майже не позначається.",
+  "AMIT EZ TUD ÉS AMIT NEM. A nap helyzetét és a napkeltét pár perc pontossággal számolja, internet nélkül. A dőlésszög és a termelés tiszta égboltra szóló becslés: a felhőt, az árnyékot (fa, ház, domb) és a panel melegedését nem ismeri. A tájoló mágneses irányt mutat, ami Magyarországon kb. 5 fokkal tér el a valódi déltől; a panel termelésén ez alig látszik.": "ЩО ЦЕ ВМІЄ І ЧОГО НІ. Положення сонця і схід розраховуються з точністю до кількох хвилин, без інтернету. Нахил і вироблення: оцінки для ясного неба: хмари, тінь (дерева, будинки, пагорби) і нагрівання панелі не враховуються. Компас показує магнітний напрямок, який може відрізнятися від справжнього півдня на кілька градусів; на виробленні це майже не позначається.",
   // ===== 2026-10-25 v43.379: short closed-message bubble =====
   "Zárt üzenet": "Закрите повідомлення",
   // ===== 2026-10-25 v43.378 (card 6b4458db, Boss 20:26): offline map page, one row per region =====
@@ -472,7 +472,7 @@ window.PP_FORD_SZOTAR.uk = {
   "Kikapcsolva a szoba minden tagjának.": "Вимкнено для всіх учасників кімнати.",
   "A szoba gazdája kapcsolja be; ilyenkor minden tag telefonja magától átküldi ide a Gerah-könyvét, és innen fogadja a többiekét. A szoba minden tagja látja a Gerah-mozgásokat.": "Вмикає адміністратор кімнати; тоді телефон кожного учасника сам надсилає сюди свою книгу Gerah й отримує книги інших. Усі учасники бачать рухи Gerah.",
   // ===== 2026-10-11 22:2x: LoRa a radio-kalkulatorban =====
-  "LoRa (868 MHz) — engedély nélküli adatrádió": "LoRa (868 МГц) — безліцензійний радіозв’язок для даних",
+  "LoRa (868 MHz): engedély nélküli adatrádió": "LoRa (868 МГц): безліцензійний радіозв’язок для даних",
   "Engedély nélkül használható: alapból 25 mW, a 869,4-869,65 MHz-es alsávon 500 mW, korlátozott adásidővel. Nem beszéd, hanem rövid szöveges üzenet; cserébe kis teljesítménnyel is kilométereket visz, mert a zaj alatt is vesz. A telefon nem tud LoRát: egy LoRa-egység kell, amihez a telefon Bluetooth-on csatlakozik.": "Без ліцензії: за замовчуванням 25 мВт, у піддіапазоні 869,4-869,65 МГц 500 мВт з обмеженим часом передачі. Не голос, а короткі текстові повідомлення; натомість малою потужністю покриває кілометри, бо приймає нижче рівня шуму. У телефоні немає LoRa: потрібен модуль LoRa, до якого телефон підключається через Bluetooth.",
   // ===== 2026-10-11 21:4x: gira minusz-hatar =====
   "ennyit fizethetsz most": "можна сплатити зараз",
@@ -831,7 +831,7 @@ window.PP_FORD_SZOTAR.uk = {
   "A savas akkut csak félig szabad lemeríteni, különben tönkremegy, és az átalakító is elvisz 15 százalékot. Ezért a névlegesnek nagyjából 42 százalékával számolunk.":
     "Кислотний акумулятор можна розряджати лише наполовину, інакше він зіпсується, а інвертор ще забирає 15 відсотків. Тому рахуємо приблизно 42 відсотки від номіналу.",
   "A LiFePO4-et 80 százalékig le lehet meríteni (a savasat csak felére), az átalakító 10 százalékot visz.":
-    "LiFePO4 можна розряджати до 80 відсотків (кислотний — лише наполовину), інвертор забирає 10 відсотків.",
+    "LiFePO4 можна розряджати до 80 відсотків (кислотний: лише наполовину), інвертор забирає 10 відсотків.",
   "A tárolt energiából kb. 10 százalékot elvisz az átalakítás, ezért nem a teljes wattóra használható fel.":
     "Близько 10 відсотків накопиченої енергії забирає перетворення, тому використати можна не всі ват-години.",
   "saját eszköz":
@@ -844,8 +844,8 @@ window.PP_FORD_SZOTAR.uk = {
     "Це не потягне все одночасно. Перелічені споживачі разом",
   "wattot kérnek, a gép":
     "ват потребують, пристрій",
-  "Nem attól múlik, hogy mekkora a wattórája — ennyit egyszerre nem bír.":
-    "Справа не в ємності у ват-годинах — стільки одночасно він не витримає.",
+  "Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír.":
+    "Справа не в ємності у ват-годинах: стільки одночасно він не витримає.",
   "Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.":
     "Потрібен потужніший пристрій або не вмикати їх одночасно.",
   "Az indulási áram kiviheti. A folyamatos fogyasztás belefér,":
@@ -872,8 +872,8 @@ window.PP_FORD_SZOTAR.uk = {
     "Для цього списку вистачило б таких:",
   "A napelem naponta":
     "Сонячна панель щодня дає на",
-  "wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó — de csak amíg süt: két borús nap":
-    "ват-годин більше, ніж ти витрачаєш. Так система самодостатня — але лише поки світить сонце: два хмарні дні",
+  "wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap":
+    "ват-годин більше, ніж ти витрачаєш. Так система самодостатня, але лише поки світить сонце: два хмарні дні",
   "wattórát vinne el a tartalékból.":
     "ват-годин забрали б із запасу.",
   "ezzel a listával.":
@@ -885,7 +885,7 @@ window.PP_FORD_SZOTAR.uk = {
   "(a gép":
     "(пристрій",
   "Wh névlegesből":
-    "Вт·год номінальних —",
+    "Вт·год номінальних,",
   "Wh a valóban felhasználható.":
     "Вт·год реально доступно.",
   "A napelem:":
@@ -895,7 +895,7 @@ window.PP_FORD_SZOTAR.uk = {
   "Wh jön be. A névleges teljesítmény 70 százalékával számolunk:":
     "Вт·год надходить. Рахуємо 70 відсотків номінальної потужності:",
   "az állásszög, a hő és a töltésvezérlő mind levesz belőle.":
-    "кут нахилу, нагрів і контролер заряду — усе забирає частину.",
+    "кут нахилу, нагрів і контролер заряду, усе забирає частину.",
   "teletöltése ilyen időben":
     "повна зарядка за такої погоди",
   "Saját / kézi megadás (bármilyen lámpa)":
@@ -973,7 +973,7 @@ window.PP_FORD_SZOTAR.uk = {
   "Járkálás, ház körüli teendők. Ez a nemzetközi vészhelyzeti tervezés alapszáma is.":
     "Ходіння, справи біля дому. Це й базове число міжнародного планування на випадок надзвичайних ситуацій.",
   "Favágás, sáncolás, teherrel gyaloglás, hideg. Ez a szám gyorsan elviszi a készletet -- éppen ezért érdemes előre számolni vele.":
-    "Рубання дров, копання окопів, ходьба з вантажем, холод. Це число швидко з'їдає запаси — саме тому варто врахувати його заздалегідь.",
+    "Рубання дров, копання окопів, ходьба з вантажем, холод. Це число швидко з'їдає запаси, саме тому варто врахувати його заздалегідь.",
   "kcal fejenként naponta.":
     "ккал на людину на день.",
   "saját tétel":
@@ -983,13 +983,13 @@ window.PP_FORD_SZOTAR.uk = {
   "Engedély nélküli, 4 watt AM/FM (SSB-n 12). Nagy antennát kíván, de a hosszú hullám jobban hajlik a domb mögé, mint bármelyik kézirádió.":
     "Без дозволу, 4 вати AM/FM (на SSB 12). Потребує великої антени, але довга хвиля краще огинає пагорб, ніж будь-яка портативна рація.",
   "ENGEDÉLYKÖTELES: vizsga és hívójel kell hozzá. Vészhelyzetben az életveszély elhárítására a törvény enged kivételt, de arra épülő tervet ne csinálj -- a vizsga előre megszerezhető.":
-    "ПОТРІБЕН ДОЗВІЛ: потрібні іспит і позивний. У надзвичайній ситуації закон дозволяє виняток для відвернення загрози життю, але не будуй план на цьому — іспит можна скласти заздалегідь.",
+    "ПОТРІБЕН ДОЗВІЛ: потрібні іспит і позивний. У надзвичайній ситуації закон дозволяє виняток для відвернення загрози життю, але не будуй план на цьому: іспит можна скласти заздалегідь.",
   "ENGEDÉLYKÖTELES. Itt NEM a rálátás dönt: nappal 100-400 km-re, éjjel akár több ezerre visz az ionoszféráról visszaverődve. Ezt a kalkulátor nem modellezi -- lásd a figyelmeztetést az eredménynél.":
-    "ПОТРІБЕН ДОЗВІЛ. Тут вирішує НЕ пряма видимість: вдень 100-400 км, уночі навіть тисячі, відбиваючись від іоносфери. Цей калькулятор цього не моделює — дивись попередження біля результату.",
+    "ПОТРІБЕН ДОЗВІЛ. Тут вирішує НЕ пряма видимість: вдень 100-400 км, уночі навіть тисячі, відбиваючись від іоносфери. Цей калькулятор цього не моделює: дивись попередження біля результату.",
   "ENGEDÉLYKÖTELES. Éjszakai sáv, a környék (50-300 km) megbízható lefedésére a legjobb -- ez a klasszikus \"megyényi\" összeköttetés.":
-    "ПОТРІБЕН ДОЗВІЛ. Нічний діапазон, найкращий для надійного покриття околиць (50-300 км) — це класичний зв'язок «на область».",
+    "ПОТРІБЕН ДОЗВІЛ. Нічний діапазон, найкращий для надійного покриття околиць (50-300 км), це класичний зв'язок «на область».",
   "Mező, tópart, autópálya. Itt a rálátás a korlát, nem a terep.":
-    "Поле, берег озера, автотраса. Тут обмеження — пряма видимість, а не рельєф.",
+    "Поле, берег озера, автотраса. Тут обмеження: пряма видимість, а не рельєф.",
   "A domb mögé a jel behajlik, de gyengülve. Egy dombtetőre felsétálni többet ér, mint tízszeres teljesítmény.":
     "За пагорб сигнал огинає, але слабшає. Піднятися на вершину пагорба дає більше, ніж удесятеро більша потужність.",
   "A lombozat a rövid hullámot nyeli el jobban, ezért itt a 70 centi a leggyengébb.":
@@ -1026,10 +1026,10 @@ window.PP_FORD_SZOTAR.uk = {
     "Це є.",
   "Ehhez a készlet kevés.":
     "Для цього запасів замало.",
-  "A gyerekekkel a felnőtt adag 60 százalékával számoltunk — ez átlag,":
-    "Для дітей ми рахували 60 відсотків дорослої порції — це середнє,",
+  "A gyerekekkel a felnőtt adag 60 százalékával számoltunk: ez átlag,":
+    "Для дітей ми рахували 60 відсотків дорослої порції: це середнє,",
   "egy tizenkét éves többet eszik egy hároméves(nél). A kalória nem minden:":
-    "дванадцятирічний їсть більше, ніж трирічний. Калорії — це ще не все:",
+    "дванадцятирічний їсть більше, ніж трирічний. Калорії це ще не все:",
   "fehérje, só és zsír nélkül a puszta kalória pár hét alatt legyengít, és a":
     "без білка, солі й жиру самі калорії за кілька тижнів виснажать, а",
   "C-vitamin hiánya hetek alatt jelentkezik. Ez a szám a KIHÚZÁST méri, nem az egészséget.":
@@ -1037,9 +1037,9 @@ window.PP_FORD_SZOTAR.uk = {
   "A víz nincs ebben a számban, és hamarabb fogy el.":
     "Вода в це число не входить, і вона закінчиться раніше.",
   "Élelem nélkül hetekig el lehet lenni, víz nélkül napokig. Ha a készletet tervezed,":
-    "Без їжі можна протриматися тижнями, без води — днями. Якщо плануєш запаси,",
-  "a vízzel kezdd — arra külön kalkulátor van.":
-    "почни з води — для неї є окремий калькулятор.",
+    "Без їжі можна протриматися тижнями, без води лише кілька днів. Якщо плануєш запаси,",
+  "a vízzel kezdd: arra külön kalkulátor van.":
+    "почни з води: для неї є окремий калькулятор.",
   "Ez a teljesítmény PMR446-on nem legális. A sávon":
     "Така потужність на PMR446 незаконна. У цьому діапазоні",
   "maximum 0,5 watt engedélyezett, gyári antennával. A számot kiszámoltuk, de egy":
@@ -1050,14 +1050,14 @@ window.PP_FORD_SZOTAR.uk = {
     "Цей діапазон потребує дозволу.",
   "használatához":
     "для використання",
-  "vizsga és hívójel kell. A vizsga előre megszerezhető — és pont ez a lényeg:":
-    "потрібні іспит і позивний. Іспит можна скласти заздалегідь — і в цьому вся суть:",
+  "vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg:":
+    "потрібні іспит і позивний. Іспит можна скласти заздалегідь, і в цьому вся суть:",
   "egy vészhelyzetben már késő elkezdeni.":
     "у надзвичайній ситуації починати вже пізно.",
   "kilométerre ezen a sávon a teljesítmény":
     "кілометрів у цьому діапазоні потужності",
-  "nem elég — bármennyi. A rálátásod":
-    "не вистачить — хоч скільки. Твоя пряма видимість",
+  "nem elég, bármennyi. A rálátásod":
+    "не вистачить, хоч скільки. Твоя пряма видимість",
   "kilométer, és a Föld görbülete":
     "кілометрів, і за кривизну Землі",
   "mögé a VHF/UHF jel nem hajlik be. Amin múlik: magasság (menj fel egy dombra vagy":
@@ -1082,20 +1082,20 @@ window.PP_FORD_SZOTAR.uk = {
     "Твоя пряма видимість",
   "km, a terep és a teljesítmény":
     "км, рельєф і потужність",
-  "km-t enged — a kettő közül a kisebbik számít.":
-    "км дозволяють — важить менше з двох.",
+  "km-t enged: a kettő közül a kisebbik számít.":
+    "км дозволяють: важить менше з двох.",
   "A watt a leggyengébb eszközöd. A távolság a teljesítmény negyedik":
-    "Вати — твій найслабший інструмент. Дальність зростає як корінь четвертого",
+    "Вати: твій найслабший інструмент. Дальність зростає як корінь четвертого",
   "gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett":
-    "степеня з потужності: учетверо більше ват — у півтора раза більша дальність. Антена, піднята на метр вище,",
-  "antenna rendszerint többet ad, mint a teljesítmény megduplázása — és nem fogyaszt.":
-    "зазвичай дає більше, ніж подвоєння потужності — і не споживає енергії.",
+    "степеня з потужності: учетверо більше ват: у півтора раза більша дальність. Антена, піднята на метр вище,",
+  "antenna rendszerint többet ad, mint a teljesítmény megduplázása, és nem fogyaszt.":
+    "зазвичай дає більше, ніж подвоєння потужності, і не споживає енергії.",
   "Rövidhullámon ez a szám csak a talajhullám. A 7 és a 3,6":
-    "На коротких хвилях це число — лише земна хвиля. Справжню дальність діапазонів 7 і 3,6",
+    "На коротких хвилях це число: лише земна хвиля. Справжню дальність діапазонів 7 і 3,6",
   "megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől":
     "мегагерц дає іоносфера: залежно від пори доби та сонячної активності",
-  "függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi — arra":
-    "від 100 до кількох тисяч кілометрів. Цей калькулятор цього не моделює — для цього",
+  "függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi: arra":
+    "від 100 до кількох тисяч кілометрів. Цей калькулятор цього не моделює: для цього",
   "terjedési előrejelzés kell.":
     "потрібен прогноз поширення радіохвиль.",
   "Tölts ki minden mezőt.":
@@ -1110,8 +1110,8 @@ window.PP_FORD_SZOTAR.uk = {
     "кг газу, це",
   "darab 11,5 kilós palack":
     "балонів по 11,5 кг",
-  "PB-gázt zárt térben égetni életveszélyes lehet. Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés — nem elég percenként kinyitni az ablakot.":
-    "Спалювати пропан-бутан у закритому приміщенні може бути смертельно небезпечно. Утворюється чадний газ, який не має запаху і вбиває уві сні. Потрібен датчик чадного газу і постійна вентиляція — недостатньо раз на хвилину відчиняти вікно.",
+  "PB-gázt zárt térben égetni életveszélyes lehet. Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés: nem elég percenként kinyitni az ablakot.":
+    "Спалювати пропан-бутан у закритому приміщенні може бути смертельно небезпечно. Утворюється чадний газ, який не має запаху і вбиває уві сні. Потрібен датчик чадного газу і постійна вентиляція: недостатньо раз на хвилину відчиняти вікно.",
   "Párát is termel: minden elégetett kiló gázból másfél liter víz kerül a levegőbe. Ettől penészedik a fal, és hidegebbnek érzed a szobát.":
     "Він також утворює вологу: з кожного спаленого кілограма газу півтора літра води потрапляє в повітря. Від цього стіни пліснявіють, і кімната здається холоднішою.",
   "Palackot soha ne tarts a lakótérben tartalékként, és ne a fűtés mellett.":
@@ -1131,7 +1131,7 @@ window.PP_FORD_SZOTAR.uk = {
   "A tető anyaga számít. Bitumenzsindelyről, ólomtartalmú festésről vagy azbesztpalán át gyűjtött vizet ne igyál. Mosásra, öblítésre az is jó.":
     "Матеріал даху має значення. Воду, зібрану з бітумної черепиці, свинцевої фарби чи азбестового шиферу, не пий. Для прання й полоскання вона годиться.",
   "Az összegyűjtött víz nem ivóvíz. A Víztisztítás rész fent megmondja, mennyi forralás vagy hipó kell hozzá.":
-    "Зібрана вода — не питна. Розділ «Очищення води» вище підкаже, скільки кип'ятіння чи хлорки для неї потрібно.",
+    "Зібрана вода не питна. Розділ «Очищення води» вище підкаже, скільки кип'ятіння чи хлорки для неї потрібно.",
   "Dörgés":
     "Грім",
   "Most várd meg a dörgést, és nyomd meg újra.":
@@ -1973,7 +1973,7 @@ window.PP_FORD_SZOTAR.uk = {
   'Kalória': 'Калорії',
   'Meddig elég az élelmed, és mennyi hiányzik': 'На скільки вистачить їжі та чого бракує',
   'Rádió-hatótáv': 'Дальність рації',
-  'Meddig hallanak a sávtól és a tereptől függően': 'Як далеко вас чути — залежно від діапазону й місцевості',
+  'Meddig hallanak a sávtól és a tereptől függően': 'Як далеко вас чути: залежно від діапазону й місцевості',
   'Kalória: meddig elég az élelmed': 'Калорії: на скільки вистачить їжі',
   'Hány felnőtt?': 'Скільки дорослих?',
   'Hány gyerek? (kb. 12 év alatt)': 'Скільки дітей? (приблизно до 12 років)',
@@ -2467,7 +2467,7 @@ window.PP_FORD_SZOTAR.uk = {
   'változó, felhős': 'мінливо, хмарно',
   'borult, esős': 'похмуро, дощово',
   'nincs napelem': 'немає панелі',
-  'saját panel — megadom a wattot': 'власна панель — вкажу вати',
+  'saját panel: megadom a wattot': 'власна панель: вкажу вати',
   'Panel': 'Панель',
   'Milyen a ház': 'Який будинок',
   'Jól szigetelt (60 W/m²)': 'Добре утеплений (60 Вт/м²)',
@@ -2511,8 +2511,8 @@ window.PP_FORD_SZOTAR.uk = {
   "Három rövid jel, szünet, ismétlés — ez a nemzetközi vészjelzés. Hangosabban és tovább hallatszik, mint a kiabálás.": "Три короткі сигнали, пауза, повтор — це міжнародний сигнал лиха. Чути гучніше й далі, ніж крик.",
   "A kód alatti betűsor UGYANEZ az adat. Faxon a képet küldd, morzével a betűsort.": "Рядок літер під кодом — ЦЕ ТІ САМІ дані. Факсом надсилай зображення, азбукою Морзе — рядок літер.",
   "A lejátszás ugyanazzal a gombbal indul és áll. Nincs külön Állj gomb — ha újra rákoppintasz, leáll.": "Відтворення запускається і зупиняється тією ж кнопкою. Окремої кнопки «Стоп» немає — торкнися ще раз, і воно зупиниться.",
-  "A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.": "Ват-година і ват — це не те саме, і їх часто плутають.",
-  "A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak 600 wattot tud leadni — akkor sem, ha tele van.": "Ват-година (Вт·год) каже, ЯК ДОВГО працюватиме; ват (Вт) — ЩО ти взагалі можеш під'єднати. Навіть пристрій на 2000 ват-годин не запустить чайник на 2000 ват, якщо здатен віддати лише 600 ват — навіть повністю зарядженим.",
+  "A wattóra és a watt nem ugyanaz, és ezt szokás összekeverni.": "Ват-година і ват це не те саме, і їх часто плутають.",
+  "A wattóra (Wh) azt mondja meg, MEDDIG megy; a watt (W) azt, hogy MIT tudsz egyáltalán ráakasztani. Egy 2000 wattórás gép sem indít el egy 2000 wattos vízforralót, ha csak 600 wattot tud leadni, akkor sem, ha tele van.": "Ват-година (Вт·год) каже, ЯК ДОВГО працюватиме; ват (Вт): ЩО ти взагалі можеш під'єднати. Навіть пристрій на 2000 ват-годин не запустить чайник на 2000 ват, якщо здатен віддати лише 600 ват, навіть повністю зарядженим.",
   "Helyszínenként: kik érkeznek oda, hány napra, és elég-e az ott lévő víz és élelem.": "За локаціями: хто туди прибуває, на скільки днів, і чи вистачить наявної там води та їжі.",
   "Nemzetközi vészjelzés Morzéval: SOS (··· ─── ···), folyamatosan ismételve. Fénnyel, hang nélkül — a hangjelzés lent külön van, mert az mást tud.": "Міжнародний сигнал лиха азбукою Морзе: SOS (··· ─── ···), безперервно повторюваний. Світлом, без звуку — звуковий сигнал нижче окремо, бо він уміє інше.",
   "TEKERD FEL A HANGERŐT. Az app a telefon hangerejét nem tudja felülírni, tehát ha az le van halkítva, a síp is halk lesz.": "ЗБІЛЬШ ГУЧНІСТЬ. Застосунок не може перекрити гучність телефона, тож якщо вона стишена, свисток теж буде тихим.",
@@ -3229,12 +3229,12 @@ window.PP_FORD_SZOTAR.uk = {
   // feluleten -- ugyanaz a nema visszaesés, mint az `alapok — mindenkinek` cimkenel.
   // A forma a MEGLEVo orosz valtozatot koveti (az a legkozelebbi minta), de ukranul, tegezve:
   // a szotar tulnyomo resze `ti`-alakot hasznal (63 kontra 15), es az idezojel `«»` (23 kontra 3).
-  "2 méter (145 MHz) — amatőr": "2 метри (145 МГц) — аматорський",
-  "40 méter (7 MHz) — amatőr, rövidhullám": "40 метрів (7 МГц) — аматорський, короткохвильовий",
-  "70 cm (435 MHz) — amatőr": "70 см (435 МГц) — аматорський",
-  "80 méter (3,6 MHz) — amatőr, rövidhullám": "80 метрів (3,6 МГц) — аматорський, короткохвильовий",
-  "CB (27 MHz) — polgári sáv": "CB (27 МГц) — громадянський діапазон",
-  "PMR446 (446 MHz) — engedély nélküli kézirádió": "PMR446 (446 МГц) — рація без ліцензії",
+  "2 méter (145 MHz): amatőr": "2 метри (145 МГц): аматорський",
+  "40 méter (7 MHz): amatőr, rövidhullám": "40 метрів (7 МГц): аматорський, короткохвильовий",
+  "70 cm (435 MHz): amatőr": "70 см (435 МГц): аматорський",
+  "80 méter (3,6 MHz): amatőr, rövidhullám": "80 метрів (3,6 МГц): аматорський, короткохвильовий",
+  "CB (27 MHz): polgári sáv": "CB (27 МГц): громадянський діапазон",
+  "PMR446 (446 MHz): engedély nélküli kézirádió": "PMR446 (446 МГц): рація без ліцензії",
   "ALLPOWERS B1000 bővítő akku (1152 Wh)": "ALLPOWERS B1000 додатковий акумулятор (1152 Вт·год)",
   "ALLPOWERS B3000 bővítő akku (3168 Wh)": "ALLPOWERS B3000 додатковий акумулятор (3168 Вт·год)",
   "ALLPOWERS P1800 (1024 Wh): 1024 Wh tárolt energia, 1800 W folyamatos kimenet": "ALLPOWERS P1800 (1024 Вт·год): 1024 Вт·год запасеної енергії, 1800 Вт постійної потужності",
@@ -3243,10 +3243,10 @@ window.PP_FORD_SZOTAR.uk = {
   "ALLPOWERS SP012 (100 W, terepszínű)": "ALLPOWERS SP012 (100 Вт, камуфляж)",
   "Jegyzet rajzolása": "Намалювати нотатку",
   "2100 kcal fejenként naponta. Járkálás, ház körüli teendők. Ez a nemzetközi vészhelyzeti tervezés alapszáma is.": "2100 ккал на людину на добу. Ходьба, справи по дому. Це також базова цифра міжнародного планування на випадок надзвичайних ситуацій.",
-  "A hatótávot HÁROM dolog dönti el, és a watt csak az egyik — rendszerint a legkisebb súlyú. A másik kettő: hogy MILYEN SÁVON adsz, és hogy MI van közted és a másik között. Ezért nem lehet egy rádióra egyetlen kilométer-számot mondani.": "Дальність визначають ТРИ речі, і вати — лише одна з них, зазвичай найменш важлива. Інші дві: у ЯКОМУ ДІАПАЗОНІ ти передаєш і ЩО є між тобою та іншим. Тому для рації не можна назвати одну цифру в кілометрах.",
-  "Írd be, amit tudsz — ami nincs a listán, azt add hozzá a végén. A kilogrammnál a SZÁRAZ tömeg számít (a rizs főzve nehezebb, de ugyanannyi kalória).": "Впиши, що знаєш — чого немає в списку, додай у кінці. У кілограмах рахується СУХА вага (варений рис важчий, але калорій стільки ж).",
+  "A hatótávot HÁROM dolog dönti el, és a watt csak az egyik, rendszerint a legkisebb súlyú. A másik kettő: hogy MILYEN SÁVON adsz, és hogy MI van közted és a másik között. Ezért nem lehet egy rádióra egyetlen kilométer-számot mondani.": "Дальність визначають ТРИ речі, і вати, лише одна з них, зазвичай найменш важлива. Інші дві: у ЯКОМУ ДІАПАЗОНІ ти передаєш і ЩО є між тобою та іншим. Тому для рації не можна назвати одну цифру в кілометрах.",
+  "Írd be, amit tudsz: ami nincs a listán, azt add hozzá a végén. A kilogrammnál a SZÁRAZ tömeg számít (a rizs főzve nehezebb, de ugyanannyi kalória).": "Впиши, що знаєш: чого немає в списку, додай у кінці. У кілограмах рахується СУХА вага (варений рис важчий, але калорій стільки ж).",
   "Magyarországon engedély nélkül használható, de a törvény MAXIMUM 0,5 wattot és gyári, nem cserélhető antennát enged. Ezért van, hogy a doboz 10 kilométert ígér, a valóság meg 1-3.": "В Угорщині її можна використовувати без ліцензії, але закон дозволяє МАКСИМУМ 0,5 вата і заводську незмінну антену. Тому на коробці обіцяють 10 кілометрів, а насправді виходить 1-3.",
-  "Nem fogyókúrás számoló. Azt mondja meg, hogy a KÉSZLETED hány napra elég, és mennyi hiányzik ahhoz a naphoz, ameddig ki akarod húzni. A napi szükséglet nem „normál\" étkezés: vészhelyzetben a cél a működőképesség, nem a jóllakottság.": "Це не калькулятор для схуднення. Він каже, на скільки днів вистачить ТВОГО ЗАПАСУ і скільки бракує до того дня, до якого ти хочеш протриматися. Добова потреба — це не «звичайне» харчування: у надзвичайній ситуації мета — зберегти працездатність, а не ситість.",
+  "Nem fogyókúrás számoló. Azt mondja meg, hogy a KÉSZLETED hány napra elég, és mennyi hiányzik ahhoz a naphoz, ameddig ki akarod húzni. A napi szükséglet nem „normál\" étkezés: vészhelyzetben a cél a működőképesség, nem a jóllakottság.": "Це не калькулятор для схуднення. Він каже, на скільки днів вистачить ТВОГО ЗАПАСУ і скільки бракує до того дня, до якого ти хочеш протриматися. Добова потреба: це не «звичайне» харчування: у надзвичайній ситуації мета: зберегти працездатність, а не ситість.",
 
   // SUGO-TURA (coach) szovegei, 2026-10-05 -- Fonok: "Menjen a forditas."
   "Helyi szoba: szöveg a közeledben lévőknek, közös hálón, internet nélkül.": "Локальна кімната: текст для тих, хто поруч із тобою, у спільній мережі, без інтернету.",
@@ -8270,11 +8270,11 @@ Object.assign(window.PP_FORD_SZOTAR.uk, {
   "Napi {nap} kWh hőigénnyel, összesen {ossz} kWh.": "За потреби в теплі {nap} кВт·год на добу, разом {ossz} кВт·год.",
   "{kg} kg gáz, ez {palack} darab 11,5 kilós palack": "{kg} кг газу, це {palack} × балон 11.5 кг",
   "PB-gázt zárt térben égetni életveszélyes lehet.": "Спалювати зріджений газ (пропан-бутан) у закритому приміщенні може бути смертельно небезпечно.",
-  "Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés — nem elég percenként kinyitni az ablakot.": "Утворюється чадний газ: він не має запаху і вбиває уві сні. Потрібен датчик чадного газу та постійна вентиляція: недостатньо час від часу ненадовго відчиняти вікно.",
+  "Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés: nem elég percenként kinyitni az ablakot.": "Утворюється чадний газ: він не має запаху і вбиває уві сні. Потрібен датчик чадного газу та постійна вентиляція: недостатньо час від часу ненадовго відчиняти вікно.",
   "Párát is termel:": "Виділяє й вологу:",
   "minden elégetett kiló gázból másfél liter víz kerül a levegőbe. Ettől penészedik a fal, és hidegebbnek érzed a szobát.": "з кожного спаленого кілограма газу в повітря потрапляє півтора літра води. Через це пліснявіють стіни, а в кімнаті здається холодніше.",
   "Ez nem fér el egyszerre.": "Це забагато одночасно.",
-  "A felsorolt fogyasztók együtt {w} wattot kérnek, a gép {max} wattot tud leadni. Nem attól múlik, hogy mekkora a wattórája — ennyit egyszerre nem bír. Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.": "Перелічені прилади разом потребують {w} Вт, а пристрій може віддати {max} Вт. Річ не в ємності у ват-годинах: стільки одразу він просто не витримає. Потрібен або потужніший пристрій, або не вмикати все одночасно.",
+  "A felsorolt fogyasztók együtt {w} wattot kérnek, a gép {max} wattot tud leadni. Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír. Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.": "Перелічені прилади разом потребують {w} Вт, а пристрій може віддати {max} Вт. Річ не в ємності у ват-годинах: стільки одразу він просто не витримає. Потрібен або потужніший пристрій, або не вмикати все одночасно.",
   "Az indulási áram kiviheti.": "Пусковий струм може його вимкнути.",
   "A folyamatos fogyasztás belefér, de a motoros készülék induláskor kb. {w} wattot húz pár másodpercig, a gép {max} wattos. Ilyenkor a gép lekapcsol, pedig „papíron belefért volna\".": "Постійне навантаження вкладається, але прилад із мотором під час запуску кілька секунд споживає близько {w} Вт, а пристрій розрахований на {max} Вт. Тоді він вимикається, хоча «на папері все вміщалося».",
   "{napra} {wh} Wh valóban felhasználható energia kell": "На {napra} потрібно {wh} Вт·год реально доступної енергії",
@@ -8293,7 +8293,7 @@ Object.assign(window.PP_FORD_SZOTAR.uk, {
   "Ez nagyjából {psh} napfényórának felel meg, tehát napi kb. {wh} Wh jön be. A névleges teljesítmény 70 százalékával számolunk: az állásszög, a hő és a töltésvezérlő mind levesz belőle.": "Це приблизно {psh} год повного сонця, тобто на добу надходить близько {wh} Вт·год. Ми рахуємо 70 відсотків номінальної потужності: кут нахилу, нагрів і контролер заряду — усе це щось віднімає.",
   "{az}{nev} teletöltése ilyen időben {ido}": "Повна зарядка ({nev}) за такої погоди займе {ido}",
   ", ha közben nem használod.": ", якщо в цей час ним не користуватися.",
-  "A napelem naponta {n} wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó — de csak amíg süt: két borús nap {m} wattórát vinne el a tartalékból.": "Сонячна панель дає на добу на {n} Вт·год більше, ніж ви витрачаєте. Так система тримається сама, але лише поки світить сонце: два похмурих дні забрали б із запасу {m} Вт·год.",
+  "A napelem naponta {n} wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap {m} wattórát vinne el a tartalékból.": "Сонячна панель дає на добу на {n} Вт·год більше, ніж ви витрачаєте. Так система тримається сама, але лише поки світить сонце: два похмурих дні забрали б із запасу {m} Вт·год.",
   "Ennyi ideig tart {az}{nev} ezzel a listával.": "Стільки пропрацює {nev} із цим списком.",
   "{nev}: {wh} Wh tárolt energia, {w} W folyamatos kimenet": "{nev}: {wh} Вт·год запасеної енергії, {w} Вт неперервної потужності",
   "{nev}: {wh} Wh tárolt energia, a kimenet az inverteren múlik": "{nev}: {wh} Вт·год запасеної енергії, потужність залежить від інвертора",
@@ -8326,23 +8326,23 @@ Object.assign(window.PP_FORD_SZOTAR.uk, {
   "A sávon maximum 0,5 watt engedélyezett, gyári antennával. A számot kiszámoltuk, de egy erősebb adóval a saját frekvenciádon te zavarod meg azokat, akikkel beszélni akarsz.": "У цьому діапазоні дозволено максимум 0,5 вата із заводською антеною. Число ми розрахували, але з потужнішим передавачем на своїй частоті ти заважаєш тим, з ким хочеш говорити.",
   "Ez a teljesítmény LoRa-n nem legális.": "Така потужність на LoRa незаконна.",
   "A 868 MHz-es sávon legfeljebb 0,5 watt (a 869,4-869,65 MHz-es alsávon), máshol 25 mW engedélyezett.": "У діапазоні 868 МГц дозволено не більше 0,5 вата (у піддіапазоні 869,4-869,65 МГц), в іншій частині 25 мВт.",
-  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető — és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Для використання {sav} потрібні іспит і позивний. Іспит можна скласти заздалегідь — і в цьому вся суть: у надзвичайній ситуації починати вже пізно.",
+  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Для використання {sav} потрібні іспит і позивний. Іспит можна скласти заздалегідь, і в цьому вся суть: у надзвичайній ситуації починати вже пізно.",
   "{also}–{felso} km": "{also}–{felso} км",
   "Ennyire várható összeköttetés {sav}-on, {terep} terepen, {w} watttal, {h1} és {h2} méter antennamagassággal.": "Очікувана дальність зв'язку на {sav}, рельєф: {terep}, при потужності {w} Вт і висоті антен {h1} та {h2} м.",
-  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged — a kettő közül a kisebbik számít.": "Твоя пряма видимість {ralatas} км, а рельєф і потужність дозволяють {terep} км — враховується менше з двох.",
-  "{cel} kilométerre ezen a sávon a teljesítmény nem elég — bármennyi.": "На {cel} км у цьому діапазоні потужності не вистачить — хоч скільки.",
+  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Твоя пряма видимість {ralatas} км, а рельєф і потужність дозволяють {terep} км: враховується менше з двох.",
+  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "На {cel} км у цьому діапазоні потужності не вистачить, хоч скільки.",
   "A rálátásod {ralatas} kilométer, és a Föld görbülete mögé a VHF/UHF jel nem hajlik be. Amin múlik: {mag} (menj fel egy dombra vagy tedd fel az antennát), {atj}, vagy {alsav} (CB vagy rövidhullám).": "Твоя пряма видимість {ralatas} км, а за кривизну Землі сигнал VHF/UHF не огинає. Від чого залежить: {mag} (піднімись на пагорб або підніми антену), {atj} або {alsav} (CB чи короткі хвилі).",
   "magasság": "висота",
   "átjátszó": "ретранслятор",
   "alacsonyabb sáv": "нижчий діапазон",
   "{cel} kilométerhez kb. {kw} watt kellene": "На {cel} км потрібно прибл. {kw} Вт",
-  "ezen a sávon és ezen a terepen — ami már nem kézirádió-kategória, és rendszerint olcsóbb feljebb vinni az antennát.": "у цьому діапазоні й на цьому рельєфі — це вже не категорія портативної рації, і зазвичай дешевше підняти антену вище.",
+  "ezen a sávon és ezen a terepen, ami már nem kézirádió-kategória, és rendszerint olcsóbb feljebb vinni az antennát.": "у цьому діапазоні й на цьому рельєфі, це вже не категорія портативної рації, і зазвичай дешевше підняти антену вище.",
   "ezen a sávon és ezen a terepen.": "у цьому діапазоні й на цьому рельєфі.",
   "Amin most múlik: {korlat}.": "Від чого зараз залежить: {korlat}.",
-  "A watt a leggyengébb eszközöd.": "Вати — твій найслабший засіб.",
-  "A távolság a teljesítmény negyedik gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett antenna rendszerint többet ad, mint a teljesítmény megduplázása — és nem fogyaszt.": "Дальність зростає як корінь четвертого степеня з потужності: вчетверо більше ватів дають у півтора раза більшу дальність. Антена, піднята на метр вище, зазвичай дає більше, ніж подвоєння потужності, — і не витрачає енергії.",
-  "Rövidhullámon ez a szám csak a talajhullám.": "На коротких хвилях це число — лише земна хвиля.",
-  "A 7 és a 3,6 megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi — arra terjedési előrejelzés kell.": "Справжню дальність діапазонів 7 і 3,6 мегагерца визначає іоносфера: від 100 до кількох тисяч кілометрів залежно від пори доби та сонячної активності. Цей калькулятор цього не моделює — для цього потрібен прогноз поширення.",
+  "A watt a leggyengébb eszközöd.": "Вати: твій найслабший засіб.",
+  "A távolság a teljesítmény negyedik gyökével nő: négyszer annyi watt másfélszer nagyobb távolság. Egy méterrel feljebb tett antenna rendszerint többet ad, mint a teljesítmény megduplázása, és nem fogyaszt.": "Дальність зростає як корінь четвертого степеня з потужності: вчетверо більше ватів дають у півтора раза більшу дальність. Антена, піднята на метр вище, зазвичай дає більше, ніж подвоєння потужності,, і не витрачає енергії.",
+  "Rövidhullámon ez a szám csak a talajhullám.": "На коротких хвилях це число: лише земна хвиля.",
+  "A 7 és a 3,6 megahertzes sáv igazi hatótávját az ionoszféra adja: napszaktól és napfolt-tevékenységtől függően 100-tól több ezer kilométerig. Azt ez a kalkulátor nem modellezi: arra terjedési előrejelzés kell.": "Справжню дальність діапазонів 7 і 3,6 мегагерца визначає іоносфера: від 100 до кількох тисяч кілометрів залежно від пори доби та сонячної активності. Цей калькулятор цього не моделює: для цього потрібен прогноз поширення.",
 });
 
 // WL reading plan, design D (Boss TG 40942, card 21a392b9): streak unit for weekly plans + the per-day mark button
