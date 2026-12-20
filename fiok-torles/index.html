@@ -13,7 +13,8 @@
 (function () {
   var C = { hu: 'PrepperPapa-fiók törlése', en: 'Delete your PrepperPapa account', de: 'PrepperPapa-Konto löschen',
     es: 'Eliminar tu cuenta de PrepperPapa', pl: 'Usuń konto PrepperPapa', ro: 'Șterge contul PrepperPapa',
-    ru: 'Удаление аккаунта PrepperPapa', uk: 'Видалення облікового запису PrepperPapa' };
+    ru: 'Удаление аккаунта PrepperPapa', uk: 'Видалення облікового запису PrepperPapa',
+    sv: 'Radera ditt PrepperPapa-konto', fi: 'Poista PrepperPapa-tilisi', fr: 'Supprimer votre compte PrepperPapa' };
   var ny = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2).toLowerCase();
   if (!C[ny]) {
     ny = 'en';
@@ -68,6 +69,7 @@
       <option value="hu">Magyar</option><option value="en">English</option><option value="de">Deutsch</option>
       <option value="es">Español</option><option value="pl">Polski</option><option value="ro">Română</option>
       <option value="ru">Русский</option><option value="uk">Українська</option>
+      <option value="sv">Svenska</option><option value="fi">Suomi</option><option value="fr">Français</option>
     </select>
   </div>
   <h1 data-t="cim"></h1>
@@ -117,6 +119,7 @@
       bevezeto: 'Itt kérheted a PrepperPapa-fiókod és a hozzá tartozó adatok végleges törlését, az app nélkül is.',
       kozos_fiok: 'Ez egy közös fiók a PrepperPapához és a Wordlighthoz: a törlés után egyikbe sem tudsz vele belépni, és a fiók adatai mindkét alkalmazásból törlődnek; ami jogszabály vagy a visszaélések elleni védelem miatt megmarad, azt a törlési oldal sorolja fel.',
       cim_wl: 'Wordlight- és PrepperPapa-fiók törlése',
+      appban_wl: 'Az appban ugyanez (bejelentkezve): Az alkalmazás beállításai › Fiók és hírlevél › Fiók törlése.',
       appban: 'Az appban ugyanez: Profil › Fiók › Fiók törlése.',
       mi_torlodik: 'Ami törlődik',
       torlodik: ['a fiókod: az e-mail-címed, a jelszavad és a belépési adataid',
@@ -144,6 +147,7 @@
       bevezeto: 'Here you can request the permanent deletion of your PrepperPapa account and its data, without the app.',
       kozos_fiok: 'It is one shared account for PrepperPapa and Wordlight: after deletion you cannot sign in to either app with it, and the account\'s data is deleted from both apps; what we must keep by law or to protect against abuse is listed on the deletion page.',
       cim_wl: 'Delete your Wordlight and PrepperPapa account',
+      appban_wl: 'In the app (signed in): App settings › Account and newsletter › Delete account.',
       appban: 'In the app: Profile › Account › Delete account.',
       mi_torlodik: 'What is deleted',
       torlodik: ['your account: your e-mail address, password and sign-in data',
@@ -171,6 +175,7 @@
       bevezeto: 'Hier kannst du die endgültige Löschung deines PrepperPapa-Kontos und der zugehörigen Daten beantragen, auch ohne die App.',
       kozos_fiok: 'Es ist ein gemeinsames Konto für PrepperPapa und Wordlight: Nach der Löschung kannst du dich damit in keiner der beiden Apps mehr anmelden, und die Daten des Kontos werden aus beiden Apps gelöscht; was wir aufgrund gesetzlicher Pflichten oder zum Schutz vor Missbrauch aufbewahren müssen, steht auf der Löschseite.',
       cim_wl: 'Wordlight- und PrepperPapa-Konto löschen',
+      appban_wl: 'In der App (angemeldet): App-Einstellungen › Konto und Newsletter › Konto löschen.',
       appban: 'In der App: Profil › Konto › Konto löschen.',
       mi_torlodik: 'Was gelöscht wird',
       torlodik: ['dein Konto: deine E-Mail-Adresse, dein Passwort und deine Anmeldedaten',
@@ -198,6 +203,7 @@
       bevezeto: 'Aquí puedes solicitar la eliminación definitiva de tu cuenta de PrepperPapa y de sus datos, también sin la app.',
       kozos_fiok: 'Es una cuenta común para PrepperPapa y Wordlight: después de eliminarla no podrás iniciar sesión con ella en ninguna de las dos apps, y los datos de la cuenta se eliminan de ambas; lo que debemos conservar por ley o para proteger contra abusos se indica en la página de eliminación.',
       cim_wl: 'Eliminar tu cuenta de Wordlight y PrepperPapa',
+      appban_wl: 'En la app (con la sesión iniciada): Ajustes de la app › Cuenta y boletín › Eliminar cuenta.',
       appban: 'En la app: Perfil › Cuenta › Eliminar cuenta.',
       mi_torlodik: 'Qué se elimina',
       torlodik: ['tu cuenta: tu dirección de correo, tu contraseña y tus datos de acceso',
@@ -225,6 +231,7 @@
       bevezeto: 'Tutaj możesz poprosić o trwałe usunięcie konta PrepperPapa i powiązanych z nim danych, także bez aplikacji.',
       kozos_fiok: 'To jedno wspólne konto dla PrepperPapa i Wordlight: po usunięciu nie zalogujesz się nim do żadnej z tych aplikacji, a dane konta zostaną usunięte z obu; to, co musimy zachować z mocy prawa lub w celu ochrony przed nadużyciami, wymienia strona usuwania konta.',
       cim_wl: 'Usuń konto Wordlight i PrepperPapa',
+      appban_wl: 'W aplikacji (po zalogowaniu): Ustawienia aplikacji › Konto i newsletter › Usuń konto.',
       appban: 'W aplikacji: Profil › Konto › Usuń konto.',
       mi_torlodik: 'Co zostanie usunięte',
       torlodik: ['Twoje konto: adres e-mail, hasło i dane logowania',
@@ -252,6 +259,7 @@
       bevezeto: 'Aici poți cere ștergerea definitivă a contului PrepperPapa și a datelor asociate, chiar și fără aplicație.',
       kozos_fiok: 'Este un cont comun pentru PrepperPapa și Wordlight: după ștergere nu te mai poți autentifica cu el în niciuna dintre aplicații, iar datele contului sunt șterse din ambele; ce trebuie să păstrăm prin lege sau pentru protecția împotriva abuzurilor este enumerat pe pagina de ștergere.',
       cim_wl: 'Șterge contul Wordlight și PrepperPapa',
+      appban_wl: 'În aplicație (după autentificare): Setările aplicației › Cont și buletin informativ › Șterge contul.',
       appban: 'În aplicație: Profil › Cont › Șterge contul.',
       mi_torlodik: 'Ce se șterge',
       torlodik: ['contul tău: adresa de e-mail, parola și datele de conectare',
@@ -279,6 +287,7 @@
       bevezeto: 'Здесь можно запросить окончательное удаление аккаунта PrepperPapa и связанных с ним данных, даже без приложения.',
       kozos_fiok: 'Это один общий аккаунт для PrepperPapa и Wordlight: после удаления ты не сможешь войти с ним ни в одно из приложений, а данные аккаунта будут удалены из обоих; то, что мы обязаны сохранить по закону или для защиты от злоупотреблений, перечислено на странице удаления.',
       cim_wl: 'Удаление аккаунта Wordlight и PrepperPapa',
+      appban_wl: 'В приложении (после входа): Настройки приложения › Аккаунт и рассылка › Удалить аккаунт.',
       appban: 'В приложении: Профиль › Аккаунт › Удалить аккаунт.',
       mi_torlodik: 'Что удаляется',
       torlodik: ['твой аккаунт: адрес электронной почты, пароль и данные входа',
@@ -306,6 +315,7 @@
       bevezeto: 'Тут можна попросити остаточно видалити обліковий запис PrepperPapa і пов’язані з ним дані, навіть без застосунку.',
       kozos_fiok: 'Це один спільний обліковий запис для PrepperPapa і Wordlight: після видалення ти не зможеш увійти з ним у жоден із застосунків, а дані облікового запису буде видалено з обох; те, що ми мусимо зберегти за законом або для захисту від зловживань, перелічено на сторінці видалення.',
       cim_wl: 'Видалення облікового запису Wordlight і PrepperPapa',
+      appban_wl: 'У застосунку (після входу): Налаштування застосунку › Обліковий запис і розсилка › Видалити обліковий запис.',
       appban: 'У застосунку: Профіль › Обліковий запис › Видалити обліковий запис.',
       mi_torlodik: 'Що видаляється',
       torlodik: ['твій обліковий запис: адреса пошти, пароль і дані входу',
@@ -328,7 +338,117 @@
       kerdes: 'Є запитання?',
       h_email: 'Введи правильну адресу пошти.', h_kod: 'Код складається з 6 цифр.', h_hibas: 'Неправильний код.',
       h_lejart: 'Термін дії коду минув або спроби вичерпано. Запроси новий код.', h_sok: 'Забагато спроб. Зачекай кілька хвилин.',
-      h_szerver: 'Зараз видалити не вдалося. Спробуй ще раз за кілька хвилин.', h_halo: 'Немає зв’язку із сервером. Перевір інтернет.' }
+      h_szerver: 'Зараз видалити не вдалося. Спробуй ще раз за кілька хвилин.', h_halo: 'Немає зв’язку із сервером. Перевір інтернет.' },
+    // sv, fi, fr (card 7bd4a6ec): Istvan's translations of the signed table (wl-fiok-torles-szoveg v7 740e5b75); no PP appban (falls back to en
+    // on the PrepperPapa host); the Wordlight host shows appban_wl
+    sv: {
+      cim: 'Radera ditt PrepperPapa-konto',
+      bevezeto: 'Här kan du begära att ditt PrepperPapa-konto och dess uppgifter raderas permanent, även utan appen.',
+      kozos_fiok: 'Det är ett gemensamt konto för PrepperPapa och Wordlight: efter raderingen kan du inte logga in med det i någon av apparna, och kontots uppgifter raderas från båda apparna; det vi måste spara enligt lag eller för att skydda mot missbruk anges på raderingssidan.',
+      cim_wl: 'Radera ditt Wordlight- och PrepperPapa-konto',
+      appban_wl: 'I appen (inloggad): Appinställningar › Konto och nyhetsbrev › Radera konto.',
+      mi_torlodik: 'Det här raderas',
+      torlodik: ['ditt konto: din e-postadress, ditt lösenord och dina inloggningsuppgifter',
+        'de rum där du är värd, med alla deras meddelanden',
+        'dina medlemskap i andra rum, ditt namn och din profilbild',
+        'dina meddelanden i andra rum (på deras plats står kvar en markering om att meddelandet har raderats)',
+        'dina aviseringsprenumerationer, dina blockeringar och den feedback du har skickat'],
+      mi_marad: 'Det här sparas',
+      marad: ['köpverifikationen för premium som du har köpt (bokföringsskyldighet); premium fortsätter att fungera på enheter som redan är upplåsta, men kan inte kopplas till en ny enhet',
+        'anmälningar som andra har gjort om dig och kopian av det anmälda meddelandet, i högst 12 månader efter modereringsbeslutet; de anmälningar du själv har gjort, utan namn och e-postadress',
+        'i värvningsprogrammet ett envägsavtryck av din e-postadress, avsett att inte kunna återställas, och datumet för inlösen, i högst 24 månader, som skydd mot missbruk; Gerah-krediteringarna i den gemensamma boken, utan namn och e-postadress; om du registrerar dig igen med samma e-postadress inom 24 månader får du tillbaka de Gerah du fått för värvningar',
+        'raderade uppgifter kan finnas kvar i säkerhetskopior i högst cirka 12 veckor, därefter tas de bort',
+        'uppgifter som lagras på din telefon: ta bort appen för att radera dem'],
+      email_cimke: 'Ditt kontos e-postadress',
+      kod_kuldes: 'Skicka raderingskod',
+      kod_elkuldve: 'Om ett PrepperPapa-konto hör till den här adressen har vi skickat en 6-siffrig raderingskod dit. Kontrollera din e-post (även skräppostmappen). Koden gäller i 10 minuter.',
+      kod_cimke: 'Raderingskod',
+      ertem: 'Jag förstår att raderingen är permanent och inte kan ångras.',
+      mentes_figyelem: 'Innan du raderar: Gerah på din telefon finns kvar efter att kontot har raderats, men går förlorad om du tar bort appen eller förlorar telefonen. Om du vill kunna återställa den senare, gör först en säkerhetskopia och spara Gerah med ett lösenord.',
+      torles_gomb: 'Radera kontot permanent',
+      uj_kod: 'Begär en ny kod',
+      kesz_cim: 'Ditt konto har raderats.',
+      kesz_szoveg: 'Ditt PrepperPapa-konto och dess uppgifter har raderats permanent.',
+      kerdes: 'Har du frågor?',
+      h_email: 'Ange en giltig e-postadress.',
+      h_kod: 'Koden består av 6 siffror.',
+      h_hibas: 'Fel kod.',
+      h_lejart: 'Koden har gått ut eller så har försöken tagit slut. Begär en ny kod.',
+      h_sok: 'För många försök. Vänta några minuter.',
+      h_szerver: 'Raderingen kunde inte genomföras just nu. Försök igen om några minuter.',
+      h_halo: 'Ingen anslutning till servern. Kontrollera internetanslutningen.' },
+    fi: {
+      cim: 'Poista PrepperPapa-tilisi',
+      bevezeto: 'Täällä voit pyytää PrepperPapa-tilisi ja siihen liittyvien tietojen pysyvää poistamista, myös ilman sovellusta.',
+      kozos_fiok: 'Tämä on PrepperPapan ja Wordlightin yhteinen tili: poiston jälkeen et voi kirjautua sillä kumpaankaan sovellukseen, ja tilin tiedot poistetaan molemmista sovelluksista; se, mitä meidän on säilytettävä lain perusteella tai väärinkäytösten estämiseksi, luetellaan poistosivulla.',
+      cim_wl: 'Poista Wordlight- ja PrepperPapa-tilisi',
+      appban_wl: 'Sovelluksessa (kirjautuneena): Sovelluksen asetukset › Tili ja uutiskirje › Poista tili.',
+      mi_torlodik: 'Mitä poistetaan',
+      torlodik: ['tilisi: sähköpostiosoitteesi, salasanasi ja kirjautumistietosi',
+        'huoneet, joiden isäntä olet, kaikkine viesteineen',
+        'jäsenyytesi muissa huoneissa, nimesi ja profiilikuvasi',
+        'viestisi muissa huoneissa (niiden paikalle jää merkintä poistetusta viestistä)',
+        'ilmoitustilauksesi, estosi ja lähettämäsi palaute'],
+      mi_marad: 'Mitä säilytetään',
+      marad: ['ostamasi premiumin ostotosite (kirjanpitovelvollisuus); premium toimii edelleen jo avatuissa laitteissa, mutta sitä ei voi liittää uuteen laitteeseen',
+        'muiden sinusta tekemät ilmoitukset ja kopio ilmoitetusta viestistä enintään 12 kuukauden ajan moderointipäätöksen jälkeen; tekemäsi ilmoitukset ilman nimeä ja sähköpostiosoitetta',
+        'suositteluohjelmassa sähköpostiosoitteesi yksisuuntainen, palautumattomaksi tarkoitettu tunniste ja lunastuksen päivämäärä enintään 24 kuukauden ajan väärinkäytösten estämiseksi; Gerah-hyvitykset yhteisessä kirjassa ilman nimeä ja sähköpostiosoitetta; jos rekisteröidyt uudelleen samalla sähköpostiosoitteella 24 kuukauden kuluessa, saat takaisin suosittelusta saamasi Gerahit',
+        'poistetut tiedot voivat vielä näkyä varmuuskopioissa enintään noin 12 viikon ajan, minkä jälkeen ne poistuvat',
+        'puhelimeesi tallennetut tiedot: poista sovellus poistaaksesi ne'],
+      email_cimke: 'Tilisi sähköpostiosoite',
+      kod_kuldes: 'Lähetä poistokoodi',
+      kod_elkuldve: 'Jos tähän osoitteeseen liittyy PrepperPapa-tili, lähetimme siihen 6-numeroisen poistokoodin. Tarkista sähköpostisi (myös roskapostikansio). Koodi on voimassa 10 minuuttia.',
+      kod_cimke: 'Poistokoodi',
+      ertem: 'Ymmärrän, että poisto on pysyvä eikä sitä voi perua.',
+      mentes_figyelem: 'Ennen kuin poistat: puhelimessasi oleva Gerah säilyy tilin poistamisen jälkeen, mutta se menetetään, jos poistat sovelluksen tai kadotat puhelimen. Jos haluat palauttaa sen myöhemmin, tee ensin varmuuskopio ja tallenna Gerah salasanalla.',
+      torles_gomb: 'Poista tili pysyvästi',
+      uj_kod: 'Pyydä uusi koodi',
+      kesz_cim: 'Tilisi on poistettu.',
+      kesz_szoveg: 'PrepperPapa-tilisi ja siihen liittyvät tiedot on poistettu pysyvästi.',
+      kerdes: 'Onko sinulla kysyttävää?',
+      h_email: 'Anna kelvollinen sähköpostiosoite.',
+      h_kod: 'Koodissa on 6 numeroa.',
+      h_hibas: 'Väärä koodi.',
+      h_lejart: 'Koodi on vanhentunut tai yritykset ovat loppuneet. Pyydä uusi koodi.',
+      h_sok: 'Liian monta yritystä. Odota muutama minuutti.',
+      h_szerver: 'Poistoa ei voitu tehdä juuri nyt. Yritä uudelleen muutaman minuutin kuluttua.',
+      h_halo: 'Ei yhteyttä palvelimeen. Tarkista internetyhteys.' },
+    fr: {
+      cim: 'Supprimer votre compte PrepperPapa',
+      bevezeto: 'Ici, vous pouvez demander la suppression définitive de votre compte PrepperPapa et de ses données, même sans l’application.',
+      kozos_fiok: 'Il s’agit d’un compte commun à PrepperPapa et à Wordlight : après la suppression, vous ne pouvez plus vous connecter avec ce compte à aucune des deux applications, et les données du compte sont supprimées des deux applications ; ce que nous devons conserver en vertu de la loi ou pour prévenir les abus est indiqué sur la page de suppression.',
+      cim_wl: 'Supprimer votre compte Wordlight et PrepperPapa',
+      appban_wl: 'Dans l’application (après connexion) : Paramètres de l\'application › Compte et newsletter › Supprimer le compte.',
+      mi_torlodik: 'Ce qui est supprimé',
+      torlodik: ['votre compte : votre adresse e-mail, votre mot de passe et vos données de connexion',
+        'les salons dont vous êtes l’hôte, avec tous leurs messages',
+        'vos adhésions à d’autres salons, votre nom et votre photo de profil',
+        'vos messages dans d’autres salons (une mention « message supprimé » reste à leur place)',
+        'vos abonnements aux notifications, vos blocages et les retours que vous avez envoyés'],
+      mi_marad: 'Ce qui est conservé',
+      marad: ['la pièce justificative de l’achat du premium que vous avez acheté (obligation comptable) ; le premium continue de fonctionner sur les appareils déjà déverrouillés, mais ne peut pas être associé à un nouvel appareil',
+        'les signalements faits par d’autres à votre sujet et la copie du message signalé, pendant 12 mois au plus après la décision de modération ; les signalements que vous avez faits, sans nom ni adresse e-mail',
+        'dans le programme de parrainage, une empreinte à sens unique de votre adresse e-mail, conçue pour être irréversible, et la date d’utilisation, pendant 24 mois au plus, pour prévenir les abus ; les crédits Gerah dans le registre commun, sans nom ni adresse e-mail ; si vous vous réinscrivez avec la même adresse e-mail dans les 24 mois, vous récupérez les Gerah reçus pour vos parrainages',
+        'les données supprimées peuvent encore figurer dans les sauvegardes pendant environ 12 semaines au plus, puis elles en sont retirées',
+        'les données stockées sur votre téléphone : désinstallez l’application pour les supprimer'],
+      email_cimke: 'L’adresse e-mail de votre compte',
+      kod_kuldes: 'Envoyer le code de suppression',
+      kod_elkuldve: 'Si un compte PrepperPapa est associé à cette adresse, nous y avons envoyé un code de suppression à 6 chiffres. Consultez vos e-mails (et le dossier des indésirables). Le code est valable 10 minutes.',
+      kod_cimke: 'Code de suppression',
+      ertem: 'Je comprends que la suppression est définitive et ne peut pas être annulée.',
+      mentes_figyelem: 'Avant de supprimer : les Gerah sur votre téléphone restent après la suppression du compte, mais ils sont perdus si vous supprimez l’application ou perdez le téléphone. Si vous voulez les restaurer plus tard, faites d’abord une sauvegarde et enregistrez les Gerah avec un mot de passe.',
+      torles_gomb: 'Supprimer définitivement le compte',
+      uj_kod: 'Demander un nouveau code',
+      kesz_cim: 'Votre compte a été supprimé.',
+      kesz_szoveg: 'Votre compte PrepperPapa et ses données ont été définitivement supprimés.',
+      kerdes: 'Une question ?',
+      h_email: 'Saisissez une adresse e-mail valide.',
+      h_kod: 'Le code comporte 6 chiffres.',
+      h_hibas: 'Code incorrect.',
+      h_lejart: 'Le code a expiré ou le nombre d’essais est épuisé. Demandez un nouveau code.',
+      h_sok: 'Trop d’essais. Patientez quelques minutes.',
+      h_szerver: 'La suppression n’a pas pu être effectuée pour le moment. Réessayez dans quelques minutes.',
+      h_halo: 'Pas de connexion au serveur. Vérifiez votre connexion Internet.' }
   };
   var NYELVEK = Object.keys(T);
   // served by the gate -> same origin; anywhere else -> the gate's public address (CORS allowed for listed origins)
@@ -359,7 +479,7 @@
   var ny = nyelvValaszt();
   // the gate adds <meta name="kapu-app" content="wordlight"> on the Wordlight host (app.wordlight.hu): only the page title differs there
   var WL = !!document.querySelector('meta[name="kapu-app"][content="wordlight"]');
-  function t(k) { if (k === 'cim' && WL) k = 'cim_wl'; return (T[ny] && T[ny][k] != null) ? T[ny][k] : T.en[k]; }
+  function t(k) { if (k === 'cim' && WL) k = 'cim_wl'; if (k === 'appban' && WL) k = 'appban_wl'; return (T[ny] && T[ny][k] != null) ? T[ny][k] : T.en[k]; }
   function rajzol() {
     document.documentElement.lang = ny;
     // the Wordlight host (Marveen 44769): the tab is the signed title ALONE and the header brand is Wordlight; every other host as before
