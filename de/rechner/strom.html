@@ -371,6 +371,7 @@ const $ = id => document.getElementById(id);
 function ppUtolsoHely(){ return {lat:47.4979, lng:19.0402}; }
 function ppLocale(){ return 'de-DE'; }
 function ppSzam(x){ return Math.round(x).toLocaleString(ppLocale()); }
+function ppForditKitolt(sz, o){ return ppForditSzoveg(sz).replace(/\{(\w+)\}/g, (_, k) => (o && o[k] != null) ? String(o[k]) : ''); }
 
 function esc(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
@@ -677,20 +678,22 @@ $('araSzamol').onclick = ()=>{
     el.innerHTML='<p class="note koordfigy">Tölts ki legalább egy sort: hány darab, hány watt, hány óra naponta.</p>';
     el.style.display='block'; return;
   }
-  const fej = (r.napok===Infinity) ? 'Nem fogy el'
-    : (r.napok>=1 ? Math.round(r.napok*10)/10+' nap' : Math.round(r.napok*24)+' óra');
+  const T = ppForditSzoveg, TK = ppForditKitolt;
+  const hu = ppLocale().slice(0,2) === 'hu';
+  const fej = (r.napok===Infinity) ? T('Nem fogy el')
+    : (r.napok>=1 ? TK('{n} nap', {n:Math.round(r.napok*10)/10}) : TK('{n} óra', {n:Math.round(r.napok*24)}));
+  const gepNev = T(r.nev);
 
   // 1) A TELJESITMENY-KORLAT -- ez fog meg azonnal, meg mielott a wattora szamitana
   let fig='';
   if(r.maxW>0 && r.csucsW>r.maxW){
-    fig += '<p class="note koordfigy"><b>Ez nem fér el egyszerre.</b> A felsorolt fogyasztók együtt '
-      + Math.round(r.csucsW)+' wattot kérnek, a gép '+r.maxW+' wattot tud leadni. '
-      + 'Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír. '
-      + 'Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.</p>';
+    fig += '<p class="note koordfigy"><b>'+T('Ez nem fér el egyszerre.')+'</b> '
+      + TK('A felsorolt fogyasztók együtt {w} wattot kérnek, a gép {max} wattot tud leadni. Nem attól múlik, hogy mekkora a wattórája: ennyit egyszerre nem bír. Vagy nagyobb teljesítményű gép kell, vagy nem egyszerre kell működtetni őket.',
+          {w:Math.round(r.csucsW), max:r.maxW})+'</p>';
   } else if(r.maxW>0 && r.induloW>r.maxW){
-    fig += '<p class="note koordfigy"><b>Az indulási áram kiviheti.</b> A folyamatos fogyasztás belefér, '
-      + 'de a motoros készülék induláskor kb. '+Math.round(r.induloW)+' wattot húz pár másodpercig, '
-      + 'a gép '+r.maxW+' wattos. Ilyenkor a gép lekapcsol, pedig „papíron belefért volna".</p>';
+    fig += '<p class="note koordfigy"><b>'+T('Az indulási áram kiviheti.')+'</b> '
+      + TK('A folyamatos fogyasztás belefér, de a motoros készülék induláskor kb. {w} wattot húz pár másodpercig, a gép {max} wattos. Ilyenkor a gép lekapcsol, pedig „papíron belefért volna".',
+          {w:Math.round(r.induloW), max:r.maxW})+'</p>';
   }
 
   // 2) A KERT NAPOKHOZ MENNYI KELL, es melyik gep tudja
@@ -698,38 +701,35 @@ $('araSzamol').onclick = ()=>{
   if(r.kertNap>0 && r.nettoNap>0){
     const eleg = r.hasznos >= r.kellWh;
     const jok = ARA_GEPEK.filter(g=>g.id!=='kezi' && g.wh*0.9 >= r.kellWh && (!g.w || g.w >= r.csucsW));
-    ajanl = '<p class="note"><b>'+r.kertNap+' napra '+Math.round(r.kellWh)+' Wh valóban felhasználható energia kell</b> '
-      + '(névlegesen kb. '+Math.round(r.kellNevleges)+' Wh, a veszteség miatt). '
-      + (eleg ? 'A választott gép ezt tudja.' : 'A választott gép ehhez kevés.')+'</p>';
-    if(!eleg && jok.length) ajanl += '<p class="note">Ezek elegendők lennének erre a listára: '
-      + jok.slice(0,3).map(apTeljesNev).join(', ')+'.</p>';
+    ajanl = '<p class="note"><b>'+TK('{napra} {wh} Wh valóban felhasználható energia kell', {napra:(hu ? r.kertNap+' napra' : TK('{n} nap', {n:r.kertNap})), wh:Math.round(r.kellWh)})+'</b> '
+      + TK(eleg ? '(névlegesen kb. {nom} Wh, a veszteség miatt). A választott gép ezt tudja.' : '(névlegesen kb. {nom} Wh, a veszteség miatt). A választott gép ehhez kevés.', {nom:Math.round(r.kellNevleges)})+'</p>';
+    if(!eleg && jok.length) ajanl += '<p class="note">'+TK('Ezek elegendők lennének erre a listára: {lista}.', {lista:jok.slice(0,3).map(g=>T(apTeljesNev(g))).join(', ')})+'</p>';
   }
 
-  const sorok = r.tetelek.map(t=>'<tr><td>'+t.nev+(t.motor?' <small>(motoros)</small>':'')
-    +'</td><td style="text-align:right">'+t.db+' × '+t.w+' W</td>'
-    +'<td style="text-align:right">'+t.ora+' ó</td>'
-    +'<td style="text-align:right">'+Math.round(t.wh)+' Wh</td></tr>').join('');
+  const sorok = r.tetelek.map(t=>'<tr><td>'+t.nev+(t.motor?' <small>'+T('(motoros)')+'</small>':'')
+    +'</td><td style="text-align:right">'+TK('{db} × {w} W', {db:t.db, w:t.w})+'</td>'
+    +'<td style="text-align:right">'+TK('{n} ó', {n:t.ora})+'</td>'
+    +'<td style="text-align:right">'+TK('{n} Wh', {n:Math.round(t.wh)})+'</td></tr>').join('');
 
   el.innerHTML='<div class="koorddoboz"><p class="eginagy">'+fej+'</p>'
     + '<p class="note">'+(r.napok===Infinity
-        ? 'A napelem naponta '+Math.round(-r.nettoNap)+' wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap '+Math.round(2*r.napiWh)+' wattórát vinne el a tartalékból.'
-        : 'Ennyi ideig tart '+ppNevelo(r.nev)+r.nev+' ezzel a listával.')+'</p>'
+        ? TK('A napelem naponta {n} wattórával többet ad, mint amennyit elhasználsz. Ez így önfenntartó, de csak amíg süt: két borús nap {m} wattórát vinne el a tartalékból.', {n:Math.round(-r.nettoNap), m:Math.round(2*r.napiWh)})
+        : TK('Ennyi ideig tart {az}{nev} ezzel a listával.', {az:ppNevelo(r.nev), nev:gepNev}))+'</p>'
     + fig
-    + '<p class="note"><b>Napi fogyasztás: '+Math.round(r.napiWh)+' Wh</b>'
-    + (r.panelW ? ' &nbsp;|&nbsp; <b>napelem: +'+Math.round(r.napelemWh)+' Wh</b>' : '')
-    + ' &nbsp;|&nbsp; <b>csúcsterhelés: '+Math.round(r.csucsW)+' W</b>'
-    + (r.maxW ? ' (a gép '+r.maxW+' W)' : '')+'</p>'
+    + '<p class="note"><b>'+TK('Napi fogyasztás: {n} Wh', {n:Math.round(r.napiWh)})+'</b>'
+    + (r.panelW ? ' &nbsp;|&nbsp; <b>'+TK('napelem: +{n} Wh', {n:Math.round(r.napelemWh)})+'</b>' : '')
+    + ' &nbsp;|&nbsp; <b>'+TK('csúcsterhelés: {n} W', {n:Math.round(r.csucsW)})+'</b>'
+    + (r.maxW ? ' '+TK('(a gép {n} W)', {n:r.maxW}) : '')+'</p>'
     + '<table class="aratabla"><tbody>'+sorok+'</tbody></table>'
     + ajanl
-    + '<p class="note">'+Math.round(r.wh)+' Wh névlegesből '+Math.round(r.hasznos)+' Wh a valóban felhasználható. '+r.megj+'</p>'
-    + (r.panelW ? '<p class="note"><b>A napelem: '+r.nap.nev+', '+r.nap.evszak+', '+r.nap.ido+'.</b> '
-        + 'Ez nagyjából '+(Math.round(r.nap.psh*10)/10).toString().replace('.',',')+' napfényórának felel meg, tehát napi kb. '
-        + Math.round(r.napelemWh)+' Wh jön be. A névleges teljesítmény 70 százalékával számolunk: '
-        + 'az állásszög, a hő és a töltésvezérlő mind levesz belőle. '
+    + '<p class="note">'+TK('{wh} Wh névlegesből {h} Wh a valóban felhasználható.', {wh:Math.round(r.wh), h:Math.round(r.hasznos)})+' '+T(r.megj)+'</p>'
+    + (r.panelW ? '<p class="note"><b>'+TK('A napelem: {nev}, {evszak}, {ido}.', {nev:T(r.nap.nev), evszak:T(r.nap.evszak), ido:T(r.nap.ido)})+'</b> '
+        + TK('Ez nagyjából {psh} napfényórának felel meg, tehát napi kb. {wh} Wh jön be. A névleges teljesítmény 70 százalékával számolunk: az állásszög, a hő és a töltésvezérlő mind levesz belőle.',
+            {psh:(Math.round(r.nap.psh*10)/10).toString().replace('.',','), wh:Math.round(r.napelemWh)})+' '
         + (isFinite(r.toltesNap)
-            ? '<b>'+(ppNevelo(r.nev)==='az '?'Az ':'A ')+r.nev+' teletöltése ilyen időben '
-              + (r.toltesNap<1 ? Math.round(r.toltesNap*24)+' óra' : (Math.round(r.toltesNap*10)/10).toString().replace('.',',')+' nap')
-              + '</b>, ha közben nem használod.'
+            ? '<b>'+TK('{az}{nev} teletöltése ilyen időben {ido}', {az:(ppNevelo(r.nev)==='az '?'Az ':'A '), nev:gepNev,
+                ido:(r.toltesNap<1 ? TK('{n} óra', {n:Math.round(r.toltesNap*24)}) : TK('{n} nap', {n:(Math.round(r.toltesNap*10)/10).toString().replace('.',',')}))})
+              + '</b>'+T(', ha közben nem használod.')
             : '')
         + '</p>'
       : '')

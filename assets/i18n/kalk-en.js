@@ -13,6 +13,7 @@ Object.assign(S[ny], {
  "(CB vagy rövidhullám).": "(CB or shortwave).",
  "A panelt a telefon tájolójával is a helyére igazíthatod: a kamerakép rárajzolja a nap pályáját, és a tájoló a panel irányára mutat. Ez a PrepperPapa alkalmazásban működik.": "You can also aim the panel with the phone's compass: the camera view draws the sun's path on the picture, and the compass points to the panel's direction. This works in the PrepperPapa app.",
  "Nézd meg az alkalmazást": "See the app",
- "alapértelmezett hely: Budapest": "default place: Budapest"
+ "alapértelmezett hely: Budapest": "default place: Budapest",
+ "{n} óra": "{n} h"
 });
 })();

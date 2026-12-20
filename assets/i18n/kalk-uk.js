@@ -42,6 +42,7 @@ Object.assign(S[ny], {
  "ALLPOWERS SP039 (600 W)": "ALLPOWERS SP039 (600 Вт)",
  "A panelt a telefon tájolójával is a helyére igazíthatod: a kamerakép rárajzolja a nap pályáját, és a tájoló a panel irányára mutat. Ez a PrepperPapa alkalmazásban működik.": "Панель можна навести й компасом телефона: на зображенні з камери малюється шлях сонця, а компас показує напрямок панелі. Це працює в застосунку PrepperPapa.",
  "Nézd meg az alkalmazást": "Переглянути застосунок",
- "alapértelmezett hely: Budapest": "місце за замовчуванням: Будапешт"
+ "alapértelmezett hely: Budapest": "місце за замовчуванням: Будапешт",
+ "{n} óra": "{n} год"
 });
 })();

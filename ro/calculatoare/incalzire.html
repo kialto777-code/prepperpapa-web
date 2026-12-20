@@ -344,6 +344,7 @@ const $ = id => document.getElementById(id);
 function ppUtolsoHely(){ return {lat:47.4979, lng:19.0402}; }
 function ppLocale(){ return 'ro-RO'; }
 function ppSzam(x){ return Math.round(x).toLocaleString(ppLocale()); }
+function ppForditKitolt(sz, o){ return ppForditSzoveg(sz).replace(/\{(\w+)\}/g, (_, k) => (o && o[k] != null) ? String(o[k]) : ''); }
 
 function esc(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
@@ -383,16 +384,16 @@ $('futSzamol').onclick = ()=>{
   if(!r.kwh){ el.innerHTML='<p class="note koordfigy">Tölts ki minden mezőt.</p>'; el.style.display='block'; return; }
   let html='<div class="koorddoboz">';
   if(r.mod==='fa'){
-    html+='<p class="eginagy">'+Math.round(r.kg)+' kg fa, ez körülbelül '+(Math.round(r.m3*10)/10)+' ömlesztett köbméter</p>'
-      + '<p class="note">Napi '+Math.round(r.kwhNap)+' kWh hőigénnyel, összesen '+Math.round(r.kwh)+' kWh. '
-      + 'Légszáraz keményfával és 70 százalékos kályha-hatásfokkal számolva. Nedves fa ennek a felét adja, tehát kétszer annyi kell belőle.</p></div>';
+    html+='<p class="eginagy">'+ppForditKitolt('{kg} kg fa, ez körülbelül {m3} ömlesztett köbméter', {kg:Math.round(r.kg), m3:Math.round(r.m3*10)/10})+'</p>'
+      + '<p class="note">'+ppForditKitolt('Napi {nap} kWh hőigénnyel, összesen {ossz} kWh. Légszáraz keményfával és 70 százalékos kályha-hatásfokkal számolva. Nedves fa ennek a felét adja, tehát kétszer annyi kell belőle.', {nap:Math.round(r.kwhNap), ossz:Math.round(r.kwh)})+'</p></div>';
   } else {
-    html+='<p class="eginagy">'+Math.round(r.kg)+' kg gáz, ez '+(Math.round(r.palack*10)/10)+' darab 11,5 kilós palack</p>'
-      + '<p class="note">Napi '+Math.round(r.kwhNap)+' kWh hőigénnyel, összesen '+Math.round(r.kwh)+' kWh.</p></div>'
+    const T = ppForditSzoveg;
+    html+='<p class="eginagy">'+ppForditKitolt('{kg} kg gáz, ez {palack} darab 11,5 kilós palack', {kg:Math.round(r.kg), palack:Math.round(r.palack*10)/10})+'</p>'
+      + '<p class="note">'+ppForditKitolt('Napi {nap} kWh hőigénnyel, összesen {ossz} kWh.', {nap:Math.round(r.kwhNap), ossz:Math.round(r.kwh)})+'</p></div>'
       + '<div class="vizfigy">'
-      + '<p><b>PB-gázt zárt térben égetni életveszélyes lehet.</b> Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés: nem elég percenként kinyitni az ablakot.</p>'
-      + '<p><b>Párát is termel:</b> minden elégetett kiló gázból másfél liter víz kerül a levegőbe. Ettől penészedik a fal, és hidegebbnek érzed a szobát.</p>'
-      + '<p>Palackot soha ne tarts a lakótérben tartalékként, és ne a fűtés mellett.</p>'
+      + '<p><b>'+T('PB-gázt zárt térben égetni életveszélyes lehet.')+'</b> '+T('Szén-monoxid keletkezik, ami szagtalan, és álmodban öl meg. Kell mellé szén-monoxid-érzékelő, és kell folyamatos szellőzés: nem elég percenként kinyitni az ablakot.')+'</p>'
+      + '<p><b>'+T('Párát is termel:')+'</b> '+T('minden elégetett kiló gázból másfél liter víz kerül a levegőbe. Ettől penészedik a fal, és hidegebbnek érzed a szobát.')+'</p>'
+      + '<p>'+T('Palackot soha ne tarts a lakótérben tartalékként, és ne a fűtés mellett.')+'</p>'
       + '</div>';
   }
   el.innerHTML=html; el.style.display='block';
