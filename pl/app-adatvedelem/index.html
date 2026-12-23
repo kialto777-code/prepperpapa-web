@@ -232,7 +232,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <p class="nyelvek"><a href="/app-adatvedelem/" hreflang="hu">Magyar</a> <a href="/en/app-adatvedelem/" hreflang="en">English</a> <a href="/de/app-adatvedelem/" hreflang="de">Deutsch</a> <a href="/es/app-adatvedelem/" hreflang="es">Español</a> <b>Polski</b> <a href="/ro/app-adatvedelem/" hreflang="ro">Română</a> <a href="/ru/app-adatvedelem/" hreflang="ru">Русский</a> <a href="/uk/app-adatvedelem/" hreflang="uk">Українська</a> <a href="/sv/app-adatvedelem/" hreflang="sv">Svenska</a> <a href="/fi/app-adatvedelem/" hreflang="fi">Suomi</a> <a href="/fr/app-adatvedelem/" hreflang="fr">Français</a></p>
 <h1>Aplikacja PrepperPapa i aplikacja Wordlight: informacja o przetwarzaniu danych</h1>
 <p>Ta informacja dotyczy aplikacji <strong>PrepperPapa</strong> oraz aplikacji <strong>Wordlight</strong> (czytnika Biblii PrepperPapa, odrębnej aplikacji). Tam, gdzie obie aplikacje się różnią, zaznaczamy to osobno. Informacja o ochronie danych dla strony internetowej prepperpapa.hu jest odrębnym dokumentem.</p>
-<p><strong>Obowiązuje od: 17 grudnia 2026 (dnia publikacji).</strong></p>
+<p><strong>Obowiązuje od: 23 grudnia 2026 (dnia publikacji).</strong></p>
 <h2>1. W skrócie</h2>
 <ul>
 <li>Aplikację PrepperPapa zbudowaliśmy z myślą o używaniu offline: twój zapas, notatki, punkty na mapie, Karta alarmowa, Gerah i rozmowa z Noah zostają na twoim telefonie. Wordlight to czytnik Biblii: tekst jest na twoim telefonie, do czytania nie potrzebujesz konta.</li>
@@ -350,8 +350,8 @@ Serwer prowadzi dostawca usług hostingowych (zob. punkt 6), administratorem dan
 <li><strong>Dane:</strong> za każdy dzień liczba sekund poświęconych na czytanie Biblii i na modlitwę (najwyżej za ostatnie 400 dni), z jednym identyfikatorem na aplikację i na urządzenie. Z twoim kontem wiąże je skrót (hash) utworzony z twojego adresu e-mail; sam adres nie jest zapisywany w pliku. Serwer przechowuje te liczby w czytelnej postaci, bez szyfrowania end-to-end. Te dane mogą wskazywać na twoje przekonania religijne (art. 9 RODO).</li>
 <li><strong>Cel:</strong> aby sumował się czas spędzony w PrepperPapa i w Wordlight oraz na twoich różnych urządzeniach.</li>
 <li><strong>Podstawa prawna:</strong> twoja wyraźna zgoda (art. 9 ust. 2 lit. a RODO). Przełącznik jest w ustawieniach Biblii, domyślnie jest wyłączony, a samo zalogowanie się go nie włącza.</li>
-<li><strong>Cofnięcie zgody:</strong> jeśli ją wyłączysz, synchronizacja się zatrzymuje, a aplikacja proponuje usunięcie danych z serwera.</li>
-<li><strong>Jak długo:</strong> dopóki synchronizacja jest włączona i twoje konto istnieje. Dane są usuwane wraz z usunięciem konta; w kopiach zapasowych pozostają najwyżej przez około 12 tygodni.</li>
+<li><strong>Wyłączenie i cofnięcie zgody:</strong> przy wyłączaniu możesz wybrać. Po wstrzymaniu synchronizacja się zatrzymuje, dane na serwerze i twoja zgoda pozostają, a później możesz ją wznowić. Po cofnięciu zgody usuwamy dane z serwera, ale przez 30 dni możesz je jeszcze przywrócić w ustawieniach; potem są usuwane ostatecznie. Jeśli nie chcesz czekać, w ustawieniach możesz zażądać natychmiastowego, ostatecznego usunięcia, wpisując słowo potwierdzające. Dane na twoim telefonie pozostają w każdym przypadku.</li>
+<li><strong>Jak długo:</strong> dopóki twoje konto istnieje, a zgoda nie została cofnięta; po jej cofnięciu najwyżej przez 30 dni. Dane są usuwane wraz z usunięciem konta; w kopiach zapasowych pozostają najwyżej przez około 12 tygodni.</li>
 </ul>
 <h3>3.14. Kopia zapasowa na koncie (tylko jeśli ją włączysz)</h3>
 <ul>
@@ -399,8 +399,8 @@ Serwer prowadzi dostawca usług hostingowych (zob. punkt 6), administratorem dan
 <li><strong>Twoja własna lista modlitw:</strong> twoja własna lista modlitw, łącznie z dodanymi prośbami innych, trafia do synchronizacji osobnym przełącznikiem. Ten przełącznik też jest domyślnie wyłączony, a lista modlitw jest wysyłana tak samo, zaszyfrowana.</li>
 <li><strong>Cel:</strong> aby twoje dane Biblii były takie same na wszystkich twoich urządzeniach i w obu aplikacjach.</li>
 <li><strong>Podstawa prawna:</strong> twoja wyraźna zgoda (art. 6 ust. 1 lit. a RODO). Ponieważ dane mogą wskazywać na przekonania religijne, jednocześnie art. 9 ust. 2 lit. a RODO. Przełącznik jest w ustawieniach Biblii, domyślnie jest wyłączony, a samo zalogowanie się go nie włącza.</li>
-<li><strong>Cofnięcie zgody:</strong> jeśli ją wyłączysz, synchronizacja się zatrzymuje, a twoje zaszyfrowane dane na serwerze usuwamy. Dane na twoich telefonach pozostają.</li>
-<li><strong>Jak długo:</strong> dopóki synchronizacja jest włączona i twoje konto istnieje. Znaczniki usunięcia przechowujemy najwyżej 400 dni. Wraz z usunięciem konta wszystko jest usuwane; w kopiach zapasowych pozostaje najwyżej przez około 12 tygodni, również tam zaszyfrowane.</li>
+<li><strong>Wyłączenie i cofnięcie zgody:</strong> przy wyłączaniu możesz wybrać. Po wstrzymaniu synchronizacja się zatrzymuje, twoje zaszyfrowane dane na serwerze i twoja zgoda pozostają, a później możesz ją wznowić. Po cofnięciu zgody usuwamy twoje zaszyfrowane dane z serwera, ale przez 30 dni możesz je jeszcze przywrócić w ustawieniach; potem są usuwane ostatecznie. Jeśli nie chcesz czekać, w ustawieniach możesz zażądać natychmiastowego, ostatecznego usunięcia, wpisując słowo potwierdzające. Dane na twoich telefonach pozostają w każdym przypadku.</li>
+<li><strong>Jak długo:</strong> dopóki twoje konto istnieje, a zgoda nie została cofnięta; po jej cofnięciu najwyżej przez 30 dni. Znaczniki usunięcia przechowujemy najwyżej 400 dni. Wraz z usunięciem konta wszystko jest usuwane; w kopiach zapasowych pozostaje najwyżej przez około 12 tygodni, również tam zaszyfrowane.</li>
 </ul>
 <h3>3.19. Dziennik postu i wspólny post (Wordlight i Biblia PrepperPapa)</h3>
 <ul>
