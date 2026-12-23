@@ -45,6 +45,16 @@ Object.assign(S[ny], {
  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Do korzystania z {sav} potrzebny jest egzamin i znak wywoławczy. Egzamin można zdać wcześniej, i właśnie o to chodzi: w sytuacji kryzysowej jest już za późno, żeby zaczynać.",
  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Twoja widoczność to {ralatas} km, a teren i moc pozwalają na {terep} km: liczy się mniejsza z tych wartości.",
  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "Na {cel} km na tym paśmie moc nie wystarczy, żadna.",
- "{n} óra": "{n} godz."
+ "{n} óra": "{n} godz.",
+ "{n} liter": "{n} l",
+ "{m2} négyzetméter tetőről {mm} milliméter esőből, húsz százalék veszteséggel számolva. A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.": "{m2} m² dachu, {mm} mm deszczu, liczone z dwudziestoprocentową stratą. Liczy się rzut poziomy dachu, nie powierzchnia skośna: jego wielkość widziana z góry.",
+ "Ivásra és főzésre, három liter fejenként naponta: {fo} ember-nap.": "Do picia i gotowania, przy trzech litrach na osobę dziennie. Osobodni: {fo}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek és {gyer} gyereknek, {terh} mellett.": "Na tyle czasu wystarczą zapasy. Dorośli: {feln}, dzieci: {gyer}. Poziom aktywności: {terh}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek, {terh} mellett.": "Na tyle czasu wystarczą zapasy. Dorośli: {feln}. Poziom aktywności: {terh}.",
+ "Napi igény: {n} kcal": "Dzienne zapotrzebowanie: {n} kcal",
+ "készlet: {n} kcal": "zapas: {n} kcal",
+ "{nap} napra {kcal} kcal kell.": "Dni: {nap}. Potrzeba: {kcal} kcal.",
+ "Napnyugta {ido}, tehát világosban odaérsz, {tartalek} tartalékkal.": "Zachód słońca o {ido}, więc dojdziesz za dnia, z zapasem {tartalek}.",
+ "Napnyugta {ido}: ebből {sotet} már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.": "Zachód słońca o {ido}: {sotet} drogi wypadłoby po ciemku. Wyjdź wcześniej albo weź latarkę."
 });
 })();

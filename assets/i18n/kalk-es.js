@@ -45,6 +45,16 @@ Object.assign(S[ny], {
  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Para usar {sav} hace falta examen e indicativo. El examen se puede obtener de antemano, y eso es lo esencial: en una emergencia ya es tarde para empezar.",
  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Tu línea de visión es de {ralatas} km, y el terreno y la potencia permiten {terep} km: cuenta el menor de los dos.",
  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "A {cel} kilómetros en esta banda la potencia no basta, sea cual sea.",
- "{n} óra": "{n} h"
+ "{n} óra": "{n} h",
+ "{n} liter": "{n} l",
+ "{m2} négyzetméter tetőről {mm} milliméter esőből, húsz százalék veszteséggel számolva. A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.": "{m2} m² de tejado, {mm} mm de lluvia, calculado con un veinte por ciento de pérdida. Cuenta la proyección horizontal del tejado, no la superficie inclinada: su tamaño visto desde arriba.",
+ "Ivásra és főzésre, három liter fejenként naponta: {fo} ember-nap.": "Para beber y cocinar, a tres litros por persona y día. Días-persona: {fo}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek és {gyer} gyereknek, {terh} mellett.": "Esto es lo que dura la reserva. Adultos: {feln}, niños: {gyer}. Nivel de actividad: {terh}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek, {terh} mellett.": "Esto es lo que dura la reserva. Adultos: {feln}. Nivel de actividad: {terh}.",
+ "Napi igény: {n} kcal": "Necesidad diaria: {n} kcal",
+ "készlet: {n} kcal": "reserva: {n} kcal",
+ "{nap} napra {kcal} kcal kell.": "Días: {nap}. Necesarios: {kcal} kcal.",
+ "Napnyugta {ido}, tehát világosban odaérsz, {tartalek} tartalékkal.": "La puesta de sol es a las {ido}, así que llegarás de día, con {tartalek} de margen.",
+ "Napnyugta {ido}: ebből {sotet} már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.": "La puesta de sol es a las {ido}: {sotet} del camino sería a oscuras. Sal antes o lleva una linterna."
 });
 })();

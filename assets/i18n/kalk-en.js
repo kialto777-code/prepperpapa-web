@@ -45,6 +45,16 @@ Object.assign(S[ny], {
  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "To use {sav} you need an exam and a call sign. The exam can be taken in advance, and that is exactly the point: in an emergency it is too late to start.",
  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Your line of sight is {ralatas} km, and terrain and power allow {terep} km: the smaller of the two counts.",
  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "At {cel} kilometres on this band, power is not enough, no matter how much.",
- "{n} óra": "{n} h"
+ "{n} óra": "{n} h",
+ "{n} liter": "{n} L",
+ "{m2} négyzetméter tetőről {mm} milliméter esőből, húsz százalék veszteséggel számolva. A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.": "{m2} m² of roof, {mm} mm of rain, calculated with a twenty percent loss. The horizontal projection of the roof counts, not the sloped surface: its size as seen from above.",
+ "Ivásra és főzésre, három liter fejenként naponta: {fo} ember-nap.": "For drinking and cooking, at three litres per person per day. Person-days: {fo}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek és {gyer} gyereknek, {terh} mellett.": "This is how long the supplies last. Adults: {feln}, children: {gyer}. Activity level: {terh}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek, {terh} mellett.": "This is how long the supplies last. Adults: {feln}. Activity level: {terh}.",
+ "Napi igény: {n} kcal": "Daily need: {n} kcal",
+ "készlet: {n} kcal": "supplies: {n} kcal",
+ "{nap} napra {kcal} kcal kell.": "Days: {nap}. Needed: {kcal} kcal.",
+ "Napnyugta {ido}, tehát világosban odaérsz, {tartalek} tartalékkal.": "Sunset is at {ido}, so you will arrive in daylight, with {tartalek} to spare.",
+ "Napnyugta {ido}: ebből {sotet} már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.": "Sunset is at {ido}: {sotet} of the walk would be in the dark. Either leave earlier or take a lamp."
 });
 })();

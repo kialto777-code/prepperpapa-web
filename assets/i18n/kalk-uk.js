@@ -74,6 +74,16 @@ Object.assign(S[ny], {
  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Для використання {sav} потрібні іспит і позивний. Іспит можна скласти заздалегідь, і в цьому вся суть: у надзвичайній ситуації починати вже пізно.",
  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Твоя пряма видимість {ralatas} км, а рельєф і потужність дозволяють {terep} км: враховується менше з двох.",
  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "На {cel} км у цьому діапазоні потужності не вистачить, хоч скільки.",
- "{n} óra": "{n} год"
+ "{n} óra": "{n} год",
+ "{n} liter": "{n} л",
+ "{m2} négyzetméter tetőről {mm} milliméter esőből, húsz százalék veszteséggel számolva. A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.": "{m2} м² даху, {mm} мм дощу, розрахунок з урахуванням втрат у двадцять відсотків. Враховується горизонтальна проєкція даху, а не похила поверхня: яка вона завбільшки, якщо дивитися зверху.",
+ "Ivásra és főzésre, három liter fejenként naponta: {fo} ember-nap.": "На пиття й приготування їжі, із розрахунку три літри на людину на день. Людино-днів: {fo}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek és {gyer} gyereknek, {terh} mellett.": "На такий час вистачить запасів. Дорослі: {feln}, діти: {gyer}. Рівень навантаження: {terh}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek, {terh} mellett.": "На такий час вистачить запасів. Дорослі: {feln}. Рівень навантаження: {terh}.",
+ "Napi igény: {n} kcal": "Добова потреба: {n} ккал",
+ "készlet: {n} kcal": "запас: {n} ккал",
+ "{nap} napra {kcal} kcal kell.": "Днів: {nap}. Потрібно: {kcal} ккал.",
+ "Napnyugta {ido}, tehát világosban odaérsz, {tartalek} tartalékkal.": "Захід сонця о {ido}, тож ти дійдеш засвітла, із запасом {tartalek}.",
+ "Napnyugta {ido}: ebből {sotet} már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.": "Захід сонця о {ido}: {sotet} шляху довелося б іти в темряві. Вийди раніше або візьми ліхтар."
 });
 })();

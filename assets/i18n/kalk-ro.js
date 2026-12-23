@@ -45,6 +45,16 @@ Object.assign(S[ny], {
  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Pentru folosirea {sav} îți trebuie examen și indicativ. Examenul se poate lua din timp, și exact asta e ideea: într-o situație de urgență e deja prea târziu să începi.",
  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Vizibilitatea ta directă e de {ralatas} km, iar terenul și puterea permit {terep} km: contează cea mai mică dintre cele două.",
  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "La {cel} kilometri, pe această bandă puterea nu ajunge, oricât ar fi.",
- "{n} óra": "{n} h"
+ "{n} óra": "{n} h",
+ "{n} liter": "{n} l",
+ "{m2} négyzetméter tetőről {mm} milliméter esőből, húsz százalék veszteséggel számolva. A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.": "{m2} m² de acoperiș, {mm} mm de ploaie, calculat cu o pierdere de douăzeci la sută. Contează proiecția orizontală a acoperișului, nu suprafața înclinată: mărimea lui văzută de sus.",
+ "Ivásra és főzésre, három liter fejenként naponta: {fo} ember-nap.": "Pentru băut și gătit, la trei litri pe persoană pe zi. Zile-persoană: {fo}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek és {gyer} gyereknek, {terh} mellett.": "Atât ține rezerva. Adulți: {feln}, copii: {gyer}. Nivel de efort: {terh}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek, {terh} mellett.": "Atât ține rezerva. Adulți: {feln}. Nivel de efort: {terh}.",
+ "Napi igény: {n} kcal": "Necesar zilnic: {n} kcal",
+ "készlet: {n} kcal": "rezervă: {n} kcal",
+ "{nap} napra {kcal} kcal kell.": "Zile: {nap}. Necesar: {kcal} kcal.",
+ "Napnyugta {ido}, tehát világosban odaérsz, {tartalek} tartalékkal.": "Apusul este la {ido}, deci ajungi pe lumină, cu {tartalek} de rezervă.",
+ "Napnyugta {ido}: ebből {sotet} már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.": "Apusul este la {ido}: {sotet} din drum ar fi pe întuneric. Pleacă mai devreme sau ia o lanternă."
 });
 })();

@@ -354,6 +354,7 @@ const $ = id => document.getElementById(id);
 // zaro szovege ki is mondja -- az orszag ket szele kozott ez nehany perc elteres.
 function ppUtolsoHely(){ return {lat:47.4979, lng:19.0402}; }
 function ppLocale(){ return 'ru-RU'; }
+function ppForditKitolt(sz, o){ return ppForditSzoveg(sz).replace(/\{(\w+)\}/g, (_, k) => (o && o[k] != null) ? String(o[k]) : ''); }
 function ppSzam(x){ return Math.round(x).toLocaleString(ppLocale()); }
 
 function esc(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
@@ -479,10 +480,11 @@ function kalSzamitas(){
 }
 
 function ppNapFmt(n){
-  if(!isFinite(n) || n<=0) return '0 nap';
-  if(n < 1) return Math.round(n*24)+' óra';
-  if(n < 10) return (Math.round(n*10)/10).toString().replace('.',',')+' nap';
-  return Math.round(n)+' nap';
+  const U_NAP = ppForditSzoveg('nap'), U_ORA = ppForditSzoveg('óra');   // unit words translated where the string is joined
+  if(!isFinite(n) || n<=0) return '0 '+U_NAP;
+  if(n < 1) return Math.round(n*24)+' '+U_ORA;
+  if(n < 10) return (Math.round(n*10)/10).toString().replace('.',',')+' '+U_NAP;
+  return Math.round(n)+' '+U_NAP;
 }
 
 $('kalSzamol').onclick = ()=>{
@@ -506,19 +508,23 @@ $('kalSzamol').onclick = ()=>{
   if(r.hiany>0){
     // A HIANYT NEM CSAK KALORIABAN mondjuk meg: egy szam onmagaban nem vasarolhato.
     // A rizs es az olaj a ket szelso pelda -- a legolcsobb tomeg es a legsurubb energia.
-    potlas = '<p class="note"><b>'+ppSzam(r.hiany)+' kcal hiányzik</b> a '+r.kertNap+' naphoz. '
-      + 'Ez nagyjából <b>'+(Math.round(r.hiany/3600*10)/10).toString().replace('.',',')+' kg rizs</b>, '
-      + 'vagy <b>'+(Math.round(r.hiany/8800*10)/10).toString().replace('.',',')+' liter olaj</b>, '
-      + 'vagy <b>'+Math.ceil(r.hiany/700)+' húskonzerv</b>.</p>';
+    // the sentence is one template (word order follows the language); the bold parts are slots. Same templates as the app.
+    const kiem = (t)=> '<b>'+esc(t)+'</b>';
+    potlas = '<p class="note">'+ppForditKitolt('{hiany} a {nap} naphoz. Ez nagyjából {rizs}, vagy {olaj}, vagy {konzerv}.', {
+        hiany: kiem(ppForditKitolt('{n} kcal hiányzik', { n:ppSzam(r.hiany) })), nap: r.kertNap,
+        rizs: kiem(ppForditKitolt('{n} kg rizs', { n:(Math.round(r.hiany/3600*10)/10).toString().replace('.',',') })),
+        olaj: kiem(ppForditKitolt('{n} liter olaj', { n:(Math.round(r.hiany/8800*10)/10).toString().replace('.',',') })),
+        konzerv: kiem(ppForditKitolt('{n} húskonzerv', { n:Math.ceil(r.hiany/700) })) })+'</p>';
   }
 
   el.innerHTML='<div class="koorddoboz"><p class="eginagy">'+ppNapFmt(r.napok)+'</p>'
-    + '<p class="note">Ennyi ideig elég a készlet '+r.feln+' felnőttnek'
-    + (r.gyer? ' és '+r.gyer+' gyereknek' : '')+', '+r.t.nev+' mellett.</p>'
-    + '<p class="note"><b>Napi igény: '+ppSzam(r.napiIgeny)+' kcal</b> &nbsp;|&nbsp; '
-    + '<b>készlet: '+ppSzam(r.keszlet)+' kcal</b></p>'
+    + '<p class="note">'+(r.gyer
+        ? ppForditKitolt('Ennyi ideig elég a készlet {feln} felnőttnek és {gyer} gyereknek, {terh} mellett.', {feln:r.feln, gyer:r.gyer, terh:ppForditSzoveg(r.t.nev)})
+        : ppForditKitolt('Ennyi ideig elég a készlet {feln} felnőttnek, {terh} mellett.', {feln:r.feln, terh:ppForditSzoveg(r.t.nev)}))+'</p>'
+    + '<p class="note"><b>'+ppForditKitolt('Napi igény: {n} kcal', {n:ppSzam(r.napiIgeny)})+'</b> &nbsp;|&nbsp; '
+    + '<b>'+ppForditKitolt('készlet: {n} kcal', {n:ppSzam(r.keszlet)})+'</b></p>'
     + '<table class="aratabla"><tbody>'+sorok+'</tbody></table>'
-    + (r.kertNap ? '<p class="note"><b>'+r.kertNap+' napra '+ppSzam(r.kellOsszes)+' kcal kell.</b> '
+    + (r.kertNap ? '<p class="note"><b>'+ppForditKitolt('{nap} napra {kcal} kcal kell.', {nap:r.kertNap, kcal:ppSzam(r.kellOsszes)})+'</b> '
         + (eleg ? 'Ez megvan.' : 'Ehhez a készlet kevés.')+'</p>' : '')
     + potlas
     + '<p class="note">A gyerekekkel a felnőtt adag 60 százalékával számoltunk: ez átlag, '

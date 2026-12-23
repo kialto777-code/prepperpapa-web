@@ -332,6 +332,7 @@ const $ = id => document.getElementById(id);
 // zaro szovege ki is mondja -- az orszag ket szele kozott ez nehany perc elteres.
 function ppUtolsoHely(){ return {lat:47.4979, lng:19.0402}; }
 function ppLocale(){ return 'ru-RU'; }
+function ppForditKitolt(sz, o){ return ppForditSzoveg(sz).replace(/\{(\w+)\}/g, (_, k) => (o && o[k] != null) ? String(o[k]) : ''); }
 function ppSzam(x){ return Math.round(x).toLocaleString(ppLocale()); }
 
 function esc(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
@@ -360,10 +361,10 @@ $('esoSzamol').onclick = ()=>{
   const liter=m2*mm*0.8;
   if(!liter){ el.innerHTML='<p class="note koordfigy">Tölts ki mindkét mezőt.</p>'; el.style.display='block'; return; }
   const fo=Math.floor(liter/3);   // 3 liter/fo/nap ivas es fozes
-  el.innerHTML='<div class="koorddoboz"><p class="eginagy">'+Math.round(liter)+' liter</p>'
-    + '<p class="note">'+m2+' négyzetméter tetőről '+mm+' milliméter esőből, húsz százalék veszteséggel számolva. '
-    + 'A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.</p>'
-    + (fo ? '<p class="note">Ivásra és főzésre, három liter fejenként naponta: '+fo+' ember-nap.</p>' : '')
+  el.innerHTML='<div class="koorddoboz"><p class="eginagy">'+ppForditKitolt('{n} liter', {n:Math.round(liter)})+'</p>'
+    + '<p class="note">'+ppForditKitolt('{m2} négyzetméter tetőről {mm} milliméter esőből, húsz százalék veszteséggel számolva. '
+    + 'A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.', {m2:m2, mm:mm})+'</p>'
+    + (fo ? '<p class="note">'+ppForditKitolt('Ivásra és főzésre, három liter fejenként naponta: {fo} ember-nap.', {fo:fo})+'</p>' : '')
     + '</div>'
     + '<div class="vizfigy">'
     + '<p><b>Az első lefolyó vizet engedd el.</b> Az mossa le a tetőről a port, a madárürüléket és a leveleket. Nagyjából az első fél milliméter esőnek megfelelő mennyiség.</p>'

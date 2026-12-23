@@ -74,6 +74,16 @@ Object.assign(S[ny], {
  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Для использования {sav} нужны экзамен и позывной. Экзамен можно сдать заранее, и в этом вся суть: в чрезвычайной ситуации начинать уже поздно.",
  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Твоя прямая видимость {ralatas} км, а рельеф и мощность позволяют {terep} км: считается меньшее из двух.",
  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "На {cel} км в этом диапазоне мощности не хватит, сколько ни добавляй.",
- "{n} óra": "{n} ч"
+ "{n} óra": "{n} ч",
+ "{n} liter": "{n} л",
+ "{m2} négyzetméter tetőről {mm} milliméter esőből, húsz százalék veszteséggel számolva. A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.": "{m2} м² крыши, {mm} мм дождя, расчёт с учётом потерь в двадцать процентов. Считается горизонтальная проекция крыши, а не наклонная поверхность: какой она величины при взгляде сверху.",
+ "Ivásra és főzésre, három liter fejenként naponta: {fo} ember-nap.": "На питьё и готовку, из расчёта три литра на человека в день. Человеко-дней: {fo}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek és {gyer} gyereknek, {terh} mellett.": "На такой срок хватит запасов. Взрослые: {feln}, дети: {gyer}. Уровень нагрузки: {terh}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek, {terh} mellett.": "На такой срок хватит запасов. Взрослые: {feln}. Уровень нагрузки: {terh}.",
+ "Napi igény: {n} kcal": "Суточная потребность: {n} ккал",
+ "készlet: {n} kcal": "запас: {n} ккал",
+ "{nap} napra {kcal} kcal kell.": "Дней: {nap}. Нужно: {kcal} ккал.",
+ "Napnyugta {ido}, tehát világosban odaérsz, {tartalek} tartalékkal.": "Закат в {ido}, так что ты придёшь засветло, с запасом {tartalek}.",
+ "Napnyugta {ido}: ebből {sotet} már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.": "Закат в {ido}: {sotet} пути пришлось бы идти в темноте. Выйди раньше или возьми фонарь."
 });
 })();

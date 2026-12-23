@@ -346,6 +346,7 @@ const $ = id => document.getElementById(id);
 // zaro szovege ki is mondja -- az orszag ket szele kozott ez nehany perc elteres.
 function ppUtolsoHely(){ return {lat:47.4979, lng:19.0402}; }
 function ppLocale(){ return 'en-GB'; }
+function ppForditKitolt(sz, o){ return ppForditSzoveg(sz).replace(/\{(\w+)\}/g, (_, k) => (o && o[k] != null) ? String(o[k]) : ''); }
 function ppSzam(x){ return Math.round(x).toLocaleString(ppLocale()); }
 
 function esc(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
@@ -568,10 +569,12 @@ function ppNotifKuld(action, extra){
 }
 
 function ppFmtOra(ora){
-  if(!isFinite(ora) || ora<=0) return '0 perc';
+  // the unit words are translated here, at the place they are joined: the finished string cannot match a key (as in ppHosszSzoveg)
+  const U_NAP = ppForditSzoveg('nap'), U_ORA = ppForditSzoveg('óra'), U_PERC = ppForditSzoveg('perc');
+  if(!isFinite(ora) || ora<=0) return '0 '+U_PERC;
   const o=Math.floor(ora), p=Math.round((ora-o)*60);
-  if(o>=24){ const n=Math.floor(o/24); return n+' nap '+(o-n*24)+' óra'; }
-  return o ? (o+' óra '+p+' perc') : (p+' perc');
+  if(o>=24){ const n=Math.floor(o/24); return n+' '+U_NAP+' '+(o-n*24)+' '+U_ORA; }
+  return o ? (o+' '+U_ORA+' '+p+' '+U_PERC) : (p+' '+U_PERC);
 }
 
 $('menSzamol').onclick = ()=>{
@@ -594,14 +597,14 @@ $('menSzamol').onclick = ()=>{
     if(n.nyugta){
       const hatra=(n.nyugta.getTime()-Date.now())/3600000;
       feny = (ora<=hatra)
-        ? '<p class="note">Napnyugta '+ppOra(n.nyugta)+', tehát világosban odaérsz, '+ppFmtOra(hatra-ora)+' tartalékkal.</p>'
-        : '<p class="note koordfigy">Napnyugta '+ppOra(n.nyugta)+': ebből '+ppFmtOra(ora-hatra)+' már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.</p>';
+        ? '<p class="note">'+ppForditKitolt('Napnyugta {ido}, tehát világosban odaérsz, {tartalek} tartalékkal.', {ido:ppOra(n.nyugta), tartalek:ppFmtOra(hatra-ora)})+'</p>'
+        : '<p class="note koordfigy">'+ppForditKitolt('Napnyugta {ido}: ebből {sotet} már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.', {ido:ppOra(n.nyugta), sotet:ppFmtOra(ora-hatra)})+'</p>';
     }
   }
   el.innerHTML='<div class="koorddoboz"><p class="eginagy">'+ppFmtOra(ora)+'</p>'
-    + '<p class="note">'+tav+' kilométer '+Math.round(seb*10)/10+' km/h-val, plusz '+emel+' méter emelkedés. '
-    + 'Az emelkedés minden hatszáz métere egy órát ad hozzá. Most indulva '
-    + erk.toLocaleTimeString(ppLocale(),{hour:'2-digit',minute:'2-digit'})+'-kor érnél oda.</p>'
+    + '<p class="note">'+ppForditKitolt('{tav} kilométer {seb} km/h-val, plusz {emel} méter emelkedés. '
+    + 'Az emelkedés minden hatszáz métere egy órát ad hozzá. Most indulva {ido}-kor érnél oda.', {tav:tav, seb:Math.round(seb*10)/10, emel:emel,
+        ido:erk.toLocaleTimeString(ppLocale(),{hour:'2-digit',minute:'2-digit'})})+'</p>'
     + feny
     + '<p class="note">Pihenő nincs benne. Hosszabb úton számolj óránként tíz perccel, és étkezéssel.</p></div>';
   el.style.display='block';

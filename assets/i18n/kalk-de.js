@@ -45,6 +45,16 @@ Object.assign(S[ny], {
  "{sav} használatához vizsga és hívójel kell. A vizsga előre megszerezhető, és pont ez a lényeg: egy vészhelyzetben már késő elkezdeni.": "Für die Nutzung von {sav} sind Prüfung und Rufzeichen nötig. Die Prüfung kann man vorher ablegen, und genau das ist der Punkt: Im Notfall ist es zu spät, damit anzufangen.",
  "A rálátásod {ralatas} km, a terep és a teljesítmény {terep} km-t enged: a kettő közül a kisebbik számít.": "Deine Sichtverbindung beträgt {ralatas} km, Gelände und Leistung erlauben {terep} km: das Kleinere von beiden zählt.",
  "{cel} kilométerre ezen a sávon a teljesítmény nem elég, bármennyi.": "Bei {cel} Kilometern reicht auf diesem Band die Leistung nicht, egal wie viel.",
- "{n} óra": "{n} Std."
+ "{n} óra": "{n} Std.",
+ "{n} liter": "{n} l",
+ "{m2} négyzetméter tetőről {mm} milliméter esőből, húsz százalék veszteséggel számolva. A tető vízszintes vetülete számít, nem a ferde felület: felülről nézve mekkora.": "{m2} m² Dachfläche, {mm} mm Regen, gerechnet mit zwanzig Prozent Verlust. Es zählt die waagerechte Projektion des Dachs, nicht die schräge Fläche: wie groß das Dach von oben gesehen ist.",
+ "Ivásra és főzésre, három liter fejenként naponta: {fo} ember-nap.": "Zum Trinken und Kochen, bei drei Litern pro Person und Tag. Personentage: {fo}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek és {gyer} gyereknek, {terh} mellett.": "So lange reicht der Vorrat. Erwachsene: {feln}, Kinder: {gyer}. Belastung: {terh}.",
+ "Ennyi ideig elég a készlet {feln} felnőttnek, {terh} mellett.": "So lange reicht der Vorrat. Erwachsene: {feln}. Belastung: {terh}.",
+ "Napi igény: {n} kcal": "Tagesbedarf: {n} kcal",
+ "készlet: {n} kcal": "Vorrat: {n} kcal",
+ "{nap} napra {kcal} kcal kell.": "Tage: {nap}. Benötigt: {kcal} kcal.",
+ "Napnyugta {ido}, tehát világosban odaérsz, {tartalek} tartalékkal.": "Sonnenuntergang um {ido}, du kommst also bei Tageslicht an, mit {tartalek} Reserve.",
+ "Napnyugta {ido}: ebből {sotet} már sötétben lenne. Vagy indulj hamarabb, vagy vigyél lámpát.": "Sonnenuntergang um {ido}: davon wärst du {sotet} im Dunkeln unterwegs. Brich früher auf oder nimm eine Lampe mit."
 });
 })();
